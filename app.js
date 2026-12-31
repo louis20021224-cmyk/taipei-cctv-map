@@ -2,7 +2,8 @@ const FILTERS = [
   { key: 'all', label: '全部' },
   { key: 'fav', label: '★ 收藏' },
   { key: 'xinyi', label: '信義區' },
-  { key: 'central', label: '市中心' },
+  { key: 'central', label: '臺北市中心' },
+  { key: 'newtaipei', label: '新北市' },
   { key: 'express', label: '高架 / 快速' },
   { key: 'tunnel', label: '隧道' },
   { key: 'neihu', label: '內湖 / 南港' },
@@ -31,12 +32,19 @@ function saveFavs() {
 }
 
 function twLiveUrl(cam) {
+  if (cam.city === 'newtaipei' || (cam.id && cam.id.startsWith('NWT'))) {
+    return `https://tw.live/cam/?id=${encodeURIComponent(cam.id)}`;
+  }
   const cleanId = `BOT${cam.code || cam.id.replace(/^BOT/, '').split('_')[0]}`;
   return `https://tw.live/cam/?id=${encodeURIComponent(cleanId)}`;
 }
 
 function imgUrl(cam) {
-  const base = cam.img || `https://assets.tw.live/images/taipei/BOT${cam.code}.jpg`;
+  const base =
+    cam.img ||
+    (cam.city === 'newtaipei'
+      ? `https://assets.tw.live/images/newtaipei/${cam.id}.jpg`
+      : `https://assets.tw.live/images/taipei/BOT${cam.code}.jpg`);
   return `${base}?t=${Math.floor(Date.now() / 5000)}`;
 }
 
@@ -109,7 +117,15 @@ function renderMarkers() {
   visible.forEach((c) => {
     const isSel = c.id === selectedId;
     const isFav = favorites.has(c.id);
-    const fill = isSel ? '#ef4444' : isFav ? '#f59e0b' : c.zone === 'xinyi' ? '#2563eb' : '#0ea5e9';
+    const fill = isSel
+      ? '#ef4444'
+      : isFav
+      ? '#f59e0b'
+      : c.zone === 'newtaipei'
+      ? '#10b981'
+      : c.zone === 'xinyi'
+      ? '#2563eb'
+      : '#0ea5e9';
     const marker = L.circleMarker([c.lat, c.lng], {
       radius: isSel ? 10 : 6.5,
       fillColor: fill,
@@ -283,7 +299,7 @@ function renderAll(shouldRefreshImg = true) {
 
 async function boot() {
   initMap();
-  const res = await fetch('./cameras.json?v=3');
+  const res = await fetch('./cameras.json?v=5');
   cameras = await res.json();
   document.getElementById('total-badge').textContent = `${cameras.length} 支`;
 
