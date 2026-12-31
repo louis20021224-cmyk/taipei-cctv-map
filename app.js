@@ -1,12 +1,14 @@
 const FILTERS = [
-  { key: 'all', label: '全部路口 (45)' },
-  { key: 'core', label: '信義商圈核心' },
-  { key: 'guangfu', label: '大巨蛋 / 光復' },
-  { key: 'keelung', label: '基隆路 / 地下道' },
-  { key: 'xinyi', label: '信義路沿線' },
-  { key: 'express', label: '市民快 / 松菸' },
-  { key: 'tunnel', label: '象山 / 文山隧道' },
-  { key: 'zhongxiao', label: '忠孝東路' }
+  { key: 'all', label: '全部' },
+  { key: 'fav', label: '★ 收藏' },
+  { key: 'xinyi', label: '信義區' },
+  { key: 'central', label: '市中心' },
+  { key: 'express', label: '高架 / 快速' },
+  { key: 'tunnel', label: '隧道' },
+  { key: 'neihu', label: '內湖 / 南港' },
+  { key: 'north', label: '士林 / 北投' },
+  { key: 'west', label: '萬華 / 大同' },
+  { key: 'south', label: '文山 / 木柵' }
 ];
 
 let cameras = [];
@@ -14,16 +16,28 @@ let selectedId = 'BOT134';
 let activeFilter = 'all';
 let searchQuery = '';
 let map = null;
-let markers = new Map();
+let markerLayer = null;
 let radiusCircle = null;
+let favorites = new Set(JSON.parse(localStorage.getItem('tpe_cctv_favs') || '["BOT134","BOT138","BOT075"]'));
 
-// Enhancement Canvas state
-let prevFrame = null;
-let lastFrameTime = 0;
-let rafId = null;
+// Direct live image state
+let refreshTimer = null;
+let imgZoom = 1;
+let panOriginX = 50;
+let panOriginY = 50;
 
-function twLiveUrl(id) {
-  return `https://tw.live/cam/?id=${encodeURIComponent(id)}`;
+function saveFavs() {
+  localStorage.setItem('tpe_cctv_favs', JSON.stringify([...favorites]));
+}
+
+function twLiveUrl(cam) {
+  const cleanId = `BOT${cam.code || cam.id.replace(/^BOT/, '').split('_')[0]}`;
+  return `https://tw.live/cam/?id=${encodeURIComponent(cleanId)}`;
+}
+
+function imgUrl(cam) {
+  const base = cam.img || `https://assets.tw.live/images/taipei/BOT${cam.code}.jpg`;
+  return `${base}?t=${Math.floor(Date.now() / 5000)}`;
 }
 
 function haversineMeters(lat1, lon1, lat2, lon2) {
@@ -41,65 +55,51 @@ function haversineMeters(lat1, lon1, lat2, lon2) {
 function getFiltered() {
   const q = searchQuery.trim().toLowerCase();
   return cameras.filter((c) => {
-    if (activeFilter !== 'all' && c.zone !== activeFilter) return false;
+    if (activeFilter === 'fav' && !favorites.has(c.id)) return false;
+    if (activeFilter !== 'all' && activeFilter !== 'fav' && c.zone !== activeFilter) return false;
     if (!q) return true;
-    return (
-      c.id.toLowerCase().includes(q) ||
-      c.name.toLowerCase().includes(q) ||
-      (c.corridor || '').toLowerCase().includes(q)
-    );
+    return c.id.toLowerCase().includes(q) || c.name.toLowerCase().includes(q);
   });
 }
 
-function isMobile() {
-  return window.innerWidth <= 820;
-}
-
-function focusMap(lat, lng, targetZoom = 15, animate = true) {
-  if (!map) return;
-  if (isMobile()) {
-    // Shift view slightly south so the marker sits in the upper visible half above the bottom sheet
-    const px = map.project([lat, lng], targetZoom);
-    const shifted = map.unproject([px.x, px.y + 130], targetZoom);
-    if (animate) map.flyTo(shifted, targetZoom, { duration: 0.45 });
-    else map.setView(shifted, targetZoom);
-  } else {
-    if (animate) map.flyTo([lat, lng], targetZoom, { duration: 0.45 });
-    else map.setView([lat, lng], targetZoom);
-  }
-}
-
 function initMap() {
-  map = L.map('map', { zoomControl: true }).setView([25.0356, 121.5681], 15);
+  map = L.map('map', {
+    zoomControl: true,
+    preferCanvas: true,
+    dragging: true,
+    touchZoom: true,
+    scrollWheelZoom: true,
+    tap: true
+  }).setView([25.03578, 121.56831], 15);
+
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; OpenStreetMap contributors',
     maxZoom: 19
   }).addTo(map);
-  setTimeout(() => {
-    map.invalidateSize();
-    focusMap(25.0356, 121.5681, 15, false);
-  }, 150);
+
+  markerLayer = L.layerGroup().addTo(map);
+
+  setTimeout(() => map.invalidateSize(), 200);
+  window.addEventListener('resize', () => map.invalidateSize());
 }
 
 function renderFilters() {
   const bar = document.getElementById('filter-bar');
-  bar.innerHTML = FILTERS.map(
-    (f) =>
-      `<button type="button" data-filter="${f.key}" class="filter-chip ${
-        f.key === activeFilter ? 'active' : ''
-      }">${f.label}</button>`
-  ).join('');
+  bar.innerHTML = FILTERS.map((f) => {
+    const label = f.key === 'fav' ? `★ 收藏 (${favorites.size})` : f.key === 'all' ? `全部 (${cameras.length})` : f.label;
+    return `<button type="button" data-filter="${f.key}" class="filter-chip ${f.key === activeFilter ? 'active' : ''}">${label}</button>`;
+  }).join('');
+
   bar.querySelectorAll('button').forEach((btn) => {
     btn.addEventListener('click', () => {
       activeFilter = btn.dataset.filter;
-      renderAll();
+      renderAll(false);
     });
   });
 }
 
 function renderMarkers() {
-  markers.forEach((m) => map.removeLayer(m));
-  markers.clear();
+  markerLayer.clearLayers();
   if (radiusCircle) {
     map.removeLayer(radiusCircle);
     radiusCircle = null;
@@ -108,20 +108,23 @@ function renderMarkers() {
   const visible = getFiltered();
   visible.forEach((c) => {
     const isSel = c.id === selectedId;
+    const isFav = favorites.has(c.id);
+    const fill = isSel ? '#ef4444' : isFav ? '#f59e0b' : c.zone === 'xinyi' ? '#2563eb' : '#0ea5e9';
     const marker = L.circleMarker([c.lat, c.lng], {
-      radius: isSel ? 10 : 7,
-      fillColor: isSel ? '#ef4444' : c.zone === 'core' ? '#3b82f6' : '#0ea5e9',
+      radius: isSel ? 10 : 6.5,
+      fillColor: fill,
       color: '#ffffff',
-      weight: isSel ? 3 : 2,
-      fillOpacity: 0.95
-    }).addTo(map);
+      weight: isSel ? 3 : 1.5,
+      fillOpacity: 0.92
+    });
     marker.bindTooltip(`${c.name} (${c.id})`, { direction: 'top', offset: [0, -8] });
     marker.on('click', () => {
       selectedId = c.id;
-      focusMap(c.lat, c.lng, Math.max(map.getZoom(), 15), true);
-      renderAll();
+      renderAll(false);
+      map.panTo([c.lat, c.lng], { animate: true, duration: 0.35 });
     });
-    markers.set(c.id, marker);
+    marker.addTo(markerLayer);
+    if (isSel) marker.bringToFront();
   });
 
   const sel = cameras.find((c) => c.id === selectedId);
@@ -131,40 +134,93 @@ function renderMarkers() {
       color: '#ef4444',
       weight: 1.5,
       dashArray: '5 5',
-      fillOpacity: 0.06
+      fillOpacity: 0.06,
+      interactive: false
     }).addTo(map);
   }
 }
 
-function renderDetail() {
+function getFilterCss() {
+  const b = 100 + Number(document.getElementById('ctrl-bright').value);
+  const c = 100 + Number(document.getElementById('ctrl-contrast').value);
+  return `brightness(${b}%) contrast(${c}%) saturate(112%)`;
+}
+
+function updateEnhanceUI() {
+  document.getElementById('val-bright').textContent = `+${document.getElementById('ctrl-bright').value}%`;
+  document.getElementById('val-contrast').textContent = `+${document.getElementById('ctrl-contrast').value}%`;
+  document.getElementById('live-img').style.filter = getFilterCss();
+}
+
+function updateImgTransform() {
+  const img = document.getElementById('live-img');
+  img.style.transformOrigin = `${panOriginX}% ${panOriginY}%`;
+  img.style.transform = `scale(${imgZoom})`;
+  img.style.cursor = imgZoom > 1 ? 'grab' : 'zoom-in';
+  document.querySelectorAll('.zoom-chip').forEach((btn) => {
+    btn.classList.toggle('active', Number(btn.dataset.zoom) === imgZoom);
+  });
+}
+
+function loadLiveImage(cam, showLoading = false) {
+  if (!cam) return;
+  const img = document.getElementById('live-img');
+  const status = document.getElementById('live-status');
+  const errBox = document.getElementById('live-error');
+
+  if (showLoading) {
+    status.textContent = '更新中…';
+    errBox.classList.add('hidden');
+  }
+
+  const nextUrl = imgUrl(cam);
+  const loader = new Image();
+  loader.referrerPolicy = 'no-referrer';
+  loader.onload = () => {
+    if (selectedId !== cam.id) return;
+    img.src = nextUrl;
+    errBox.classList.add('hidden');
+    const now = new Date();
+    const hh = String(now.getHours()).padStart(2, '0');
+    const mm = String(now.getMinutes()).padStart(2, '0');
+    const ss = String(now.getSeconds()).padStart(2, '0');
+    status.textContent = `即時影像 ${hh}:${mm}:${ss}`;
+  };
+  loader.onerror = () => {
+    if (selectedId !== cam.id) return;
+    status.textContent = '無影像';
+    errBox.classList.remove('hidden');
+  };
+  loader.src = nextUrl;
+}
+
+function scheduleRefresh() {
+  if (refreshTimer) {
+    clearInterval(refreshTimer);
+    refreshTimer = null;
+  }
+  if (!document.getElementById('chk-auto').checked) return;
+  refreshTimer = setInterval(() => {
+    const cam = cameras.find((c) => c.id === selectedId);
+    if (cam && !document.hidden) loadLiveImage(cam, false);
+  }, 5000);
+}
+
+function renderViewer() {
   const cam = cameras.find((c) => c.id === selectedId) || cameras[0];
   if (!cam) return;
-  const url = twLiveUrl(cam.id);
 
-  document.getElementById('camera-detail').innerHTML = `
-    <span class="badge">${cam.id}</span>
-    <h2 class="detail-title">${cam.name}</h2>
-    <p class="detail-meta">${cam.corridor || ''}｜${cam.note || ''}</p>
-    <div class="coord-grid">
-      <div class="coord-box"><span>緯度 Lat</span><strong>${cam.lat.toFixed(5)}</strong></div>
-      <div class="coord-box"><span>經度 Lng</span><strong>${cam.lng.toFixed(5)}</strong></div>
-    </div>
-    <div class="btn-row">
-      <a class="btn btn-primary" style="flex:1" href="${url}" target="_blank" rel="noopener noreferrer">前往 tw.live 即時影像</a>
-      <button id="btn-copy" class="btn btn-ghost" type="button">複製連結</button>
-    </div>
-  `;
+  document.getElementById('cam-id-badge').textContent = cam.id;
+  document.getElementById('cam-name').textContent = cam.name;
+  document.getElementById('cam-coords').textContent = `官方座標：${cam.lat.toFixed(5)}, ${cam.lng.toFixed(5)}`;
+  document.getElementById('link-twlive').href = twLiveUrl(cam);
 
-  document.getElementById('btn-copy').addEventListener('click', async (e) => {
-    const btn = e.currentTarget;
-    try {
-      await navigator.clipboard.writeText(url);
-      btn.textContent = '已複製';
-    } catch {
-      btn.textContent = '複製失敗';
-    }
-    setTimeout(() => { btn.textContent = '複製連結'; }, 1500);
-  });
+  const favBtn = document.getElementById('btn-fav');
+  const isFav = favorites.has(cam.id);
+  favBtn.textContent = isFav ? '★' : '☆';
+  favBtn.classList.toggle('fav-on', isFav);
+
+  loadLiveImage(cam, true);
 }
 
 function renderList() {
@@ -174,16 +230,22 @@ function renderList() {
     .sort((a, b) => a.dist - b.dist);
 
   document.getElementById('nearby-count').textContent = `${list.length} 支`;
+  const shown = list.slice(0, 60);
   const container = document.getElementById('camera-list');
-  container.innerHTML = list
+  if (!shown.length) {
+    container.innerHTML = `<div class="hint" style="padding:12px;text-align:center;">找不到符合條件的監視器</div>`;
+    return;
+  }
+
+  container.innerHTML = shown
     .map(
       (c) => `
       <button type="button" class="cam-item ${c.id === selectedId ? 'selected' : ''}" data-id="${c.id}">
         <div>
-          <div class="cam-item-title">${c.name}</div>
-          <div class="cam-item-sub">${c.id} · ${c.corridor || ''}</div>
+          <div class="cam-item-title">${favorites.has(c.id) ? '★ ' : ''}${c.name}</div>
+          <div class="cam-item-sub">${c.id} · ${c.lat.toFixed(4)}, ${c.lng.toFixed(4)}</div>
         </div>
-        <div class="cam-item-dist">${c.id === selectedId ? '目前選取' : `${Math.round(c.dist)} m`}</div>
+        <div class="cam-item-dist">${c.id === selectedId ? '選取中' : c.dist >= 1000 ? (c.dist / 1000).toFixed(1) + ' km' : Math.round(c.dist) + ' m'}</div>
       </button>`
     )
     .join('');
@@ -192,115 +254,54 @@ function renderList() {
     btn.addEventListener('click', () => {
       selectedId = btn.dataset.id;
       const target = cameras.find((c) => c.id === selectedId);
-      if (target) focusMap(target.lat, target.lng, Math.max(map.getZoom(), 15), true);
-      renderAll();
+      renderAll(false);
+      if (target) map.flyTo([target.lat, target.lng], Math.max(map.getZoom(), 15), { duration: 0.4 });
     });
   });
 }
 
-function renderAll() {
+function renderAll(shouldRefreshImg = true) {
   renderFilters();
   renderMarkers();
-  renderDetail();
-  renderList();
-}
-
-// ===== Stream Player + Canvas Enhancement / Cross-fade Interpolation =====
-function stopEnhancerLoop() {
-  if (rafId) {
-    cancelAnimationFrame(rafId);
-    rafId = null;
-  }
-}
-
-function getFilterString() {
-  const bright = 100 + Number(document.getElementById('ctrl-bright').value);
-  const contrast = 100 + Number(document.getElementById('ctrl-contrast').value);
-  const sat = Number(document.getElementById('ctrl-sat').value);
-  return `brightness(${bright}%) contrast(${contrast}%) saturate(${sat}%)`;
-}
-
-function updateControlLabels() {
-  document.getElementById('val-bright').textContent = `+${document.getElementById('ctrl-bright').value}%`;
-  document.getElementById('val-contrast').textContent = `+${document.getElementById('ctrl-contrast').value}%`;
-  document.getElementById('val-sat').textContent = `${document.getElementById('ctrl-sat').value}%`;
-}
-
-function loadStream(url) {
-  stopEnhancerLoop();
-  const video = document.getElementById('hls-video');
-  const canvas = document.getElementById('enhanced-canvas');
-  const empty = document.getElementById('player-empty');
-
-  if (!url) {
-    video.classList.add('hidden');
-    canvas.classList.add('hidden');
-    empty.classList.remove('hidden');
-    return;
-  }
-
-  empty.classList.add('hidden');
-  const isHls = url.toLowerCase().includes('.m3u8');
-
-  if (isHls) {
-    // iOS Safari plays HLS (.m3u8) natively with hardware decoding
-    canvas.classList.add('hidden');
-    video.classList.remove('hidden');
-    video.src = url;
-    video.style.filter = getFilterString();
-    video.play().catch(() => {});
-    return;
-  }
-
-  // MJPEG / snapshot image URL -> Canvas enhancement & frame-blend loop
-  video.classList.add('hidden');
-  canvas.classList.remove('hidden');
-  const ctx = canvas.getContext('2d');
-  const img = new Image();
-  img.crossOrigin = 'anonymous';
-  img.src = url;
-
-  const off = document.createElement('canvas');
-  off.width = canvas.width;
-  off.height = canvas.height;
-  prevFrame = null;
-  lastFrameTime = performance.now();
-
-  const render = (now) => {
-    const interp = document.getElementById('ctrl-interp').value;
-    ctx.filter = getFilterString();
-    if (img.complete && img.naturalWidth > 0) {
-      if (interp === 'blend' && prevFrame) {
-        const dt = Math.min(1, (now - lastFrameTime) / 180);
-        ctx.globalAlpha = 1;
-        ctx.drawImage(prevFrame, 0, 0, canvas.width, canvas.height);
-        ctx.globalAlpha = dt;
-        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-        ctx.globalAlpha = 1;
-      } else {
-        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-      }
-      if (now - lastFrameTime > 180) {
-        const oc = off.getContext('2d');
-        oc.drawImage(img, 0, 0, off.width, off.height);
-        prevFrame = off;
-        lastFrameTime = now;
-      }
+  if (shouldRefreshImg) renderViewer();
+  else {
+    const cam = cameras.find((c) => c.id === selectedId);
+    if (cam) {
+      document.getElementById('cam-id-badge').textContent = cam.id;
+      document.getElementById('cam-name').textContent = cam.name;
+      document.getElementById('cam-coords').textContent = `官方座標：${cam.lat.toFixed(5)}, ${cam.lng.toFixed(5)}`;
+      document.getElementById('link-twlive').href = twLiveUrl(cam);
+      const favBtn = document.getElementById('btn-fav');
+      const isFav = favorites.has(cam.id);
+      favBtn.textContent = isFav ? '★' : '☆';
+      favBtn.classList.toggle('fav-on', isFav);
+      loadLiveImage(cam, true);
     }
-    rafId = requestAnimationFrame(render);
-  };
-  rafId = requestAnimationFrame(render);
+  }
+  renderList();
 }
 
 async function boot() {
   initMap();
-  const res = await fetch('./cameras.json');
+  const res = await fetch('./cameras.json?v=3');
   cameras = await res.json();
-  renderAll();
+  document.getElementById('total-badge').textContent = `${cameras.length} 支`;
+
+  const bot134 = cameras.find((c) => c.id === 'BOT134');
+  if (bot134) {
+    selectedId = bot134.id;
+    map.setView([bot134.lat, bot134.lng], 15);
+  }
+
+  renderAll(true);
+  updateEnhanceUI();
+  updateImgTransform();
+  scheduleRefresh();
 
   document.getElementById('search-input').addEventListener('input', (e) => {
     searchQuery = e.target.value;
-    renderAll();
+    renderMarkers();
+    renderList();
   });
 
   document.getElementById('btn-reset').addEventListener('click', () => {
@@ -308,29 +309,77 @@ async function boot() {
     activeFilter = 'all';
     searchQuery = '';
     document.getElementById('search-input').value = '';
-    focusMap(25.0356, 121.5681, 15, true);
-    renderAll();
+    const c = cameras.find((x) => x.id === 'BOT134');
+    if (c) map.flyTo([c.lat, c.lng], 15, { duration: 0.4 });
+    renderAll(true);
   });
 
-  document.getElementById('sheet-toggle').addEventListener('click', () => {
-    document.getElementById('sheet').classList.toggle('expanded');
+  document.getElementById('btn-fav').addEventListener('click', () => {
+    if (favorites.has(selectedId)) favorites.delete(selectedId);
+    else favorites.add(selectedId);
+    saveFavs();
+    renderFilters();
+    renderMarkers();
+    const favBtn = document.getElementById('btn-fav');
+    favBtn.textContent = favorites.has(selectedId) ? '★' : '☆';
+    favBtn.classList.toggle('fav-on', favorites.has(selectedId));
+    renderList();
   });
 
-  document.getElementById('btn-load-stream').addEventListener('click', () => {
-    loadStream(document.getElementById('stream-url-input').value.trim());
+  document.getElementById('btn-refresh').addEventListener('click', () => {
+    const cam = cameras.find((c) => c.id === selectedId);
+    loadLiveImage(cam, true);
   });
 
-  ['ctrl-bright', 'ctrl-contrast', 'ctrl-sat'].forEach((id) => {
-    document.getElementById(id).addEventListener('input', () => {
-      updateControlLabels();
-      const video = document.getElementById('hls-video');
-      if (!video.classList.contains('hidden')) {
-        video.style.filter = getFilterString();
-      }
+  document.getElementById('chk-auto').addEventListener('change', scheduleRefresh);
+
+  document.getElementById('btn-copy').addEventListener('click', async (e) => {
+    const cam = cameras.find((c) => c.id === selectedId);
+    if (!cam) return;
+    const btn = e.currentTarget;
+    try {
+      await navigator.clipboard.writeText(twLiveUrl(cam));
+      btn.textContent = '已複製';
+    } catch {
+      btn.textContent = '失敗';
+    }
+    setTimeout(() => { btn.textContent = '複製網址'; }, 1400);
+  });
+
+  document.querySelectorAll('.zoom-chip').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      imgZoom = Number(btn.dataset.zoom);
+      if (imgZoom === 1) { panOriginX = 50; panOriginY = 50; }
+      updateImgTransform();
     });
   });
 
-  updateControlLabels();
+  const viewerBox = document.getElementById('viewer-box');
+  viewerBox.addEventListener('pointermove', (e) => {
+    if (imgZoom <= 1) return;
+    const r = viewerBox.getBoundingClientRect();
+    panOriginX = Math.max(0, Math.min(100, ((e.clientX - r.left) / r.width) * 100));
+    panOriginY = Math.max(0, Math.min(100, ((e.clientY - r.top) / r.height) * 100));
+    updateImgTransform();
+  });
+  viewerBox.addEventListener('click', (e) => {
+    const r = viewerBox.getBoundingClientRect();
+    panOriginX = Math.max(0, Math.min(100, ((e.clientX - r.left) / r.width) * 100));
+    panOriginY = Math.max(0, Math.min(100, ((e.clientY - r.top) / r.height) * 100));
+    imgZoom = imgZoom === 1 ? 2 : 1;
+    updateImgTransform();
+  });
+
+  ['ctrl-bright', 'ctrl-contrast'].forEach((id) => {
+    document.getElementById(id).addEventListener('input', updateEnhanceUI);
+  });
+
+  document.getElementById('btn-map-expand').addEventListener('click', (e) => {
+    const pane = document.getElementById('map-pane');
+    const exp = pane.classList.toggle('expanded');
+    e.currentTarget.textContent = exp ? '收合地圖' : '展開地圖';
+    setTimeout(() => map.invalidateSize(), 260);
+  });
 }
 
 boot();

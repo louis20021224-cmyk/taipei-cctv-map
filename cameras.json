@@ -1,47 +1,3890 @@
 [
-  { "id": "BOT134", "name": "134-松仁松壽", "zone": "core", "corridor": "松壽路 / 松仁路", "lat": 25.0356, "lng": 121.5681, "note": "使用者指定起點；鄰近信義威秀、遠百 A13 與象山步道北側" },
-  { "id": "BOT138", "name": "138-市府東南(松壽松智)", "zone": "core", "corridor": "松壽路 / 松智路", "lat": 25.0356, "lng": 121.5650, "note": "市政府東側、台北天空塔 / ATT 4 FUN 一帶" },
-  { "id": "BOT137", "name": "137-市府西南(松壽市府)", "zone": "core", "corridor": "松壽路 / 市府路", "lat": 25.0356, "lng": 121.5636, "note": "臺北市政府南側、台北101 北側幹道" },
-  { "id": "BOT139", "name": "139-市府東北(松高松智)", "zone": "core", "corridor": "松高路 / 松智路", "lat": 25.0385, "lng": 121.5650, "note": "市政府東北側、新光三越 A4/A8 周邊" },
-  { "id": "BOT140", "name": "140-市府西北(松高市府)", "zone": "core", "corridor": "松高路 / 市府路", "lat": 25.0385, "lng": 121.5636, "note": "臺北市政府西北側、市府轉運站南側" },
-  { "id": "BOT133", "name": "133-松高松智", "zone": "core", "corridor": "松高路 / 松智路", "lat": 25.0387, "lng": 121.5655, "note": "松高路與松智路口，微風松高旁" },
-  { "id": "BOT075", "name": "075-信義松仁", "zone": "core", "corridor": "信義路 / 松仁路", "lat": 25.0324, "lng": 121.5681, "note": "信義路五段與松仁路口，往象山方向要衝" },
-  { "id": "BOT128", "name": "128-信義松智東南角", "zone": "core", "corridor": "信義路 / 松智路", "lat": 25.0328, "lng": 121.5650, "note": "信義路五段與松智路東南角，台北101 旁" },
-  { "id": "BOT277", "name": "277-信義路五段7號(台北101大樓)", "zone": "core", "corridor": "信義路五段", "lat": 25.0332, "lng": 121.5648, "note": "台北101 大樓正南側信義路五段" },
-  { "id": "BOT257", "name": "257-忠孝東路-松仁路口", "zone": "zhongxiao", "corridor": "忠孝東路五段", "lat": 25.0409, "lng": 121.5681, "note": "市政府捷運站東側主要路口" },
-  { "id": "BOT288", "name": "288-逸仙路-松高路口", "zone": "zhongxiao", "corridor": "松高路 / 逸仙路", "lat": 25.0389, "lng": 121.5612, "note": "國父紀念館東側、統一時代百貨西側" },
-  { "id": "BOT074", "name": "074-信義松德", "zone": "xinyi", "corridor": "信義路五段", "lat": 25.0324, "lng": 121.5730, "note": "信義路五段與松德路口，象山公園東側" },
-  { "id": "BOT284", "name": "284-信義路-莊敬路口", "zone": "xinyi", "corridor": "信義路 / 莊敬路", "lat": 25.0330, "lng": 121.5605, "note": "信義路與莊敬路口，鄰近世貿一館" },
-  { "id": "BOT283", "name": "283-信義路四段-光復南路口", "zone": "xinyi", "corridor": "信義路四段", "lat": 25.0333, "lng": 121.5576, "note": "信義安和與世貿之間重要幹道" },
-  { "id": "BOT135", "name": "135-基隆信義", "zone": "keelung", "corridor": "基隆路 / 信義路", "lat": 25.0332, "lng": 121.5594, "note": "基隆路與信義路大型路口，尖峰車流集中" },
-  { "id": "BOT130", "name": "130-忠孝基隆", "zone": "keelung", "corridor": "基隆路 / 忠孝東路", "lat": 25.0410, "lng": 121.5625, "note": "市府轉運站、捷運市政府站出口旁" },
-  { "id": "BOT136", "name": "136-基隆光復", "zone": "keelung", "corridor": "基隆路 / 光復南路", "lat": 25.0294, "lng": 121.5576, "note": "基隆路二段與光復南路口" },
-  { "id": "BOT287", "name": "287-基隆路二段-嘉興街", "zone": "keelung", "corridor": "基隆路二段", "lat": 25.0273, "lng": 121.5553, "note": "基隆路二段往六張犁方向" },
-  { "id": "BOT038", "name": "038-基隆永吉", "zone": "keelung", "corridor": "基隆路一段", "lat": 25.0454, "lng": 121.5649, "note": "基隆路一段與永吉路口，正氣橋南端" },
-  { "id": "BOT300", "name": "300-基隆松壽限高器", "zone": "keelung", "corridor": "基隆路 / 松壽路", "lat": 25.0358, "lng": 121.5604, "note": "基隆路車行地下道松壽段北向限高監控" },
-  { "id": "BOT181", "name": "181-基隆路北往南主車道5(基隆松高)", "zone": "keelung", "corridor": "基隆路地下道", "lat": 25.0386, "lng": 121.5618, "note": "基隆路地下道北往南主車道監控" },
-  { "id": "BOT184", "name": "184-基隆路北往南主車道8(基隆松壽)", "zone": "keelung", "corridor": "基隆路地下道", "lat": 25.0354, "lng": 121.5606, "note": "基隆路地下道北往南主車道松壽段" },
-  { "id": "BOT186", "name": "186-基隆路南往北主車道2(基隆松壽)", "zone": "keelung", "corridor": "基隆路地下道", "lat": 25.0356, "lng": 121.5611, "note": "基隆路地下道南往北主車道松壽段" },
-  { "id": "BOT192", "name": "192-基隆路南往北主車道8(基隆忠孝)", "zone": "keelung", "corridor": "基隆路地下道", "lat": 25.0408, "lng": 121.5629, "note": "基隆路地下道南往北忠孝出口前" },
-  { "id": "BOT195", "name": "195-基隆路北往南混合車道3(基隆松壽)", "zone": "keelung", "corridor": "基隆路地下道", "lat": 25.0361, "lng": 121.5608, "note": "基隆路地下道混合車道松壽段" },
-  { "id": "BOT198", "name": "198-基隆路南往北混合車道2(基隆松壽)", "zone": "keelung", "corridor": "基隆路地下道", "lat": 25.0363, "lng": 121.5613, "note": "基隆路地下道南往北混合車道" },
-  { "id": "BOT129", "name": "129-忠孝光復", "zone": "guangfu", "corridor": "忠孝東路 / 光復南路", "lat": 25.0413, "lng": 121.5576, "note": "臺北大巨蛋 / 國父紀念館站旁" },
-  { "id": "BOT382", "name": "382-忠孝東路-光復南路(巨蛋體育館)", "zone": "guangfu", "corridor": "忠孝東路 / 大巨蛋", "lat": 25.0417, "lng": 121.5582, "note": "大巨蛋體育館西南側忠孝東路人流與車流" },
-  { "id": "BOT383", "name": "383-忠孝東路-逸仙路", "zone": "guangfu", "corridor": "忠孝東路 / 逸仙路", "lat": 25.0412, "lng": 121.5612, "note": "國父紀念館與市政府站之間重要路口" },
-  { "id": "BOT384", "name": "384-忠孝東路-逸仙路(巨蛋辦公樓)", "zone": "guangfu", "corridor": "忠孝東路 / 大巨蛋", "lat": 25.0415, "lng": 121.5615, "note": "大巨蛋辦公棟東南側忠孝東路口" },
-  { "id": "BOT132", "name": "132-仁愛光復", "zone": "guangfu", "corridor": "仁愛路 / 光復南路", "lat": 25.0376, "lng": 121.5576, "note": "國父紀念館西南角、仁愛路四段" },
-  { "id": "BOT131", "name": "131-忠孝松山", "zone": "zhongxiao", "corridor": "忠孝東路 / 松山路", "lat": 25.0408, "lng": 121.5762, "note": "捷運永春站東側、忠孝東路五段" },
-  { "id": "BOT270", "name": "270-市民大道-松山路口", "zone": "express", "corridor": "市民大道 / 松山路", "lat": 25.0472, "lng": 121.5762, "note": "松山火車站周邊、市民大道銜接處" },
-  { "id": "BOT418", "name": "418-市民大道5段-東興路", "zone": "express", "corridor": "市民大道五段", "lat": 25.0468, "lng": 121.5632, "note": "市民大道五段與東興路口，松山文創北側" },
-  { "id": "BOT377", "name": "377-菸廠路市民大道5段14巷", "zone": "express", "corridor": "菸廠路 / 松菸", "lat": 25.0454, "lng": 121.5594, "note": "松山文創園區 / 大巨蛋北側出入口" },
-  { "id": "BOT031", "name": "031-市民快永吉", "zone": "express", "corridor": "市民高架", "lat": 25.0465, "lng": 121.5692, "note": "市民大道高架橋永吉段" },
-  { "id": "BOT036", "name": "036-市民快正氣橋上層", "zone": "express", "corridor": "正氣橋 / 市民快", "lat": 25.0470, "lng": 121.5658, "note": "正氣橋與市民大道高架銜接段" },
-  { "id": "BOT343", "name": "343-市高(光復) 西行鋼構", "zone": "express", "corridor": "市民高架", "lat": 25.0459, "lng": 121.5578, "note": "市民大道高架光復南路西行線" },
-  { "id": "BOT268", "name": "268-基隆路-八德路(高架上層)", "zone": "express", "corridor": "基隆路 / 八德路", "lat": 25.0480, "lng": 121.5665, "note": "基隆路高架與八德路口北端" },
-  { "id": "BOT395", "name": "395-象山北向入口", "zone": "tunnel", "corridor": "象山隧道", "lat": 25.0268, "lng": 121.5738, "note": "信義快速道路象山隧道北向入口" },
-  { "id": "BOT396", "name": "396-象山北向出口", "zone": "tunnel", "corridor": "象山隧道", "lat": 25.0298, "lng": 121.5724, "note": "信義快速道路象山隧道北向出口（往信義區）" },
-  { "id": "BOT397", "name": "397-象山南向入口", "zone": "tunnel", "corridor": "象山隧道", "lat": 25.0301, "lng": 121.5728, "note": "信義快速道路象山隧道南向入口（往木柵）" },
-  { "id": "BOT398", "name": "398-象山南向出口", "zone": "tunnel", "corridor": "象山隧道", "lat": 25.0265, "lng": 121.5742, "note": "信義快速道路象山隧道南向出口" },
-  { "id": "BOT392", "name": "392-文山北向出口", "zone": "tunnel", "corridor": "文山隧道", "lat": 25.0249, "lng": 121.5762, "note": "信義快速道路文山隧道北向出口" },
-  { "id": "BOT393", "name": "393-文山南向入口", "zone": "tunnel", "corridor": "文山隧道", "lat": 25.0252, "lng": 121.5766, "note": "信義快速道路文山隧道南向入口" }
+{
+"id": "BOT001",
+"code": "001",
+"name": "001-市民快承德",
+"zone": "express",
+"lat": 25.04855,
+"lng": 121.5169,
+"img": "https://assets.tw.live/images/taipei/BOT001.jpg"
+},
+{
+"id": "BOT002",
+"code": "002",
+"name": "002-環快忠孝橋",
+"zone": "express",
+"lat": 25.04925,
+"lng": 121.50604,
+"img": "https://assets.tw.live/images/taipei/BOT002.jpg"
+},
+{
+"id": "BOT003",
+"code": "003",
+"name": "003-環快中興橋",
+"zone": "express",
+"lat": 25.0442,
+"lng": 121.50068,
+"img": "https://assets.tw.live/images/taipei/BOT003.jpg"
+},
+{
+"id": "BOT004",
+"code": "004",
+"name": "004-環快華江橋",
+"zone": "express",
+"lat": 25.03527,
+"lng": 121.49042,
+"img": "https://assets.tw.live/images/taipei/BOT004.jpg"
+},
+{
+"id": "BOT005",
+"code": "005",
+"name": "005-環快光復橋",
+"zone": "express",
+"lat": 25.02484,
+"lng": 121.4913,
+"img": "https://assets.tw.live/images/taipei/BOT005.jpg"
+},
+{
+"id": "BOT006",
+"code": "006",
+"name": "006-環快華中橋",
+"zone": "express",
+"lat": 25.01672,
+"lng": 121.49531,
+"img": "https://assets.tw.live/images/taipei/BOT006.jpg"
+},
+{
+"id": "BOT008",
+"code": "008",
+"name": "008-水源快師大",
+"zone": "express",
+"lat": 25.02049,
+"lng": 121.52228,
+"img": "https://assets.tw.live/images/taipei/BOT008.jpg"
+},
+{
+"id": "BOT009",
+"code": "009",
+"name": "009-辛亥快汀州",
+"zone": "express",
+"lat": 25.01883,
+"lng": 121.52688,
+"img": "https://assets.tw.live/images/taipei/BOT009.jpg"
+},
+{
+"id": "BOT010",
+"code": "010",
+"name": "010-辛亥快泰順",
+"zone": "express",
+"lat": 25.01993,
+"lng": 121.5295,
+"img": "https://assets.tw.live/images/taipei/BOT010.jpg"
+},
+{
+"id": "BOT011",
+"code": "011",
+"name": "011-辛亥快新生南",
+"zone": "express",
+"lat": 25.02264,
+"lng": 121.53452,
+"img": "https://assets.tw.live/images/taipei/BOT011.jpg"
+},
+{
+"id": "BOT012",
+"code": "012",
+"name": "012-建國快辛亥",
+"zone": "tunnel",
+"lat": 25.02242,
+"lng": 121.53637,
+"img": "https://assets.tw.live/images/taipei/BOT012.jpg"
+},
+{
+"id": "BOT013",
+"code": "013",
+"name": "013-建國快和平",
+"zone": "central",
+"lat": 25.02576,
+"lng": 121.53751,
+"img": "https://assets.tw.live/images/taipei/BOT013.jpg"
+},
+{
+"id": "BOT014",
+"code": "014",
+"name": "014-建國快信義",
+"zone": "central",
+"lat": 25.03347,
+"lng": 121.53765,
+"img": "https://assets.tw.live/images/taipei/BOT014.jpg"
+},
+{
+"id": "BOT015",
+"code": "015",
+"name": "015-建國快仁愛",
+"zone": "central",
+"lat": 25.03807,
+"lng": 121.53798,
+"img": "https://assets.tw.live/images/taipei/BOT015.jpg"
+},
+{
+"id": "BOT016",
+"code": "016",
+"name": "016-建國快忠孝",
+"zone": "central",
+"lat": 25.0416,
+"lng": 121.53701,
+"img": "https://assets.tw.live/images/taipei/BOT016.jpg"
+},
+{
+"id": "BOT017",
+"code": "017",
+"name": "017-建國快長安",
+"zone": "central",
+"lat": 25.04848,
+"lng": 121.53684,
+"img": "https://assets.tw.live/images/taipei/BOT017.jpg"
+},
+{
+"id": "BOT018",
+"code": "018",
+"name": "018-建國快南京",
+"zone": "central",
+"lat": 25.05187,
+"lng": 121.53661,
+"img": "https://assets.tw.live/images/taipei/BOT018.jpg"
+},
+{
+"id": "BOT019",
+"code": "019",
+"name": "019-建國快民生",
+"zone": "central",
+"lat": 25.05801,
+"lng": 121.53703,
+"img": "https://assets.tw.live/images/taipei/BOT019.jpg"
+},
+{
+"id": "BOT020",
+"code": "020",
+"name": "020-建國快民權",
+"zone": "central",
+"lat": 25.06228,
+"lng": 121.53692,
+"img": "https://assets.tw.live/images/taipei/BOT020.jpg"
+},
+{
+"id": "BOT021",
+"code": "021",
+"name": "021-民族松江",
+"zone": "north",
+"lat": 25.06831,
+"lng": 121.53295,
+"img": "https://assets.tw.live/images/taipei/BOT021.jpg"
+},
+{
+"id": "BOT022",
+"code": "022",
+"name": "022-建國快圓山匝道",
+"zone": "north",
+"lat": 25.07116,
+"lng": 121.5336,
+"img": "https://assets.tw.live/images/taipei/BOT022.jpg"
+},
+{
+"id": "BOT023",
+"code": "023",
+"name": "023-水源快永福橋",
+"zone": "express",
+"lat": 25.01201,
+"lng": 121.52814,
+"img": "https://assets.tw.live/images/taipei/BOT023.jpg"
+},
+{
+"id": "BOT024",
+"code": "024",
+"name": "024-水源快福和橋",
+"zone": "express",
+"lat": 25.00863,
+"lng": 121.53241,
+"img": "https://assets.tw.live/images/taipei/BOT024.jpg"
+},
+{
+"id": "BOT025",
+"code": "025",
+"name": "025-基隆快羅斯",
+"zone": "south",
+"lat": 25.01134,
+"lng": 121.53717,
+"img": "https://assets.tw.live/images/taipei/BOT025.jpg"
+},
+{
+"id": "BOT026",
+"code": "026",
+"name": "026-基隆快辛亥",
+"zone": "tunnel",
+"lat": 25.019,
+"lng": 121.5468,
+"img": "https://assets.tw.live/images/taipei/BOT026.jpg"
+},
+{
+"id": "BOT027",
+"code": "027",
+"name": "027-市民快環河",
+"zone": "express",
+"lat": 25.05081,
+"lng": 121.50691,
+"img": "https://assets.tw.live/images/taipei/BOT027.jpg"
+},
+{
+"id": "BOT028",
+"code": "028",
+"name": "028-市民快中山",
+"zone": "express",
+"lat": 25.04812,
+"lng": 121.52089,
+"img": "https://assets.tw.live/images/taipei/BOT028.jpg"
+},
+{
+"id": "BOT029",
+"code": "029",
+"name": "029-市民快敦化",
+"zone": "express",
+"lat": 25.04494,
+"lng": 121.54896,
+"img": "https://assets.tw.live/images/taipei/BOT029.jpg"
+},
+{
+"id": "BOT030",
+"code": "030",
+"name": "030-市民快松江",
+"zone": "express",
+"lat": 25.04531,
+"lng": 121.53274,
+"img": "https://assets.tw.live/images/taipei/BOT030.jpg"
+},
+{
+"id": "BOT031",
+"code": "031",
+"name": "031-市民快永吉",
+"zone": "xinyi",
+"lat": 25.04468,
+"lng": 121.56501,
+"img": "https://assets.tw.live/images/taipei/BOT031.jpg"
+},
+{
+"id": "BOT032",
+"code": "032",
+"name": "032-市民快重慶匝道",
+"zone": "express",
+"lat": 25.04949,
+"lng": 121.51298,
+"img": "https://assets.tw.live/images/taipei/BOT032.jpg"
+},
+{
+"id": "BOT033",
+"code": "033",
+"name": "033-市民快新生匝道",
+"zone": "express",
+"lat": 25.04608,
+"lng": 121.5302,
+"img": "https://assets.tw.live/images/taipei/BOT033.jpg"
+},
+{
+"id": "BOT034",
+"code": "034",
+"name": "034-市民快建國北匝道",
+"zone": "express",
+"lat": 25.04472,
+"lng": 121.53684,
+"img": "https://assets.tw.live/images/taipei/BOT034.jpg"
+},
+{
+"id": "BOT035",
+"code": "035",
+"name": "035-市民快光復匝道",
+"zone": "xinyi",
+"lat": 25.0449,
+"lng": 121.55694,
+"img": "https://assets.tw.live/images/taipei/BOT035.jpg"
+},
+{
+"id": "BOT036",
+"code": "036",
+"name": "036-市民快正氣橋上層",
+"zone": "xinyi",
+"lat": 25.04581,
+"lng": 121.56735,
+"img": "https://assets.tw.live/images/taipei/BOT036.jpg"
+},
+{
+"id": "BOT037",
+"code": "037",
+"name": "037-市民快麥帥一橋",
+"zone": "express",
+"lat": 25.05122,
+"lng": 121.57072,
+"img": "https://assets.tw.live/images/taipei/BOT037.jpg"
+},
+{
+"id": "BOT038",
+"code": "038",
+"name": "038-基隆永吉",
+"zone": "xinyi",
+"lat": 25.04553,
+"lng": 121.56691,
+"img": "https://assets.tw.live/images/taipei/BOT038.jpg"
+},
+{
+"id": "BOT039",
+"code": "039",
+"name": "039-環河民生",
+"zone": "west",
+"lat": 25.05676,
+"lng": 121.50836,
+"img": "https://assets.tw.live/images/taipei/BOT039.jpg"
+},
+{
+"id": "BOT040",
+"code": "040",
+"name": "040-民權西台北橋",
+"zone": "central",
+"lat": 25.06341,
+"lng": 121.50877,
+"img": "https://assets.tw.live/images/taipei/BOT040.jpg"
+},
+{
+"id": "BOT041",
+"code": "041",
+"name": "041-環河北敦煌",
+"zone": "north",
+"lat": 25.07613,
+"lng": 121.50856,
+"img": "https://assets.tw.live/images/taipei/BOT041.jpg"
+},
+{
+"id": "BOT042",
+"code": "042",
+"name": "042-承德中正",
+"zone": "north",
+"lat": 25.091,
+"lng": 121.516,
+"img": "https://assets.tw.live/images/taipei/BOT042.jpg"
+},
+{
+"id": "BOT043",
+"code": "043",
+"name": "043-重慶北交流道",
+"zone": "north",
+"lat": 25.08125,
+"lng": 121.51304,
+"img": "https://assets.tw.live/images/taipei/BOT043.jpg"
+},
+{
+"id": "BOT044",
+"code": "044",
+"name": "044-圓山中山橋",
+"zone": "north",
+"lat": 25.07628,
+"lng": 121.52531,
+"img": "https://assets.tw.live/images/taipei/BOT044.jpg"
+},
+{
+"id": "BOT045",
+"code": "045",
+"name": "045-大直橋",
+"zone": "north",
+"lat": 25.07703,
+"lng": 121.54469,
+"img": "https://assets.tw.live/images/taipei/BOT045.jpg"
+},
+{
+"id": "BOT046",
+"code": "046",
+"name": "046-民權撫遠",
+"zone": "central",
+"lat": 25.06331,
+"lng": 121.56593,
+"img": "https://assets.tw.live/images/taipei/BOT046.jpg"
+},
+{
+"id": "BOT047",
+"code": "047",
+"name": "047-麥帥二橋松山抽水站",
+"zone": "express",
+"lat": 25.05473,
+"lng": 121.57016,
+"img": "https://assets.tw.live/images/taipei/BOT047.jpg"
+},
+{
+"id": "BOT048",
+"code": "048",
+"name": "048-中正重陽橋",
+"zone": "north",
+"lat": 25.08569,
+"lng": 121.5058,
+"img": "https://assets.tw.live/images/taipei/BOT048.jpg"
+},
+{
+"id": "BOT049",
+"code": "049",
+"name": "049-環東快堤頂匝道",
+"zone": "express",
+"lat": 25.05489,
+"lng": 121.5778,
+"img": "https://assets.tw.live/images/taipei/BOT049.jpg"
+},
+{
+"id": "BOT050",
+"code": "050",
+"name": "050-環東快舊宗匝道",
+"zone": "central",
+"lat": 25.0585,
+"lng": 121.58426,
+"img": "https://assets.tw.live/images/taipei/BOT050.jpg"
+},
+{
+"id": "BOT051",
+"code": "051",
+"name": "051-環東快成功路",
+"zone": "central",
+"lat": 25.0611,
+"lng": 121.59103,
+"img": "https://assets.tw.live/images/taipei/BOT051.jpg"
+},
+{
+"id": "BOT052",
+"code": "052",
+"name": "052-環東快出城往東",
+"zone": "central",
+"lat": 25.05835,
+"lng": 121.6003,
+"img": "https://assets.tw.live/images/taipei/BOT052.jpg"
+},
+{
+"id": "BOT053",
+"code": "053",
+"name": "053-環東麥帥二橋往堤頂",
+"zone": "express",
+"lat": 25.05831,
+"lng": 121.57363,
+"img": "https://assets.tw.live/images/taipei/BOT053.jpg"
+},
+{
+"id": "BOT054",
+"code": "054",
+"name": "054-環東快成功橋",
+"zone": "central",
+"lat": 25.06018,
+"lng": 121.59171,
+"img": "https://assets.tw.live/images/taipei/BOT054.jpg"
+},
+{
+"id": "BOT055",
+"code": "055",
+"name": "055-環東快進城基河三期國宅",
+"zone": "central",
+"lat": 25.05843,
+"lng": 121.60127,
+"img": "https://assets.tw.live/images/taipei/BOT055.jpg"
+},
+{
+"id": "BOT056",
+"code": "056",
+"name": "056-環東快進城南湖大橋",
+"zone": "central",
+"lat": 25.06134,
+"lng": 121.61118,
+"img": "https://assets.tw.live/images/taipei/BOT056.jpg"
+},
+{
+"id": "BOT057",
+"code": "057",
+"name": "057-環東快經貿一路匝道",
+"zone": "central",
+"lat": 25.0629,
+"lng": 121.6162,
+"img": "https://assets.tw.live/images/taipei/BOT057.jpg"
+},
+{
+"id": "BOT058",
+"code": "058",
+"name": "058-三重南港",
+"zone": "central",
+"lat": 25.05497,
+"lng": 121.61406,
+"img": "https://assets.tw.live/images/taipei/BOT058.jpg"
+},
+{
+"id": "BOT059",
+"code": "059",
+"name": "059-經貿二南港",
+"zone": "central",
+"lat": 25.0551,
+"lng": 121.61664,
+"img": "https://assets.tw.live/images/taipei/BOT059.jpg"
+},
+{
+"id": "BOT060",
+"code": "060",
+"name": "060-環東匝道",
+"zone": "central",
+"lat": 25.0594,
+"lng": 121.61936,
+"img": "https://assets.tw.live/images/taipei/BOT060.jpg"
+},
+{
+"id": "BOT061",
+"code": "061",
+"name": "061-南湖大橋三重路",
+"zone": "central",
+"lat": 25.0606,
+"lng": 121.61449,
+"img": "https://assets.tw.live/images/taipei/BOT061.jpg"
+},
+{
+"id": "BOT063",
+"code": "063",
+"name": "063-洲美快道福國匝道",
+"zone": "north",
+"lat": 25.10125,
+"lng": 121.49914,
+"img": "https://assets.tw.live/images/taipei/BOT063.jpg"
+},
+{
+"id": "BOT064",
+"code": "064",
+"name": "064-洲美快13號道路匝道前",
+"zone": "north",
+"lat": 25.10614,
+"lng": 121.49911,
+"img": "https://assets.tw.live/images/taipei/BOT064.jpg"
+},
+{
+"id": "BOT065",
+"code": "065",
+"name": "065-洲美快焚化爐前",
+"zone": "north",
+"lat": 25.10812,
+"lng": 121.49866,
+"img": "https://assets.tw.live/images/taipei/BOT065.jpg"
+},
+{
+"id": "BOT066",
+"code": "066",
+"name": "066-洲美快13號道路",
+"zone": "north",
+"lat": 25.11204,
+"lng": 121.49866,
+"img": "https://assets.tw.live/images/taipei/BOT066.jpg"
+},
+{
+"id": "BOT067",
+"code": "067",
+"name": "067-洲美快大業路匝道",
+"zone": "north",
+"lat": 25.11696,
+"lng": 121.49969,
+"img": "https://assets.tw.live/images/taipei/BOT067.jpg"
+},
+{
+"id": "BOT068",
+"code": "068",
+"name": "068-大業大度",
+"zone": "north",
+"lat": 25.12114,
+"lng": 121.49967,
+"img": "https://assets.tw.live/images/taipei/BOT068.jpg"
+},
+{
+"id": "BOT069",
+"code": "069",
+"name": "069-環河北中正",
+"zone": "north",
+"lat": 25.08572,
+"lng": 121.50554,
+"img": "https://assets.tw.live/images/taipei/BOT069.jpg"
+},
+{
+"id": "BOT070",
+"code": "070",
+"name": "070-延平社中",
+"zone": "north",
+"lat": 25.0905,
+"lng": 121.50104,
+"img": "https://assets.tw.live/images/taipei/BOT070.jpg"
+},
+{
+"id": "BOT071",
+"code": "071",
+"name": "071-延平北通河西",
+"zone": "north",
+"lat": 25.09383,
+"lng": 121.49755,
+"img": "https://assets.tw.live/images/taipei/BOT071.jpg"
+},
+{
+"id": "BOT072",
+"code": "072",
+"name": "072-延平北通河西(堤防)",
+"zone": "north",
+"lat": 25.09438,
+"lng": 121.49735,
+"img": "https://assets.tw.live/images/taipei/BOT072.jpg"
+},
+{
+"id": "BOT073",
+"code": "073",
+"name": "073-信義快萬芳交流道",
+"zone": "south",
+"lat": 25.00424,
+"lng": 121.58038,
+"img": "https://assets.tw.live/images/taipei/BOT073.jpg"
+},
+{
+"id": "BOT074",
+"code": "074",
+"name": "074-信義松德",
+"zone": "xinyi",
+"lat": 25.03312,
+"lng": 121.57414,
+"img": "https://assets.tw.live/images/taipei/BOT074.jpg"
+},
+{
+"id": "BOT075",
+"code": "075",
+"name": "075-信義松仁",
+"zone": "xinyi",
+"lat": 25.03261,
+"lng": 121.56818,
+"img": "https://assets.tw.live/images/taipei/BOT075.jpg"
+},
+{
+"id": "BOT076",
+"code": "076",
+"name": "076-新生高圓山",
+"zone": "express",
+"lat": 25.07435,
+"lng": 121.52565,
+"img": "https://assets.tw.live/images/taipei/BOT076.jpg"
+},
+{
+"id": "BOT077",
+"code": "077",
+"name": "077-環河快詔安街",
+"zone": "west",
+"lat": 25.024,
+"lng": 121.51461,
+"img": "https://assets.tw.live/images/taipei/BOT077.jpg"
+},
+{
+"id": "BOT078",
+"code": "078",
+"name": "078-環河快泉州街",
+"zone": "west",
+"lat": 25.02408,
+"lng": 121.51218,
+"img": "https://assets.tw.live/images/taipei/BOT078.jpg"
+},
+{
+"id": "BOT079",
+"code": "079",
+"name": "079-復興辛亥",
+"zone": "tunnel",
+"lat": 25.02157,
+"lng": 121.5433,
+"img": "https://assets.tw.live/images/taipei/BOT079.jpg"
+},
+{
+"id": "BOT080",
+"code": "080",
+"name": "080-環河快貴陽匝道",
+"zone": "west",
+"lat": 25.03858,
+"lng": 121.49559,
+"img": "https://assets.tw.live/images/taipei/BOT080.jpg"
+},
+{
+"id": "BOT081",
+"code": "081",
+"name": "081-環河快萬板大橋",
+"zone": "west",
+"lat": 25.03029,
+"lng": 121.48814,
+"img": "https://assets.tw.live/images/taipei/BOT081.jpg"
+},
+{
+"id": "BOT082",
+"code": "082",
+"name": "082-環河快華翠大橋",
+"zone": "west",
+"lat": 25.02756,
+"lng": 121.48926,
+"img": "https://assets.tw.live/images/taipei/BOT082.jpg"
+},
+{
+"id": "BOT083",
+"code": "083",
+"name": "083-環河快青年路口",
+"zone": "central",
+"lat": 25.01991,
+"lng": 121.50535,
+"img": "https://assets.tw.live/images/taipei/BOT083.jpg"
+},
+{
+"id": "BOT084",
+"code": "084",
+"name": "084-水源快溪州街口",
+"zone": "express",
+"lat": 25.00594,
+"lng": 121.5342,
+"img": "https://assets.tw.live/images/taipei/BOT084.jpg"
+},
+{
+"id": "BOT085",
+"code": "085",
+"name": "085-水源快景美出口匝道",
+"zone": "express",
+"lat": 24.99786,
+"lng": 121.53564,
+"img": "https://assets.tw.live/images/taipei/BOT085.jpg"
+},
+{
+"id": "BOT086",
+"code": "086",
+"name": "086-水源快景美入口匝道",
+"zone": "express",
+"lat": 25.00006,
+"lng": 121.53529,
+"img": "https://assets.tw.live/images/taipei/BOT086.jpg"
+},
+{
+"id": "BOT087",
+"code": "087",
+"name": "087-基隆快樂業街口",
+"zone": "central",
+"lat": 25.02227,
+"lng": 121.55021,
+"img": "https://assets.tw.live/images/taipei/BOT087.jpg"
+},
+{
+"id": "BOT088",
+"code": "088",
+"name": "088-基隆快敦化南路",
+"zone": "central",
+"lat": 25.02106,
+"lng": 121.54863,
+"img": "https://assets.tw.live/images/taipei/BOT088.jpg"
+},
+{
+"id": "BOT089",
+"code": "089",
+"name": "089-基隆快辛亥出口匝道",
+"zone": "tunnel",
+"lat": 25.01487,
+"lng": 121.54171,
+"img": "https://assets.tw.live/images/taipei/BOT089.jpg"
+},
+{
+"id": "BOT090",
+"code": "090",
+"name": "090-建國快松江",
+"zone": "north",
+"lat": 25.06733,
+"lng": 121.53398,
+"img": "https://assets.tw.live/images/taipei/BOT090.jpg"
+},
+{
+"id": "BOT091",
+"code": "091",
+"name": "091-中山北安",
+"zone": "north",
+"lat": 25.07596,
+"lng": 121.5268,
+"img": "https://assets.tw.live/images/taipei/BOT091.jpg"
+},
+{
+"id": "BOT092",
+"code": "092",
+"name": "092-復北隧道南口-民族復興",
+"zone": "tunnel",
+"lat": 25.06659,
+"lng": 121.54437,
+"img": "https://assets.tw.live/images/taipei/BOT092.jpg"
+},
+{
+"id": "BOT093",
+"code": "093",
+"name": "093-復北隧道北向0K+500M",
+"zone": "tunnel",
+"lat": 25.06731,
+"lng": 121.54436,
+"img": "https://assets.tw.live/images/taipei/BOT093.jpg"
+},
+{
+"id": "BOT094",
+"code": "094",
+"name": "094-復北隧道北向0K+623M",
+"zone": "tunnel",
+"lat": 25.06968,
+"lng": 121.54443,
+"img": "https://assets.tw.live/images/taipei/BOT094.jpg"
+},
+{
+"id": "BOT095",
+"code": "095",
+"name": "095-復北隧道北向0K+750M",
+"zone": "tunnel",
+"lat": 25.06955,
+"lng": 121.54432,
+"img": "https://assets.tw.live/images/taipei/BOT095.jpg"
+},
+{
+"id": "BOT096",
+"code": "096",
+"name": "096-復北隧道北向0K+876M",
+"zone": "tunnel",
+"lat": 25.07061,
+"lng": 121.54431,
+"img": "https://assets.tw.live/images/taipei/BOT096.jpg"
+},
+{
+"id": "BOT097",
+"code": "097",
+"name": "097-復北隧道北口-濱江大直橋",
+"zone": "tunnel",
+"lat": 25.07197,
+"lng": 121.54417,
+"img": "https://assets.tw.live/images/taipei/BOT097.jpg"
+},
+{
+"id": "BOT098",
+"code": "098",
+"name": "098-復北隧道南向0K+955M",
+"zone": "tunnel",
+"lat": 25.07127,
+"lng": 121.54426,
+"img": "https://assets.tw.live/images/taipei/BOT098.jpg"
+},
+{
+"id": "BOT099",
+"code": "099",
+"name": "099-復北隧道南向0K+830M",
+"zone": "tunnel",
+"lat": 25.07019,
+"lng": 121.54425,
+"img": "https://assets.tw.live/images/taipei/BOT099.jpg"
+},
+{
+"id": "BOT100",
+"code": "100",
+"name": "100-復北隧道南向0K+705M",
+"zone": "tunnel",
+"lat": 25.06915,
+"lng": 121.54423,
+"img": "https://assets.tw.live/images/taipei/BOT100.jpg"
+},
+{
+"id": "BOT101",
+"code": "101",
+"name": "101-復北隧道南向0K+580M",
+"zone": "tunnel",
+"lat": 25.06803,
+"lng": 121.54425,
+"img": "https://assets.tw.live/images/taipei/BOT101.jpg"
+},
+{
+"id": "BOT102",
+"code": "102",
+"name": "102-東湖隧道北向0K+295M",
+"zone": "tunnel",
+"lat": 25.08091,
+"lng": 121.60913,
+"img": "https://assets.tw.live/images/taipei/BOT102.jpg"
+},
+{
+"id": "BOT103",
+"code": "103",
+"name": "103-東湖隧道南向0K+593M",
+"zone": "tunnel",
+"lat": 25.07939,
+"lng": 121.61074,
+"img": "https://assets.tw.live/images/taipei/BOT103.jpg"
+},
+{
+"id": "BOT104",
+"code": "104",
+"name": "104-東湖隧道南向0K+770M",
+"zone": "tunnel",
+"lat": 25.07823,
+"lng": 121.61263,
+"img": "https://assets.tw.live/images/taipei/BOT104.jpg"
+},
+{
+"id": "BOT105",
+"code": "105",
+"name": "105-東湖隧道北向1K+115M",
+"zone": "tunnel",
+"lat": 25.07838,
+"lng": 121.61605,
+"img": "https://assets.tw.live/images/taipei/BOT105.jpg"
+},
+{
+"id": "BOT106",
+"code": "106",
+"name": "106-東湖隧道南向1K+245M",
+"zone": "tunnel",
+"lat": 25.07861,
+"lng": 121.61745,
+"img": "https://assets.tw.live/images/taipei/BOT106.jpg"
+},
+{
+"id": "BOT107",
+"code": "107",
+"name": "107-東湖隧道北向1K+500M",
+"zone": "tunnel",
+"lat": 25.07963,
+"lng": 121.61963,
+"img": "https://assets.tw.live/images/taipei/BOT107.jpg"
+},
+{
+"id": "BOT108",
+"code": "108",
+"name": "108-東湖隧道北向1K+777M",
+"zone": "tunnel",
+"lat": 25.07864,
+"lng": 121.62226,
+"img": "https://assets.tw.live/images/taipei/BOT108.jpg"
+},
+{
+"id": "BOT109",
+"code": "109",
+"name": "109-內湖環山",
+"zone": "neihu",
+"lat": 25.08215,
+"lng": 121.56531,
+"img": "https://assets.tw.live/images/taipei/BOT109.jpg"
+},
+{
+"id": "BOT110",
+"code": "110",
+"name": "110-堤頂樂群一",
+"zone": "express",
+"lat": 25.07732,
+"lng": 121.57003,
+"img": "https://assets.tw.live/images/taipei/BOT110.jpg"
+},
+{
+"id": "BOT111",
+"code": "111",
+"name": "111-堤頂基湖(東南角)",
+"zone": "express",
+"lat": 25.0786,
+"lng": 121.56413,
+"img": "https://assets.tw.live/images/taipei/BOT111.jpg"
+},
+{
+"id": "BOT112",
+"code": "112",
+"name": "112-堤頂基湖(西南角)",
+"zone": "express",
+"lat": 25.07897,
+"lng": 121.56396,
+"img": "https://assets.tw.live/images/taipei/BOT112.jpg"
+},
+{
+"id": "BOT113",
+"code": "113",
+"name": "113-瑞光港墘(台北登峰)",
+"zone": "neihu",
+"lat": 25.07623,
+"lng": 121.57481,
+"img": "https://assets.tw.live/images/taipei/BOT113.jpg"
+},
+{
+"id": "BOT114",
+"code": "114",
+"name": "114-港墘路220號(遠傳港墘大樓)",
+"zone": "neihu",
+"lat": 25.07532,
+"lng": 121.57355,
+"img": "https://assets.tw.live/images/taipei/BOT114.jpg"
+},
+{
+"id": "BOT115",
+"code": "115",
+"name": "115-舊宗路2段181巷口",
+"zone": "neihu",
+"lat": 25.07167,
+"lng": 121.57441,
+"img": "https://assets.tw.live/images/taipei/BOT115.jpg"
+},
+{
+"id": "BOT117",
+"code": "117",
+"name": "117- 舊宗路2段與民權東路6段11巷25弄口",
+"zone": "neihu",
+"lat": 25.06752,
+"lng": 121.57475,
+"img": "https://assets.tw.live/images/taipei/BOT117.jpg"
+},
+{
+"id": "BOT119",
+"code": "119",
+"name": "119-民權舊宗路口",
+"zone": "neihu",
+"lat": 25.06558,
+"lng": 121.5752,
+"img": "https://assets.tw.live/images/taipei/BOT119.jpg"
+},
+{
+"id": "BOT120",
+"code": "120",
+"name": "120-民權東路6段與堤頂大道1段路口號誌桿",
+"zone": "express",
+"lat": 25.06488,
+"lng": 121.57226,
+"img": "https://assets.tw.live/images/taipei/BOT120.jpg"
+},
+{
+"id": "BOT121",
+"code": "121",
+"name": "121-木柵路1段與木柵路1段76巷口號誌桿",
+"zone": "south",
+"lat": 24.98746,
+"lng": 121.55016,
+"img": "https://assets.tw.live/images/taipei/BOT121.jpg"
+},
+{
+"id": "BOT122",
+"code": "122",
+"name": "122-新明路成美橋",
+"zone": "central",
+"lat": 25.05563,
+"lng": 121.58223,
+"img": "https://assets.tw.live/images/taipei/BOT122.jpg"
+},
+{
+"id": "BOT124",
+"code": "124",
+"name": "124-康寧東湖",
+"zone": "neihu",
+"lat": 25.06899,
+"lng": 121.61218,
+"img": "https://assets.tw.live/images/taipei/BOT124.jpg"
+},
+{
+"id": "BOT125",
+"code": "125",
+"name": "125-二殯西北角(辛亥路三段330號)",
+"zone": "tunnel",
+"lat": 25.01375,
+"lng": 121.55308,
+"img": "https://assets.tw.live/images/taipei/BOT125.jpg"
+},
+{
+"id": "BOT126",
+"code": "126",
+"name": "126-芳蘭路-基隆路三段155巷176弄",
+"zone": "south",
+"lat": 25.01431,
+"lng": 121.54695,
+"img": "https://assets.tw.live/images/taipei/BOT126.jpg"
+},
+{
+"id": "BOT127",
+"code": "127",
+"name": "127-辛亥路-芳蘭路(門架上)",
+"zone": "tunnel",
+"lat": 25.01694,
+"lng": 121.54904,
+"img": "https://assets.tw.live/images/taipei/BOT127.jpg"
+},
+{
+"id": "BOT128",
+"code": "128",
+"name": "128-信義松智東南角",
+"zone": "xinyi",
+"lat": 25.03285,
+"lng": 121.56548,
+"img": "https://assets.tw.live/images/taipei/BOT128.jpg"
+},
+{
+"id": "BOT129",
+"code": "129",
+"name": "129-忠孝光復",
+"zone": "xinyi",
+"lat": 25.0414,
+"lng": 121.55773,
+"img": "https://assets.tw.live/images/taipei/BOT129.jpg"
+},
+{
+"id": "BOT130",
+"code": "130",
+"name": "130-忠孝基隆",
+"zone": "xinyi",
+"lat": 25.04142,
+"lng": 121.56469,
+"img": "https://assets.tw.live/images/taipei/BOT130.jpg"
+},
+{
+"id": "BOT131",
+"code": "131",
+"name": "131-忠孝松山",
+"zone": "xinyi",
+"lat": 25.04091,
+"lng": 121.57809,
+"img": "https://assets.tw.live/images/taipei/BOT131.jpg"
+},
+{
+"id": "BOT132",
+"code": "132",
+"name": "132-仁愛光復",
+"zone": "xinyi",
+"lat": 25.03772,
+"lng": 121.55778,
+"img": "https://assets.tw.live/images/taipei/BOT132.jpg"
+},
+{
+"id": "BOT133",
+"code": "133",
+"name": "133-松高松智",
+"zone": "xinyi",
+"lat": 25.0392,
+"lng": 121.56557,
+"img": "https://assets.tw.live/images/taipei/BOT133.jpg"
+},
+{
+"id": "BOT134",
+"code": "134",
+"name": "134-松仁松壽",
+"zone": "xinyi",
+"lat": 25.03578,
+"lng": 121.56831,
+"img": "https://assets.tw.live/images/taipei/BOT134.jpg"
+},
+{
+"id": "BOT135",
+"code": "135",
+"name": "135-基隆信義",
+"zone": "xinyi",
+"lat": 25.03304,
+"lng": 121.55977,
+"img": "https://assets.tw.live/images/taipei/BOT135.jpg"
+},
+{
+"id": "BOT136",
+"code": "136",
+"name": "136-基隆光復",
+"zone": "xinyi",
+"lat": 25.03304,
+"lng": 121.55977,
+"img": "https://assets.tw.live/images/taipei/BOT136.jpg"
+},
+{
+"id": "BOT137",
+"code": "137",
+"name": "137-市府西南(松壽市府)",
+"zone": "xinyi",
+"lat": 25.03609,
+"lng": 121.56381,
+"img": "https://assets.tw.live/images/taipei/BOT137.jpg"
+},
+{
+"id": "BOT138",
+"code": "138",
+"name": "138-市府東南(松壽松智)",
+"zone": "xinyi",
+"lat": 25.03607,
+"lng": 121.56522,
+"img": "https://assets.tw.live/images/taipei/BOT138.jpg"
+},
+{
+"id": "BOT139",
+"code": "139",
+"name": "139-市府東北(松高松智)",
+"zone": "xinyi",
+"lat": 25.03887,
+"lng": 121.56527,
+"img": "https://assets.tw.live/images/taipei/BOT139.jpg"
+},
+{
+"id": "BOT140",
+"code": "140",
+"name": "140-市府西北(松高市府)",
+"zone": "xinyi",
+"lat": 25.03895,
+"lng": 121.56378,
+"img": "https://assets.tw.live/images/taipei/BOT140.jpg"
+},
+{
+"id": "BOT141",
+"code": "141",
+"name": "141-北安明水(近大直橋)",
+"zone": "neihu",
+"lat": 25.08575,
+"lng": 121.55158,
+"img": "https://assets.tw.live/images/taipei/BOT141.jpg"
+},
+{
+"id": "BOT142",
+"code": "142",
+"name": "142-北安明水(近自強隧道)",
+"zone": "tunnel",
+"lat": 25.08587,
+"lng": 121.55284,
+"img": "https://assets.tw.live/images/taipei/BOT142.jpg"
+},
+{
+"id": "BOT143",
+"code": "143",
+"name": "143-內湖堤頂(西側)",
+"zone": "express",
+"lat": 25.0842,
+"lng": 121.56076,
+"img": "https://assets.tw.live/images/taipei/BOT143.jpg"
+},
+{
+"id": "BOT145",
+"code": "145",
+"name": "145-內湖港墘",
+"zone": "neihu",
+"lat": 25.07961,
+"lng": 121.57659,
+"img": "https://assets.tw.live/images/taipei/BOT145.jpg"
+},
+{
+"id": "BOT146",
+"code": "146",
+"name": "146-成功文德",
+"zone": "neihu",
+"lat": 25.07931,
+"lng": 121.5896,
+"img": "https://assets.tw.live/images/taipei/BOT146.jpg"
+},
+{
+"id": "BOT147",
+"code": "147",
+"name": "147-明水樂群一路",
+"zone": "neihu",
+"lat": 25.07728,
+"lng": 121.5507,
+"img": "https://assets.tw.live/images/taipei/BOT147.jpg"
+},
+{
+"id": "BOT148",
+"code": "148",
+"name": "148-敬業三路樂群二路",
+"zone": "neihu",
+"lat": 25.07987,
+"lng": 121.55615,
+"img": "https://assets.tw.live/images/taipei/BOT148.jpg"
+},
+{
+"id": "BOT149",
+"code": "149",
+"name": "149-瑞光路478巷口",
+"zone": "neihu",
+"lat": 25.07896,
+"lng": 121.56943,
+"img": "https://assets.tw.live/images/taipei/BOT149.jpg"
+},
+{
+"id": "BOT150",
+"code": "150",
+"name": "150-瑞光陽光(瑞光社宅)",
+"zone": "neihu",
+"lat": 25.07357,
+"lng": 121.57906,
+"img": "https://assets.tw.live/images/taipei/BOT150.jpg"
+},
+{
+"id": "BOT151",
+"code": "151",
+"name": "151-堤頂大道樂群一路",
+"zone": "express",
+"lat": 25.07726,
+"lng": 121.56855,
+"img": "https://assets.tw.live/images/taipei/BOT151.jpg"
+},
+{
+"id": "BOT152",
+"code": "152",
+"name": "152-堤頂大道1段與港墘路口往北",
+"zone": "express",
+"lat": 25.07461,
+"lng": 121.5724,
+"img": "https://assets.tw.live/images/taipei/BOT152.jpg"
+},
+{
+"id": "BOT153",
+"code": "153",
+"name": "153-民權行愛",
+"zone": "neihu",
+"lat": 25.06675,
+"lng": 121.57833,
+"img": "https://assets.tw.live/images/taipei/BOT153.jpg"
+},
+{
+"id": "BOT154",
+"code": "154",
+"name": "154-民權瑞光",
+"zone": "neihu",
+"lat": 25.06863,
+"lng": 121.58398,
+"img": "https://assets.tw.live/images/taipei/BOT154.jpg"
+},
+{
+"id": "BOT155",
+"code": "155",
+"name": "155-民權成功",
+"zone": "neihu",
+"lat": 25.06905,
+"lng": 121.59059,
+"img": "https://assets.tw.live/images/taipei/BOT155.jpg"
+},
+{
+"id": "BOT156",
+"code": "156",
+"name": "156-舊宗新湖二路",
+"zone": "central",
+"lat": 25.06175,
+"lng": 121.57825,
+"img": "https://assets.tw.live/images/taipei/BOT156.jpg"
+},
+{
+"id": "BOT157",
+"code": "157",
+"name": "157-中山劍潭(東側)",
+"zone": "north",
+"lat": 25.08402,
+"lng": 121.52562,
+"img": "https://assets.tw.live/images/taipei/BOT157.jpg"
+},
+{
+"id": "BOT158",
+"code": "158",
+"name": "158-延平民權(進城)",
+"zone": "central",
+"lat": 25.06305,
+"lng": 121.51123,
+"img": "https://assets.tw.live/images/taipei/BOT158.jpg"
+},
+{
+"id": "BOT159",
+"code": "159",
+"name": "159-延平民權(出城)",
+"zone": "central",
+"lat": 25.06283,
+"lng": 121.51126,
+"img": "https://assets.tw.live/images/taipei/BOT159.jpg"
+},
+{
+"id": "BOT160",
+"code": "160",
+"name": "160-民權承德(西側)",
+"zone": "central",
+"lat": 25.06288,
+"lng": 121.51806,
+"img": "https://assets.tw.live/images/taipei/BOT160.jpg"
+},
+{
+"id": "BOT161",
+"code": "161",
+"name": "161-民權承德(東側)",
+"zone": "central",
+"lat": 25.06291,
+"lng": 121.51798,
+"img": "https://assets.tw.live/images/taipei/BOT161.jpg"
+},
+{
+"id": "BOT162",
+"code": "162",
+"name": "162-市民重慶(東側)",
+"zone": "west",
+"lat": 25.04928,
+"lng": 121.51336,
+"img": "https://assets.tw.live/images/taipei/BOT162.jpg"
+},
+{
+"id": "BOT163",
+"code": "163",
+"name": "163-市民承德(南側)",
+"zone": "west",
+"lat": 25.04877,
+"lng": 121.51635,
+"img": "https://assets.tw.live/images/taipei/BOT163.jpg"
+},
+{
+"id": "BOT164",
+"code": "164",
+"name": "164-市民承德(西側)",
+"zone": "west",
+"lat": 25.04855,
+"lng": 121.51642,
+"img": "https://assets.tw.live/images/taipei/BOT164.jpg"
+},
+{
+"id": "BOT165",
+"code": "165",
+"name": "165-市民中山(西南角)",
+"zone": "west",
+"lat": 25.04794,
+"lng": 121.52059,
+"img": "https://assets.tw.live/images/taipei/BOT165.jpg"
+},
+{
+"id": "BOT166",
+"code": "166",
+"name": "166-市民中山(西北角)",
+"zone": "west",
+"lat": 25.04813,
+"lng": 121.52059,
+"img": "https://assets.tw.live/images/taipei/BOT166.jpg"
+},
+{
+"id": "BOT167",
+"code": "167",
+"name": "167-重慶愛國(西側)",
+"zone": "west",
+"lat": 25.03531,
+"lng": 121.51226,
+"img": "https://assets.tw.live/images/taipei/BOT167.jpg"
+},
+{
+"id": "BOT168",
+"code": "168",
+"name": "168-師大汀州(南側)",
+"zone": "central",
+"lat": 25.02089,
+"lng": 121.52537,
+"img": "https://assets.tw.live/images/taipei/BOT168.jpg"
+},
+{
+"id": "BOT169",
+"code": "169",
+"name": "169-基隆路3段156巷",
+"zone": "central",
+"lat": 25.01591,
+"lng": 121.54248,
+"img": "https://assets.tw.live/images/taipei/BOT169.jpg"
+},
+{
+"id": "BOT170",
+"code": "170",
+"name": "170-基隆羅斯(台電綜合研究所頂樓)",
+"zone": "south",
+"lat": 25.01138,
+"lng": 121.53664,
+"img": "https://assets.tw.live/images/taipei/BOT170.jpg"
+},
+{
+"id": "BOT171",
+"code": "171",
+"name": "171-新生羅斯",
+"zone": "central",
+"lat": 25.01624,
+"lng": 121.53303,
+"img": "https://assets.tw.live/images/taipei/BOT171.jpg"
+},
+{
+"id": "BOT172",
+"code": "172",
+"name": "172-基隆羅斯(東南角)",
+"zone": "south",
+"lat": 25.01083,
+"lng": 121.53729,
+"img": "https://assets.tw.live/images/taipei/BOT172.jpg"
+},
+{
+"id": "BOT173",
+"code": "173",
+"name": "173-仁愛敦化(北側)",
+"zone": "central",
+"lat": 25.0383,
+"lng": 121.54871,
+"img": "https://assets.tw.live/images/taipei/BOT173.jpg"
+},
+{
+"id": "BOT174",
+"code": "174",
+"name": "174-仁愛敦化(西側)",
+"zone": "central",
+"lat": 25.03794,
+"lng": 121.54823,
+"img": "https://assets.tw.live/images/taipei/BOT174.jpg"
+},
+{
+"id": "BOT175",
+"code": "175",
+"name": "175-仁愛敦化(東側)",
+"zone": "central",
+"lat": 25.03785,
+"lng": 121.5494,
+"img": "https://assets.tw.live/images/taipei/BOT175.jpg"
+},
+{
+"id": "BOT176",
+"code": "176",
+"name": "176-仁愛敦化(南側)",
+"zone": "central",
+"lat": 25.03733,
+"lng": 121.54878,
+"img": "https://assets.tw.live/images/taipei/BOT176.jpg"
+},
+{
+"id": "BOT177",
+"code": "177",
+"name": "177-基隆路北往南主車道1(基隆忠孝)",
+"zone": "xinyi",
+"lat": 25.04132,
+"lng": 121.56439,
+"img": "https://assets.tw.live/images/taipei/BOT177.jpg"
+},
+{
+"id": "BOT178",
+"code": "178",
+"name": "178-基隆路北往南主車道2(基隆忠孝)",
+"zone": "xinyi",
+"lat": 25.04105,
+"lng": 121.56427,
+"img": "https://assets.tw.live/images/taipei/BOT178.jpg"
+},
+{
+"id": "BOT179",
+"code": "179",
+"name": "179-基隆路北往南主車道3(基隆忠孝)",
+"zone": "xinyi",
+"lat": 25.0411,
+"lng": 121.56427,
+"img": "https://assets.tw.live/images/taipei/BOT179.jpg"
+},
+{
+"id": "BOT180",
+"code": "180",
+"name": "180-基隆路北往南主車道4(基隆松高)",
+"zone": "xinyi",
+"lat": 25.03917,
+"lng": 121.56368,
+"img": "https://assets.tw.live/images/taipei/BOT180.jpg"
+},
+{
+"id": "BOT181",
+"code": "181",
+"name": "181-基隆路北往南主車道5(基隆松高)",
+"zone": "xinyi",
+"lat": 25.03919,
+"lng": 121.56352,
+"img": "https://assets.tw.live/images/taipei/BOT181.jpg"
+},
+{
+"id": "BOT182",
+"code": "182",
+"name": "182-基隆路北往南主車道6(基隆松壽)",
+"zone": "xinyi",
+"lat": 25.03594,
+"lng": 121.56149,
+"img": "https://assets.tw.live/images/taipei/BOT182.jpg"
+},
+{
+"id": "BOT183",
+"code": "183",
+"name": "183-基隆路北往南主車道7(基隆松壽)",
+"zone": "xinyi",
+"lat": 25.03586,
+"lng": 121.56141,
+"img": "https://assets.tw.live/images/taipei/BOT183.jpg"
+},
+{
+"id": "BOT184",
+"code": "184",
+"name": "184-基隆路北往南主車道8(基隆松壽)",
+"zone": "xinyi",
+"lat": 25.03572,
+"lng": 121.56134,
+"img": "https://assets.tw.live/images/taipei/BOT184.jpg"
+},
+{
+"id": "BOT185",
+"code": "185",
+"name": "185-基隆路南往北主車道1(基隆松壽)",
+"zone": "xinyi",
+"lat": 25.03592,
+"lng": 121.56119,
+"img": "https://assets.tw.live/images/taipei/BOT185.jpg"
+},
+{
+"id": "BOT186",
+"code": "186",
+"name": "186-基隆路南往北主車道2(基隆松壽)",
+"zone": "xinyi",
+"lat": 25.03582,
+"lng": 121.56113,
+"img": "https://assets.tw.live/images/taipei/BOT186.jpg"
+},
+{
+"id": "BOT187",
+"code": "187",
+"name": "187-基隆路南往北主車道3(基隆松壽)",
+"zone": "xinyi",
+"lat": 25.03576,
+"lng": 121.56109,
+"img": "https://assets.tw.live/images/taipei/BOT187.jpg"
+},
+{
+"id": "BOT188",
+"code": "188",
+"name": "188-基隆路南往北主車道4(基隆松高)",
+"zone": "xinyi",
+"lat": 25.03916,
+"lng": 121.56357,
+"img": "https://assets.tw.live/images/taipei/BOT188.jpg"
+},
+{
+"id": "BOT189",
+"code": "189",
+"name": "189-基隆路南往北主車道5(基隆松高)",
+"zone": "xinyi",
+"lat": 25.03916,
+"lng": 121.56362,
+"img": "https://assets.tw.live/images/taipei/BOT189.jpg"
+},
+{
+"id": "BOT190",
+"code": "190",
+"name": "190-基隆路南往北主車道6(基隆忠孝)",
+"zone": "xinyi",
+"lat": 25.04129,
+"lng": 121.56465,
+"img": "https://assets.tw.live/images/taipei/BOT190.jpg"
+},
+{
+"id": "BOT191",
+"code": "191",
+"name": "191-基隆路南往北主車道7(基隆忠孝)",
+"zone": "xinyi",
+"lat": 25.04121,
+"lng": 121.56459,
+"img": "https://assets.tw.live/images/taipei/BOT191.jpg"
+},
+{
+"id": "BOT192",
+"code": "192",
+"name": "192-基隆路南往北主車道8(基隆忠孝)",
+"zone": "xinyi",
+"lat": 25.04111,
+"lng": 121.56454,
+"img": "https://assets.tw.live/images/taipei/BOT192.jpg"
+},
+{
+"id": "BOT193",
+"code": "193",
+"name": "193-基隆路北往南混合車道1(基隆松高)",
+"zone": "xinyi",
+"lat": 25.03923,
+"lng": 121.56371,
+"img": "https://assets.tw.live/images/taipei/BOT193.jpg"
+},
+{
+"id": "BOT194",
+"code": "194",
+"name": "194-基隆路北往南混合車道2(基隆松高)",
+"zone": "xinyi",
+"lat": 25.03918,
+"lng": 121.5637,
+"img": "https://assets.tw.live/images/taipei/BOT194.jpg"
+},
+{
+"id": "BOT195",
+"code": "195",
+"name": "195-基隆路北往南混合車道3(基隆松壽)",
+"zone": "xinyi",
+"lat": 25.03562,
+"lng": 121.56127,
+"img": "https://assets.tw.live/images/taipei/BOT195.jpg"
+},
+{
+"id": "BOT196",
+"code": "196",
+"name": "196-基隆路北往南混合車道4(基隆松壽)",
+"zone": "xinyi",
+"lat": 25.03554,
+"lng": 121.56122,
+"img": "https://assets.tw.live/images/taipei/BOT196.jpg"
+},
+{
+"id": "BOT197",
+"code": "197",
+"name": "197-基隆路南往北混合車道1(基隆松壽)",
+"zone": "xinyi",
+"lat": 25.03569,
+"lng": 121.56106,
+"img": "https://assets.tw.live/images/taipei/BOT197.jpg"
+},
+{
+"id": "BOT198",
+"code": "198",
+"name": "198-基隆路南往北混合車道2(基隆松壽)",
+"zone": "xinyi",
+"lat": 25.0356,
+"lng": 121.56102,
+"img": "https://assets.tw.live/images/taipei/BOT198.jpg"
+},
+{
+"id": "BOT199",
+"code": "199",
+"name": "199-基隆路南往北混合車道3(基隆松高)",
+"zone": "xinyi",
+"lat": 25.03931,
+"lng": 121.56365,
+"img": "https://assets.tw.live/images/taipei/BOT199.jpg"
+},
+{
+"id": "BOT200",
+"code": "200",
+"name": "200-基隆路南往北混合車道4(基隆忠孝)",
+"zone": "xinyi",
+"lat": 25.04127,
+"lng": 121.56437,
+"img": "https://assets.tw.live/images/taipei/BOT200.jpg"
+},
+{
+"id": "BOT201",
+"code": "201",
+"name": "201-自強隧道往故宮入口0K+16M",
+"zone": "tunnel",
+"lat": 25.08717,
+"lng": 121.54957,
+"img": "https://assets.tw.live/images/taipei/BOT201.jpg"
+},
+{
+"id": "BOT202",
+"code": "202",
+"name": "202-自強隧道往故宮入口0K+240M",
+"zone": "tunnel",
+"lat": 25.09047,
+"lng": 121.5493,
+"img": "https://assets.tw.live/images/taipei/BOT202.jpg"
+},
+{
+"id": "BOT203",
+"code": "203",
+"name": "203-自強隧道往故宮入口0K+474M",
+"zone": "tunnel",
+"lat": 25.09348,
+"lng": 121.54897,
+"img": "https://assets.tw.live/images/taipei/BOT203.jpg"
+},
+{
+"id": "BOT204",
+"code": "204",
+"name": "204-自強隧道往大直入口0K+20M",
+"zone": "tunnel",
+"lat": 25.09413,
+"lng": 121.54851,
+"img": "https://assets.tw.live/images/taipei/BOT204.jpg"
+},
+{
+"id": "BOT205",
+"code": "205",
+"name": "205-自強隧道往大直入口0K+326M",
+"zone": "tunnel",
+"lat": 25.0924,
+"lng": 121.54864,
+"img": "https://assets.tw.live/images/taipei/BOT205.jpg"
+},
+{
+"id": "BOT206",
+"code": "206",
+"name": "206-自強隧道往大直入口0K+553M",
+"zone": "tunnel",
+"lat": 25.08982,
+"lng": 121.54881,
+"img": "https://assets.tw.live/images/taipei/BOT206.jpg"
+},
+{
+"id": "BOT207",
+"code": "207",
+"name": "207-辛亥隧道往木柵入口0K+7M",
+"zone": "tunnel",
+"lat": 25.01264,
+"lng": 121.55437,
+"img": "https://assets.tw.live/images/taipei/BOT207.jpg"
+},
+{
+"id": "BOT208",
+"code": "208",
+"name": "208-辛亥隧道往木柵入口0K+179M",
+"zone": "tunnel",
+"lat": 25.01147,
+"lng": 121.55556,
+"img": "https://assets.tw.live/images/taipei/BOT208.jpg"
+},
+{
+"id": "BOT209",
+"code": "209",
+"name": "209-辛亥隧道往木柵入口0K+331M",
+"zone": "tunnel",
+"lat": 25.00993,
+"lng": 121.55709,
+"img": "https://assets.tw.live/images/taipei/BOT209.jpg"
+},
+{
+"id": "BOT210",
+"code": "210",
+"name": "210-辛亥隧道往市區入口0K+7M",
+"zone": "tunnel",
+"lat": 25.01007,
+"lng": 121.55734,
+"img": "https://assets.tw.live/images/taipei/BOT210.jpg"
+},
+{
+"id": "BOT211",
+"code": "211",
+"name": "211-辛亥隧道往市區入口0K+160M",
+"zone": "tunnel",
+"lat": 25.01167,
+"lng": 121.55582,
+"img": "https://assets.tw.live/images/taipei/BOT211.jpg"
+},
+{
+"id": "BOT212",
+"code": "212",
+"name": "212-辛亥隧道往市區入口0K+355M",
+"zone": "tunnel",
+"lat": 25.01285,
+"lng": 121.55464,
+"img": "https://assets.tw.live/images/taipei/BOT212.jpg"
+},
+{
+"id": "BOT214",
+"code": "214",
+"name": "214-經貿二路157巷",
+"zone": "central",
+"lat": 25.05931,
+"lng": 121.61658,
+"img": "https://assets.tw.live/images/taipei/BOT214.jpg"
+},
+{
+"id": "BOT215",
+"code": "215",
+"name": "215-經貿二路105巷口",
+"zone": "central",
+"lat": 25.05811,
+"lng": 121.6165,
+"img": "https://assets.tw.live/images/taipei/BOT215.jpg"
+},
+{
+"id": "BOT216",
+"code": "216",
+"name": "216-南港路經貿一路",
+"zone": "central",
+"lat": 25.05475,
+"lng": 121.61872,
+"img": "https://assets.tw.live/images/taipei/BOT216.jpg"
+},
+{
+"id": "BOT217",
+"code": "217",
+"name": "217-南港路興中路",
+"zone": "central",
+"lat": 25.05444,
+"lng": 121.60739,
+"img": "https://assets.tw.live/images/taipei/BOT217.jpg"
+},
+{
+"id": "BOT218",
+"code": "218",
+"name": "218-經貿一路環東大道槽化島",
+"zone": "central",
+"lat": 25.06269,
+"lng": 121.61708,
+"img": "https://assets.tw.live/images/taipei/BOT218.jpg"
+},
+{
+"id": "BOT219",
+"code": "219",
+"name": "219-環東大道經貿二路出口匝道綠帶",
+"zone": "central",
+"lat": 25.06278,
+"lng": 121.61289,
+"img": "https://assets.tw.live/images/taipei/BOT219.jpg"
+},
+{
+"id": "BOT220",
+"code": "220",
+"name": "220-忠孝東研究院路(車行往北)",
+"zone": "central",
+"lat": 25.05317,
+"lng": 121.61623,
+"img": "https://assets.tw.live/images/taipei/BOT220.jpg"
+},
+{
+"id": "BOT221",
+"code": "221",
+"name": "221-龍門大樓頂樓",
+"zone": "west",
+"lat": 25.05042,
+"lng": 121.51086,
+"img": "https://assets.tw.live/images/taipei/BOT221.jpg"
+},
+{
+"id": "BOT222",
+"code": "222",
+"name": "222-向陽重陽",
+"zone": "central",
+"lat": 25.05472,
+"lng": 121.59467,
+"img": "https://assets.tw.live/images/taipei/BOT222.jpg"
+},
+{
+"id": "BOT223",
+"code": "223",
+"name": "223-新生高圓山橋",
+"zone": "express",
+"lat": 25.07372,
+"lng": 121.52581,
+"img": "https://assets.tw.live/images/taipei/BOT223.jpg"
+},
+{
+"id": "BOT224",
+"code": "224",
+"name": "224-新生高民族",
+"zone": "express",
+"lat": 25.06803,
+"lng": 121.52789,
+"img": "https://assets.tw.live/images/taipei/BOT224.jpg"
+},
+{
+"id": "BOT225",
+"code": "225",
+"name": "225-新生高民權",
+"zone": "express",
+"lat": 25.06264,
+"lng": 121.52753,
+"img": "https://assets.tw.live/images/taipei/BOT225.jpg"
+},
+{
+"id": "BOT226",
+"code": "226",
+"name": "226-新生高民生",
+"zone": "express",
+"lat": 25.05781,
+"lng": 121.52694,
+"img": "https://assets.tw.live/images/taipei/BOT226.jpg"
+},
+{
+"id": "BOT227",
+"code": "227",
+"name": "227-新生高南京",
+"zone": "express",
+"lat": 25.05236,
+"lng": 121.52806,
+"img": "https://assets.tw.live/images/taipei/BOT227.jpg"
+},
+{
+"id": "BOT228",
+"code": "228",
+"name": "228-新生高長安",
+"zone": "express",
+"lat": 25.04822,
+"lng": 121.52981,
+"img": "https://assets.tw.live/images/taipei/BOT228.jpg"
+},
+{
+"id": "BOT229",
+"code": "229",
+"name": "229-新生高忠孝",
+"zone": "express",
+"lat": 25.043,
+"lng": 121.52997,
+"img": "https://assets.tw.live/images/taipei/BOT229.jpg"
+},
+{
+"id": "BOT231",
+"code": "231",
+"name": "231-中山北路6段-福國路口",
+"zone": "north",
+"lat": 25.10256,
+"lng": 121.52525,
+"img": "https://assets.tw.live/images/taipei/BOT231.jpg"
+},
+{
+"id": "BOT232",
+"code": "232",
+"name": "232-中山北路-通河街口",
+"zone": "north",
+"lat": 25.07999,
+"lng": 121.5242,
+"img": "https://assets.tw.live/images/taipei/BOT232.jpg"
+},
+{
+"id": "BOT233",
+"code": "233",
+"name": "233-中山北路3段-民權東西路口",
+"zone": "central",
+"lat": 25.06302,
+"lng": 121.52249,
+"img": "https://assets.tw.live/images/taipei/BOT233.jpg"
+},
+{
+"id": "BOT234",
+"code": "234",
+"name": "234-至善路-福林路口",
+"zone": "north",
+"lat": 25.09935,
+"lng": 121.53664,
+"img": "https://assets.tw.live/images/taipei/BOT234.jpg"
+},
+{
+"id": "BOT235",
+"code": "235",
+"name": "235-福林路-雨農路-中正路口",
+"zone": "north",
+"lat": 25.09671,
+"lng": 121.53234,
+"img": "https://assets.tw.live/images/taipei/BOT235.jpg"
+},
+{
+"id": "BOT236",
+"code": "236",
+"name": "236-故宮路-至善路口",
+"zone": "north",
+"lat": 25.09831,
+"lng": 121.54646,
+"img": "https://assets.tw.live/images/taipei/BOT236.jpg"
+},
+{
+"id": "BOT237",
+"code": "237",
+"name": "237-北安路595巷口",
+"zone": "north",
+"lat": 25.082,
+"lng": 121.5488,
+"img": "https://assets.tw.live/images/taipei/BOT237.jpg"
+},
+{
+"id": "BOT238",
+"code": "238",
+"name": "238-濱江街-大直橋路口",
+"zone": "north",
+"lat": 25.07243,
+"lng": 121.54449,
+"img": "https://assets.tw.live/images/taipei/BOT238.jpg"
+},
+{
+"id": "BOT239",
+"code": "239",
+"name": "239- 濱江街150巷口",
+"zone": "north",
+"lat": 25.07258,
+"lng": 121.53666,
+"img": "https://assets.tw.live/images/taipei/BOT239.jpg"
+},
+{
+"id": "BOT240",
+"code": "240",
+"name": "240-濱江街大佳國小大門右側(號誌桿)",
+"zone": "north",
+"lat": 25.07314,
+"lng": 121.53564,
+"img": "https://assets.tw.live/images/taipei/BOT240.jpg"
+},
+{
+"id": "BOT241",
+"code": "241",
+"name": "241-民族東路-建國北路口",
+"zone": "north",
+"lat": 25.06827,
+"lng": 121.53316,
+"img": "https://assets.tw.live/images/taipei/BOT241.jpg"
+},
+{
+"id": "BOT242",
+"code": "242",
+"name": "242-松江路-民權東路口",
+"zone": "central",
+"lat": 25.06232,
+"lng": 121.53325,
+"img": "https://assets.tw.live/images/taipei/BOT242.jpg"
+},
+{
+"id": "BOT243",
+"code": "243",
+"name": "243-復興北路427巷(往北)",
+"zone": "central",
+"lat": 25.06331,
+"lng": 121.54433,
+"img": "https://assets.tw.live/images/taipei/BOT243.jpg"
+},
+{
+"id": "BOT244",
+"code": "244",
+"name": "244-民族西路-延平北路口",
+"zone": "north",
+"lat": 25.06869,
+"lng": 121.51073,
+"img": "https://assets.tw.live/images/taipei/BOT244.jpg"
+},
+{
+"id": "BOT245",
+"code": "245",
+"name": "245-復興北路427巷(往南)",
+"zone": "central",
+"lat": 25.06331,
+"lng": 121.54419,
+"img": "https://assets.tw.live/images/taipei/BOT245.jpg"
+},
+{
+"id": "BOT246",
+"code": "246",
+"name": "246-承德-庫倫",
+"zone": "north",
+"lat": 25.072,
+"lng": 121.51858,
+"img": "https://assets.tw.live/images/taipei/BOT246.jpg"
+},
+{
+"id": "BOT247",
+"code": "247",
+"name": "247-北安路-大直橋頭",
+"zone": "north",
+"lat": 25.07981,
+"lng": 121.54436,
+"img": "https://assets.tw.live/images/taipei/BOT247.jpg"
+},
+{
+"id": "BOT248",
+"code": "248",
+"name": "248-北安路-中山北路口",
+"zone": "north",
+"lat": 25.07651,
+"lng": 121.52714,
+"img": "https://assets.tw.live/images/taipei/BOT248.jpg"
+},
+{
+"id": "BOT249",
+"code": "249",
+"name": "249-中山北路-圓山隧道口",
+"zone": "tunnel",
+"lat": 25.07674,
+"lng": 121.52503,
+"img": "https://assets.tw.live/images/taipei/BOT249.jpg"
+},
+{
+"id": "BOT250",
+"code": "250",
+"name": "250-劍潭路-中山北路口",
+"zone": "north",
+"lat": 25.08421,
+"lng": 121.52536,
+"img": "https://assets.tw.live/images/taipei/BOT250.jpg"
+},
+{
+"id": "BOT251",
+"code": "251",
+"name": "251-劍潭路-承德路口",
+"zone": "north",
+"lat": 25.08425,
+"lng": 121.52363,
+"img": "https://assets.tw.live/images/taipei/BOT251.jpg"
+},
+{
+"id": "BOT252",
+"code": "252",
+"name": "252-民族西路承德路口",
+"zone": "north",
+"lat": 25.06853,
+"lng": 121.51853,
+"img": "https://assets.tw.live/images/taipei/BOT252.jpg"
+},
+{
+"id": "BOT253",
+"code": "253",
+"name": "253-民族西路-中山北路口",
+"zone": "north",
+"lat": 25.06852,
+"lng": 121.52278,
+"img": "https://assets.tw.live/images/taipei/BOT253.jpg"
+},
+{
+"id": "BOT254",
+"code": "254",
+"name": "254-民權東路三段-龍江路",
+"zone": "west",
+"lat": 25.03196,
+"lng": 121.51448,
+"img": "https://assets.tw.live/images/taipei/BOT254.jpg"
+},
+{
+"id": "BOT255",
+"code": "255",
+"name": "255-木柵秀明",
+"zone": "south",
+"lat": 24.9917,
+"lng": 121.57108,
+"img": "https://assets.tw.live/images/taipei/BOT255.jpg"
+},
+{
+"id": "BOT256",
+"code": "256",
+"name": "256-木柵焚化廠",
+"zone": "south",
+"lat": 25.00522,
+"lng": 121.58768,
+"img": "https://assets.tw.live/images/taipei/BOT256.jpg"
+},
+{
+"id": "BOT257",
+"code": "257",
+"name": "257-忠孝東路-松仁路口",
+"zone": "xinyi",
+"lat": 25.04087,
+"lng": 121.56891,
+"img": "https://assets.tw.live/images/taipei/BOT257.jpg"
+},
+{
+"id": "BOT258",
+"code": "258",
+"name": "258-民生東路-松江路口",
+"zone": "central",
+"lat": 25.05791,
+"lng": 121.53292,
+"img": "https://assets.tw.live/images/taipei/BOT258.jpg"
+},
+{
+"id": "BOT259",
+"code": "259",
+"name": "259-重慶北路-民權西路口",
+"zone": "central",
+"lat": 25.06315,
+"lng": 121.5138,
+"img": "https://assets.tw.live/images/taipei/BOT259.jpg"
+},
+{
+"id": "BOT260",
+"code": "260",
+"name": "260-重慶南路-和平西路口",
+"zone": "west",
+"lat": 25.02748,
+"lng": 121.5159,
+"img": "https://assets.tw.live/images/taipei/BOT260.jpg"
+},
+{
+"id": "BOT261",
+"code": "261",
+"name": "261-市民高架-西寧北路",
+"zone": "express",
+"lat": 25.05043,
+"lng": 121.50812,
+"img": "https://assets.tw.live/images/taipei/BOT261.jpg"
+},
+{
+"id": "BOT262",
+"code": "262",
+"name": "262-忠孝東路-復興南路口",
+"zone": "central",
+"lat": 25.0415,
+"lng": 121.54393,
+"img": "https://assets.tw.live/images/taipei/BOT262.jpg"
+},
+{
+"id": "BOT263",
+"code": "263",
+"name": "263-中華路-愛國西路口",
+"zone": "west",
+"lat": 25.0373,
+"lng": 121.50703,
+"img": "https://assets.tw.live/images/taipei/BOT263.jpg"
+},
+{
+"id": "BOT264",
+"code": "264",
+"name": "264-基隆路-和平東路口",
+"zone": "central",
+"lat": 25.02441,
+"lng": 121.55259,
+"img": "https://assets.tw.live/images/taipei/BOT264.jpg"
+},
+{
+"id": "BOT265",
+"code": "265",
+"name": "265-艋舺大道-和平西路二段",
+"zone": "west",
+"lat": 25.03385,
+"lng": 121.50481,
+"img": "https://assets.tw.live/images/taipei/BOT265.jpg"
+},
+{
+"id": "BOT266",
+"code": "266",
+"name": "266-基隆路-八德路口(高架第2層)",
+"zone": "express",
+"lat": 25.04958,
+"lng": 121.5696,
+"img": "https://assets.tw.live/images/taipei/BOT266.jpg"
+},
+{
+"id": "BOT267",
+"code": "267",
+"name": "267-市民高架道路(往東延吉街上方)",
+"zone": "express",
+"lat": 25.04441,
+"lng": 121.55246,
+"img": "https://assets.tw.live/images/taipei/BOT267.jpg"
+},
+{
+"id": "BOT268",
+"code": "268",
+"name": "268-基隆路口-八德路口(高架上層)",
+"zone": "express",
+"lat": 25.04925,
+"lng": 121.56939,
+"img": "https://assets.tw.live/images/taipei/BOT268.jpg"
+},
+{
+"id": "BOT269",
+"code": "269",
+"name": "269-市民大道-松信路口",
+"zone": "central",
+"lat": 25.04946,
+"lng": 121.57223,
+"img": "https://assets.tw.live/images/taipei/BOT269.jpg"
+},
+{
+"id": "BOT270",
+"code": "270",
+"name": "270-市民大道-松山路口",
+"zone": "central",
+"lat": 25.04818,
+"lng": 121.57771,
+"img": "https://assets.tw.live/images/taipei/BOT270.jpg"
+},
+{
+"id": "BOT271",
+"code": "271",
+"name": "271-市民大道-東新街口",
+"zone": "central",
+"lat": 25.04978,
+"lng": 121.58376,
+"img": "https://assets.tw.live/images/taipei/BOT271.jpg"
+},
+{
+"id": "BOT272",
+"code": "272",
+"name": "272-東新街-八德路口",
+"zone": "central",
+"lat": 25.05167,
+"lng": 121.5828,
+"img": "https://assets.tw.live/images/taipei/BOT272.jpg"
+},
+{
+"id": "BOT273",
+"code": "273",
+"name": "273-市民大道與向陽路口",
+"zone": "central",
+"lat": 25.05135,
+"lng": 121.59566,
+"img": "https://assets.tw.live/images/taipei/BOT273.jpg"
+},
+{
+"id": "BOT274",
+"code": "274",
+"name": "274-環河北路與民族西路口燈桿上",
+"zone": "north",
+"lat": 25.06854,
+"lng": 121.50911,
+"img": "https://assets.tw.live/images/taipei/BOT274.jpg"
+},
+{
+"id": "BOT275",
+"code": "275",
+"name": "275-市民大道-中南街口",
+"zone": "central",
+"lat": 25.05427,
+"lng": 121.61525,
+"img": "https://assets.tw.live/images/taipei/BOT275.jpg"
+},
+{
+"id": "BOT276",
+"code": "276",
+"name": "276-羅斯福路與萬盛街口",
+"zone": "south",
+"lat": 25.00797,
+"lng": 121.53823,
+"img": "https://assets.tw.live/images/taipei/BOT276.jpg"
+},
+{
+"id": "BOT277",
+"code": "277",
+"name": "277-信義路五段7號(台北101大樓)",
+"zone": "xinyi",
+"lat": 25.03384,
+"lng": 121.56469,
+"img": "https://assets.tw.live/images/taipei/BOT277.jpg"
+},
+{
+"id": "BOT278",
+"code": "278",
+"name": "278-重慶北路與南京西路",
+"zone": "west",
+"lat": 25.05406,
+"lng": 121.5144,
+"img": "https://assets.tw.live/images/taipei/BOT278.jpg"
+},
+{
+"id": "BOT279",
+"code": "279",
+"name": "279-基隆羅斯(平面北側)",
+"zone": "south",
+"lat": 25.01134,
+"lng": 121.53688,
+"img": "https://assets.tw.live/images/taipei/BOT279.jpg"
+},
+{
+"id": "BOT281",
+"code": "281",
+"name": "281-竹子湖派出所前",
+"zone": "north",
+"lat": 25.16757,
+"lng": 121.54007,
+"img": "https://assets.tw.live/images/taipei/BOT281.jpg"
+},
+{
+"id": "BOT282",
+"code": "282",
+"name": "282-仰德大道二段2巷口",
+"zone": "north",
+"lat": 25.10193,
+"lng": 121.5397,
+"img": "https://assets.tw.live/images/taipei/BOT282.jpg"
+},
+{
+"id": "BOT283",
+"code": "283",
+"name": "283-信義路四段-光復南路口",
+"zone": "xinyi",
+"lat": 25.0331,
+"lng": 121.5575,
+"img": "https://assets.tw.live/images/taipei/BOT283.jpg"
+},
+{
+"id": "BOT284",
+"code": "284",
+"name": "284-信義路-莊敬路口",
+"zone": "xinyi",
+"lat": 25.03297,
+"lng": 121.56134,
+"img": "https://assets.tw.live/images/taipei/BOT284.jpg"
+},
+{
+"id": "BOT285",
+"code": "285",
+"name": "285-昌吉街-重慶北路三段",
+"zone": "north",
+"lat": 25.066,
+"lng": 121.513,
+"img": "https://assets.tw.live/images/taipei/BOT285.jpg"
+},
+{
+"id": "BOT286",
+"code": "286",
+"name": "286-民生西路-延平北路口",
+"zone": "west",
+"lat": 25.057,
+"lng": 121.511,
+"img": "https://assets.tw.live/images/taipei/BOT286.jpg"
+},
+{
+"id": "BOT287",
+"code": "287",
+"name": "287-基隆路二段-嘉興街",
+"zone": "xinyi",
+"lat": 25.02731,
+"lng": 121.556,
+"img": "https://assets.tw.live/images/taipei/BOT287.jpg"
+},
+{
+"id": "BOT288",
+"code": "288",
+"name": "288-逸仙路-松高路口",
+"zone": "xinyi",
+"lat": 25.03919,
+"lng": 121.56158,
+"img": "https://assets.tw.live/images/taipei/BOT288.jpg"
+},
+{
+"id": "BOT289",
+"code": "289",
+"name": "289-承德路-石牌路口",
+"zone": "north",
+"lat": 25.112,
+"lng": 121.509,
+"img": "https://assets.tw.live/images/taipei/BOT289.jpg"
+},
+{
+"id": "BOT290",
+"code": "290",
+"name": "290-和平羅斯",
+"zone": "central",
+"lat": 25.027,
+"lng": 121.522,
+"img": "https://assets.tw.live/images/taipei/BOT290.jpg"
+},
+{
+"id": "BOT291",
+"code": "291",
+"name": "291-衡陽路-中華路一段路口",
+"zone": "west",
+"lat": 25.042,
+"lng": 121.508,
+"img": "https://assets.tw.live/images/taipei/BOT291.jpg"
+},
+{
+"id": "BOT292",
+"code": "292",
+"name": "292-成都路-昆明路口",
+"zone": "west",
+"lat": 25.04302,
+"lng": 121.50483,
+"img": "https://assets.tw.live/images/taipei/BOT292.jpg"
+},
+{
+"id": "BOT293",
+"code": "293",
+"name": "293-艋舺雙園",
+"zone": "west",
+"lat": 25.03,
+"lng": 121.493,
+"img": "https://assets.tw.live/images/taipei/BOT293.jpg"
+},
+{
+"id": "BOT294",
+"code": "294",
+"name": "294-汀州路-思源街口",
+"zone": "central",
+"lat": 25.015,
+"lng": 121.531,
+"img": "https://assets.tw.live/images/taipei/BOT294.jpg"
+},
+{
+"id": "BOT295",
+"code": "295",
+"name": "295-萬大路-東園街口",
+"zone": "west",
+"lat": 25.021,
+"lng": 121.498,
+"img": "https://assets.tw.live/images/taipei/BOT295.jpg"
+},
+{
+"id": "BOT296",
+"code": "296",
+"name": "296-仁愛路-金山南路口",
+"zone": "central",
+"lat": 25.0383,
+"lng": 121.5284,
+"img": "https://assets.tw.live/images/taipei/BOT296.jpg"
+},
+{
+"id": "BOT297",
+"code": "297",
+"name": "297-士東路-忠誠路口",
+"zone": "north",
+"lat": 25.112,
+"lng": 121.53,
+"img": "https://assets.tw.live/images/taipei/BOT297.jpg"
+},
+{
+"id": "BOT298",
+"code": "298",
+"name": "298-承德路-立賢路口",
+"zone": "north",
+"lat": 25.116,
+"lng": 121.504,
+"img": "https://assets.tw.live/images/taipei/BOT298.jpg"
+},
+{
+"id": "BOT299",
+"code": "299",
+"name": "299-民生東路限高器",
+"zone": "central",
+"lat": 25.05801,
+"lng": 121.52783,
+"img": "https://assets.tw.live/images/taipei/BOT299.jpg"
+},
+{
+"id": "BOT300",
+"code": "300",
+"name": "300-基隆松壽限高器",
+"zone": "xinyi",
+"lat": 25.0347,
+"lng": 121.56042,
+"img": "https://assets.tw.live/images/taipei/BOT300.jpg"
+},
+{
+"id": "BOT301",
+"code": "301",
+"name": "301-忠孝西路一段86號",
+"zone": "west",
+"lat": 25.0474,
+"lng": 121.51331,
+"img": "https://assets.tw.live/images/taipei/BOT301.jpg"
+},
+{
+"id": "BOT303",
+"code": "303",
+"name": "303-中華路1段2號西北角（國稅局1號）",
+"zone": "west",
+"lat": 25.04826,
+"lng": 121.50973,
+"img": "https://assets.tw.live/images/taipei/BOT303.jpg"
+},
+{
+"id": "BOT304",
+"code": "304",
+"name": "304-中華路1段2號東北角(國稅局2號)",
+"zone": "west",
+"lat": 25.04826,
+"lng": 121.50973,
+"img": "https://assets.tw.live/images/taipei/BOT304.jpg"
+},
+{
+"id": "BOT305",
+"code": "305",
+"name": "305-敦化-南京",
+"zone": "central",
+"lat": 25.05176,
+"lng": 121.5494,
+"img": "https://assets.tw.live/images/taipei/BOT305.jpg"
+},
+{
+"id": "BOT306",
+"code": "306",
+"name": "306-敦化-八德",
+"zone": "central",
+"lat": 25.04801,
+"lng": 121.5489,
+"img": "https://assets.tw.live/images/taipei/BOT306.jpg"
+},
+{
+"id": "BOT307",
+"code": "307",
+"name": "307-福國-文林",
+"zone": "north",
+"lat": 25.10161,
+"lng": 121.52123,
+"img": "https://assets.tw.live/images/taipei/BOT307.jpg"
+},
+{
+"id": "BOT308",
+"code": "308",
+"name": "308-大度路與立德路口(東南角)",
+"zone": "north",
+"lat": 25.12299,
+"lng": 121.47175,
+"img": "https://assets.tw.live/images/taipei/BOT308.jpg"
+},
+{
+"id": "BOT309",
+"code": "309",
+"name": "309-大度路與立德路口(西南角)",
+"zone": "north",
+"lat": 25.12319,
+"lng": 121.47153,
+"img": "https://assets.tw.live/images/taipei/BOT309.jpg"
+},
+{
+"id": "BOT310",
+"code": "310",
+"name": "310-松江路與長春路口",
+"zone": "central",
+"lat": 25.05491,
+"lng": 121.53296,
+"img": "https://assets.tw.live/images/taipei/BOT310.jpg"
+},
+{
+"id": "BOT311",
+"code": "311",
+"name": "311-松江路與民生東路口",
+"zone": "central",
+"lat": 25.05811,
+"lng": 121.53298,
+"img": "https://assets.tw.live/images/taipei/BOT311.jpg"
+},
+{
+"id": "BOT312",
+"code": "312",
+"name": "312-松江路-南京東二段",
+"zone": "central",
+"lat": 25.05162,
+"lng": 121.53295,
+"img": "https://assets.tw.live/images/taipei/BOT312.jpg"
+},
+{
+"id": "BOT313",
+"code": "313",
+"name": "313-松江路與長安東路口",
+"zone": "central",
+"lat": 25.04838,
+"lng": 121.5329,
+"img": "https://assets.tw.live/images/taipei/BOT313.jpg"
+},
+{
+"id": "BOT314",
+"code": "314",
+"name": "314-松江路市民大道口",
+"zone": "central",
+"lat": 25.04571,
+"lng": 121.53305,
+"img": "https://assets.tw.live/images/taipei/BOT314.jpg"
+},
+{
+"id": "BOT315",
+"code": "315",
+"name": "315-復興北路與民生東路口",
+"zone": "central",
+"lat": 25.05789,
+"lng": 121.54408,
+"img": "https://assets.tw.live/images/taipei/BOT315.jpg"
+},
+{
+"id": "BOT316",
+"code": "316",
+"name": "316-復興北路與南京東路口",
+"zone": "central",
+"lat": 25.05191,
+"lng": 121.54398,
+"img": "https://assets.tw.live/images/taipei/BOT316.jpg"
+},
+{
+"id": "BOT317",
+"code": "317",
+"name": "317-復興南路與市民大道口",
+"zone": "central",
+"lat": 25.04439,
+"lng": 121.54375,
+"img": "https://assets.tw.live/images/taipei/BOT317.jpg"
+},
+{
+"id": "BOT318",
+"code": "318",
+"name": "318-木柵路1段與和興路口號誌桿",
+"zone": "south",
+"lat": 24.9867,
+"lng": 121.546,
+"img": "https://assets.tw.live/images/taipei/BOT318.jpg"
+},
+{
+"id": "BOT319",
+"code": "319",
+"name": "319-復興南路-仁愛三段",
+"zone": "central",
+"lat": 25.03782,
+"lng": 121.54363,
+"img": "https://assets.tw.live/images/taipei/BOT319.jpg"
+},
+{
+"id": "BOT320",
+"code": "320",
+"name": "320-復興南路與信義路口",
+"zone": "central",
+"lat": 25.0332,
+"lng": 121.54344,
+"img": "https://assets.tw.live/images/taipei/BOT320.jpg"
+},
+{
+"id": "BOT321",
+"code": "321",
+"name": "321-復興南路與復興南路2段148巷口",
+"zone": "central",
+"lat": 25.02851,
+"lng": 121.54339,
+"img": "https://assets.tw.live/images/taipei/BOT321.jpg"
+},
+{
+"id": "BOT322",
+"code": "322",
+"name": "322-復興南路與和平東路口",
+"zone": "central",
+"lat": 25.02494,
+"lng": 121.54295,
+"img": "https://assets.tw.live/images/taipei/BOT322.jpg"
+},
+{
+"id": "BOT323",
+"code": "323",
+"name": "323-瑞光路與江南街口",
+"zone": "neihu",
+"lat": 25.07601,
+"lng": 121.57582,
+"img": "https://assets.tw.live/images/taipei/BOT323.jpg"
+},
+{
+"id": "BOT324",
+"code": "324",
+"name": "324-松江路367號(中山區公所)",
+"zone": "central",
+"lat": 25.06442,
+"lng": 121.53341,
+"img": "https://assets.tw.live/images/taipei/BOT324.jpg"
+},
+{
+"id": "BOT325",
+"code": "325",
+"name": "325-水源快上層往南門架(溪州街與汀州路4段140巷口",
+"zone": "express",
+"lat": 25.00485,
+"lng": 121.53495,
+"img": "https://assets.tw.live/images/taipei/BOT325.jpg"
+},
+{
+"id": "BOT326",
+"code": "326",
+"name": "326-中山北路5段與文林路口",
+"zone": "north",
+"lat": 25.08603,
+"lng": 121.52557,
+"img": "https://assets.tw.live/images/taipei/BOT326.jpg"
+},
+{
+"id": "BOT327",
+"code": "327",
+"name": "327-雙溪街與至誠路口",
+"zone": "north",
+"lat": 25.10089,
+"lng": 121.52669,
+"img": "https://assets.tw.live/images/taipei/BOT327.jpg"
+},
+{
+"id": "BOT328",
+"code": "328",
+"name": "328-民生東路與中山北路口",
+"zone": "central",
+"lat": 25.05773,
+"lng": 121.52272,
+"img": "https://assets.tw.live/images/taipei/BOT328.jpg"
+},
+{
+"id": "BOT329",
+"code": "329",
+"name": "329-光復南路與市民大道口",
+"zone": "xinyi",
+"lat": 25.04493,
+"lng": 121.55769,
+"img": "https://assets.tw.live/images/taipei/BOT329.jpg"
+},
+{
+"id": "BOT330",
+"code": "330",
+"name": "330-信義路與安和路口",
+"zone": "central",
+"lat": 25.03318,
+"lng": 121.55243,
+"img": "https://assets.tw.live/images/taipei/BOT330.jpg"
+},
+{
+"id": "BOT331",
+"code": "331",
+"name": "331-興隆路與辛亥路口",
+"zone": "tunnel",
+"lat": 25.0008,
+"lng": 121.55446,
+"img": "https://assets.tw.live/images/taipei/BOT331.jpg"
+},
+{
+"id": "BOT332",
+"code": "332",
+"name": "332-興隆路與興隆路3段112巷口",
+"zone": "south",
+"lat": 24.99905,
+"lng": 121.55791,
+"img": "https://assets.tw.live/images/taipei/BOT332.jpg"
+},
+{
+"id": "BOT333",
+"code": "333",
+"name": "333-康寧路3段與南湖大橋",
+"zone": "central",
+"lat": 25.06388,
+"lng": 121.61125,
+"img": "https://assets.tw.live/images/taipei/BOT333.jpg"
+},
+{
+"id": "BOT334",
+"code": "334",
+"name": "334-研究院路2段與大坑街口(南深橋)",
+"zone": "central",
+"lat": 25.04898,
+"lng": 121.61585,
+"img": "https://assets.tw.live/images/taipei/BOT334.jpg"
+},
+{
+"id": "BOT335",
+"code": "335",
+"name": "335-康寧路3段與康寧路3段222巷口",
+"zone": "neihu",
+"lat": 25.06653,
+"lng": 121.61191,
+"img": "https://assets.tw.live/images/taipei/BOT335.jpg"
+},
+{
+"id": "BOT336",
+"code": "336",
+"name": "336-民生西路與重慶北路口",
+"zone": "west",
+"lat": 25.057,
+"lng": 121.51384,
+"img": "https://assets.tw.live/images/taipei/BOT336.jpg"
+},
+{
+"id": "BOT337",
+"code": "337",
+"name": "337-中華路一段39號1(台糖騰雲大樓頂樓西南角)",
+"zone": "west",
+"lat": 25.04553,
+"lng": 121.50952,
+"img": "https://assets.tw.live/images/taipei/BOT337.jpg"
+},
+{
+"id": "BOT338",
+"code": "338",
+"name": "338-中華路一段39號2(台糖騰雲大樓頂樓西北角)",
+"zone": "west",
+"lat": 25.04544,
+"lng": 121.5095,
+"img": "https://assets.tw.live/images/taipei/BOT338.jpg"
+},
+{
+"id": "BOT339",
+"code": "339",
+"name": "339-民權東路6段與民權東路6段206巷口",
+"zone": "neihu",
+"lat": 25.06701,
+"lng": 121.59676,
+"img": "https://assets.tw.live/images/taipei/BOT339.jpg"
+},
+{
+"id": "BOT341",
+"code": "341",
+"name": "341-南京東路4段北寧路口",
+"zone": "central",
+"lat": 25.0515,
+"lng": 121.5518,
+"img": "https://assets.tw.live/images/taipei/BOT341.jpg"
+},
+{
+"id": "BOT342",
+"code": "342",
+"name": "342-辛亥路3段基隆路3段路口",
+"zone": "tunnel",
+"lat": 25.01873,
+"lng": 121.54662,
+"img": "https://assets.tw.live/images/taipei/BOT342.jpg"
+},
+{
+"id": "BOT343",
+"code": "343",
+"name": "343-市高(光復) 市高西行既設鋼構",
+"zone": "xinyi",
+"lat": 25.04522,
+"lng": 121.55956,
+"img": "https://assets.tw.live/images/taipei/BOT343.jpg"
+},
+{
+"id": "BOT344",
+"code": "344",
+"name": "344-市高(建國) 市高西行既設鋼構",
+"zone": "central",
+"lat": 25.04459,
+"lng": 121.53956,
+"img": "https://assets.tw.live/images/taipei/BOT344.jpg"
+},
+{
+"id": "BOT345",
+"code": "345",
+"name": "345-忠孝東-敦化南路口",
+"zone": "central",
+"lat": 25.04145,
+"lng": 121.54886,
+"img": "https://assets.tw.live/images/taipei/BOT345.jpg"
+},
+{
+"id": "BOT346",
+"code": "346",
+"name": "346-中山北-濟南路口",
+"zone": "west",
+"lat": 25.04332,
+"lng": 121.51892,
+"img": "https://assets.tw.live/images/taipei/BOT346.jpg"
+},
+{
+"id": "BOT347",
+"code": "347",
+"name": "347-羅斯福-中山南-愛國路口",
+"zone": "west",
+"lat": 25.03486,
+"lng": 121.5167,
+"img": "https://assets.tw.live/images/taipei/BOT347.jpg"
+},
+{
+"id": "BOT348",
+"code": "348",
+"name": "348-八德-塔悠路口",
+"zone": "central",
+"lat": 25.04999,
+"lng": 121.57227,
+"img": "https://assets.tw.live/images/taipei/BOT348.jpg"
+},
+{
+"id": "BOT349",
+"code": "349",
+"name": "349-南京東-三民路口",
+"zone": "central",
+"lat": 25.05145,
+"lng": 121.56378,
+"img": "https://assets.tw.live/images/taipei/BOT349.jpg"
+},
+{
+"id": "BOT350",
+"code": "350",
+"name": "350-成功-內湖交流道路口",
+"zone": "central",
+"lat": 25.06129,
+"lng": 121.59112,
+"img": "https://assets.tw.live/images/taipei/BOT350.jpg"
+},
+{
+"id": "BOT351",
+"code": "351",
+"name": "351-南京-光復路口",
+"zone": "central",
+"lat": 25.05156,
+"lng": 121.55732,
+"img": "https://assets.tw.live/images/taipei/BOT351.jpg"
+},
+{
+"id": "BOT352",
+"code": "352",
+"name": "352-忠孝-延吉路口",
+"zone": "central",
+"lat": 25.04141,
+"lng": 121.55445,
+"img": "https://assets.tw.live/images/taipei/BOT352.jpg"
+},
+{
+"id": "BOT353",
+"code": "353",
+"name": "353-八德-新生北路口",
+"zone": "central",
+"lat": 25.04364,
+"lng": 121.52987,
+"img": "https://assets.tw.live/images/taipei/BOT353.jpg"
+},
+{
+"id": "BOT354",
+"code": "354",
+"name": "354-信義-敦化路口",
+"zone": "central",
+"lat": 25.0332,
+"lng": 121.54878,
+"img": "https://assets.tw.live/images/taipei/BOT354.jpg"
+},
+{
+"id": "BOT355",
+"code": "355",
+"name": "355-和平-敦化路口",
+"zone": "central",
+"lat": 25.02447,
+"lng": 121.54873,
+"img": "https://assets.tw.live/images/taipei/BOT355.jpg"
+},
+{
+"id": "BOT356",
+"code": "356",
+"name": "356-艋舺-萬大路口",
+"zone": "west",
+"lat": 25.03305,
+"lng": 121.5005,
+"img": "https://assets.tw.live/images/taipei/BOT356.jpg"
+},
+{
+"id": "BOT357",
+"code": "357",
+"name": "357-民族-重慶路口",
+"zone": "north",
+"lat": 25.06861,
+"lng": 121.51365,
+"img": "https://assets.tw.live/images/taipei/BOT357.jpg"
+},
+{
+"id": "BOT358",
+"code": "358",
+"name": "358-木柵-辛亥路口",
+"zone": "tunnel",
+"lat": 24.9877,
+"lng": 121.55237,
+"img": "https://assets.tw.live/images/taipei/BOT358.jpg"
+},
+{
+"id": "BOT359",
+"code": "359",
+"name": "359-木柵-興隆路口",
+"zone": "south",
+"lat": 24.98871,
+"lng": 121.56017,
+"img": "https://assets.tw.live/images/taipei/BOT359.jpg"
+},
+{
+"id": "BOT360",
+"code": "360",
+"name": "360-木新-樟新路口",
+"zone": "south",
+"lat": 24.98017,
+"lng": 121.55489,
+"img": "https://assets.tw.live/images/taipei/BOT360.jpg"
+},
+{
+"id": "BOT361",
+"code": "361",
+"name": "361-羅斯福路五段211巷路口",
+"zone": "south",
+"lat": 25.00226,
+"lng": 121.53895,
+"img": "https://assets.tw.live/images/taipei/BOT361.jpg"
+},
+{
+"id": "BOT362",
+"code": "362",
+"name": "362-木柵-信義快匝道路口",
+"zone": "south",
+"lat": 25.00033,
+"lng": 121.57684,
+"img": "https://assets.tw.live/images/taipei/BOT362.jpg"
+},
+{
+"id": "BOT363",
+"code": "363",
+"name": "363-忠孝東路7段325巷口",
+"zone": "central",
+"lat": 25.05195,
+"lng": 121.60569,
+"img": "https://assets.tw.live/images/taipei/BOT363.jpg"
+},
+{
+"id": "BOT364",
+"code": "364",
+"name": "364-市民大道8段與南港路2段41巷口",
+"zone": "central",
+"lat": 25.05261,
+"lng": 121.6032,
+"img": "https://assets.tw.live/images/taipei/BOT364.jpg"
+},
+{
+"id": "BOT365",
+"code": "365",
+"name": "365-南港路2段23巷口",
+"zone": "central",
+"lat": 25.05366,
+"lng": 121.60314,
+"img": "https://assets.tw.live/images/taipei/BOT365.jpg"
+},
+{
+"id": "BOT366",
+"code": "366",
+"name": "366-承德路6段-福國路口",
+"zone": "north",
+"lat": 25.1013,
+"lng": 121.51233,
+"img": "https://assets.tw.live/images/taipei/BOT366.jpg"
+},
+{
+"id": "BOT367",
+"code": "367",
+"name": "367-洲子街-瑞光路393巷",
+"zone": "neihu",
+"lat": 25.07911,
+"lng": 121.57339,
+"img": "https://assets.tw.live/images/taipei/BOT367.jpg"
+},
+{
+"id": "BOT368",
+"code": "368",
+"name": "368-南京東路六段-舊宗路一段",
+"zone": "central",
+"lat": 25.05726,
+"lng": 121.58168,
+"img": "https://assets.tw.live/images/taipei/BOT368.jpg"
+},
+{
+"id": "BOT369",
+"code": "369",
+"name": "369-重慶南路-汀州路2段",
+"zone": "west",
+"lat": 25.02565,
+"lng": 121.51664,
+"img": "https://assets.tw.live/images/taipei/BOT369.jpg"
+},
+{
+"id": "BOT370",
+"code": "370",
+"name": "370-和平西路3段-南寧路",
+"zone": "west",
+"lat": 25.03521,
+"lng": 121.50316,
+"img": "https://assets.tw.live/images/taipei/BOT370.jpg"
+},
+{
+"id": "BOT371",
+"code": "371",
+"name": "371-和平西路2段-泉州街",
+"zone": "west",
+"lat": 25.02766,
+"lng": 121.5144,
+"img": "https://assets.tw.live/images/taipei/BOT371.jpg"
+},
+{
+"id": "BOT372",
+"code": "372",
+"name": "372-民權東路與敦化北路",
+"zone": "central",
+"lat": 25.06166,
+"lng": 121.55129,
+"img": "https://assets.tw.live/images/taipei/BOT372.jpg"
+},
+{
+"id": "BOT373",
+"code": "373",
+"name": "373-格致路與凱旋路",
+"zone": "north",
+"lat": 25.13681,
+"lng": 121.54637,
+"img": "https://assets.tw.live/images/taipei/BOT373.jpg"
+},
+{
+"id": "BOT374",
+"code": "374",
+"name": "374-重慶南路與廈門街114巷",
+"zone": "west",
+"lat": 25.02303,
+"lng": 121.51699,
+"img": "https://assets.tw.live/images/taipei/BOT374.jpg"
+},
+{
+"id": "BOT375",
+"code": "375",
+"name": "375-重慶北路2段48號",
+"zone": "west",
+"lat": 25.05555,
+"lng": 121.514,
+"img": "https://assets.tw.live/images/taipei/BOT375.jpg"
+},
+{
+"id": "BOT376",
+"code": "376",
+"name": "376-辛亥路4段-101巷",
+"zone": "tunnel",
+"lat": 25.0067,
+"lng": 121.55857,
+"img": "https://assets.tw.live/images/taipei/BOT376.jpg"
+},
+{
+"id": "BOT377",
+"code": "377",
+"name": "377-菸廠路 市民大道5段14巷",
+"zone": "xinyi",
+"lat": 25.04506,
+"lng": 121.56045,
+"img": "https://assets.tw.live/images/taipei/BOT377.jpg"
+},
+{
+"id": "BOT378",
+"code": "378",
+"name": "378-市民大道八段99號(東北角) (臺北流行音樂中心南館頂樓東北角)",
+"zone": "central",
+"lat": 25.05168,
+"lng": 121.59777,
+"img": "https://assets.tw.live/images/taipei/BOT378.jpg"
+},
+{
+"id": "BOT379",
+"code": "379",
+"name": "379-市民大道八段99號(西南角) (臺北流行音樂中心南館頂樓西南角)",
+"zone": "central",
+"lat": 25.05142,
+"lng": 121.59761,
+"img": "https://assets.tw.live/images/taipei/BOT379.jpg"
+},
+{
+"id": "BOT380",
+"code": "380",
+"name": "380-南港路2段59號(東北角)",
+"zone": "central",
+"lat": 25.05347,
+"lng": 121.59892,
+"img": "https://assets.tw.live/images/taipei/BOT380.jpg"
+},
+{
+"id": "BOT381",
+"code": "381",
+"name": "381-羅斯福路2段9號(羅斯福金融廣場大樓)",
+"zone": "west",
+"lat": 25.02895,
+"lng": 121.52121,
+"img": "https://assets.tw.live/images/taipei/BOT381.jpg"
+},
+{
+"id": "BOT382",
+"code": "382",
+"name": "382-忠孝東路-光復南路(巨蛋體育館)",
+"zone": "xinyi",
+"lat": 25.04202,
+"lng": 121.55836,
+"img": "https://assets.tw.live/images/taipei/BOT382.jpg"
+},
+{
+"id": "BOT383",
+"code": "383",
+"name": "383-忠孝逸仙",
+"zone": "xinyi",
+"lat": 25.04118,
+"lng": 121.56164,
+"img": "https://assets.tw.live/images/taipei/BOT383.jpg"
+},
+{
+"id": "BOT384",
+"code": "384",
+"name": "384-忠孝東路-逸仙路(巨蛋辦公樓)",
+"zone": "xinyi",
+"lat": 25.04186,
+"lng": 121.56137,
+"img": "https://assets.tw.live/images/taipei/BOT384.jpg"
+},
+{
+"id": "BOT385",
+"code": "385",
+"name": "385-瑞湖街陽光街321巷",
+"zone": "neihu",
+"lat": 25.07123,
+"lng": 121.5764,
+"img": "https://assets.tw.live/images/taipei/BOT385.jpg"
+},
+{
+"id": "BOT386",
+"code": "386",
+"name": "386-中正路-基河路",
+"zone": "north",
+"lat": 25.09497,
+"lng": 121.5245,
+"img": "https://assets.tw.live/images/taipei/BOT386.jpg"
+},
+{
+"id": "BOT387",
+"code": "387",
+"name": "387-中正路-文林路",
+"zone": "north",
+"lat": 25.09496,
+"lng": 121.52449,
+"img": "https://assets.tw.live/images/taipei/BOT387.jpg"
+},
+{
+"id": "BOT388",
+"code": "388",
+"name": "388-八德路3段-光復北路",
+"zone": "central",
+"lat": 25.04816,
+"lng": 121.5578,
+"img": "https://assets.tw.live/images/taipei/BOT388.jpg"
+},
+{
+"id": "BOT389",
+"code": "389",
+"name": "389-中山北路6段-德行西路",
+"zone": "north",
+"lat": 25.10647,
+"lng": 121.52491,
+"img": "https://assets.tw.live/images/taipei/BOT389.jpg"
+},
+{
+"id": "BOT390",
+"code": "390",
+"name": "390-中正路-延平北路5段(西南角)",
+"zone": "north",
+"lat": 25.08666,
+"lng": 121.50933,
+"img": "https://assets.tw.live/images/taipei/BOT390.jpg"
+},
+{
+"id": "BOT391",
+"code": "391",
+"name": "391-文山北向入口",
+"zone": "tunnel",
+"lat": 25.00916,
+"lng": 121.58163,
+"img": "https://assets.tw.live/images/taipei/BOT391.jpg"
+},
+{
+"id": "BOT392",
+"code": "392",
+"name": "392-文山北向出口",
+"zone": "tunnel",
+"lat": 25.021,
+"lng": 121.57814,
+"img": "https://assets.tw.live/images/taipei/BOT392.jpg"
+},
+{
+"id": "BOT393",
+"code": "393",
+"name": "393-文山南向入口",
+"zone": "tunnel",
+"lat": 25.02131,
+"lng": 121.57746,
+"img": "https://assets.tw.live/images/taipei/BOT393.jpg"
+},
+{
+"id": "BOT394",
+"code": "394",
+"name": "394-文山南向出口",
+"zone": "tunnel",
+"lat": 25.00992,
+"lng": 121.58128,
+"img": "https://assets.tw.live/images/taipei/BOT394.jpg"
+},
+{
+"id": "BOT395",
+"code": "395",
+"name": "395-象山北向入口",
+"zone": "xinyi",
+"lat": 25.02374,
+"lng": 121.57637,
+"img": "https://assets.tw.live/images/taipei/BOT395.jpg"
+},
+{
+"id": "BOT396",
+"code": "396",
+"name": "396-象山北向出口",
+"zone": "xinyi",
+"lat": 25.03129,
+"lng": 121.57194,
+"img": "https://assets.tw.live/images/taipei/BOT396.jpg"
+},
+{
+"id": "BOT397",
+"code": "397",
+"name": "397-象山南向入口",
+"zone": "xinyi",
+"lat": 25.03134,
+"lng": 121.57155,
+"img": "https://assets.tw.live/images/taipei/BOT397.jpg"
+},
+{
+"id": "BOT398",
+"code": "398",
+"name": "398-象山南向出口",
+"zone": "xinyi",
+"lat": 25.02371,
+"lng": 121.57604,
+"img": "https://assets.tw.live/images/taipei/BOT398.jpg"
+},
+{
+"id": "BOT399",
+"code": "399",
+"name": "399-木柵路4段-和平東路4段",
+"zone": "south",
+"lat": 24.99803,
+"lng": 121.57443,
+"img": "https://assets.tw.live/images/taipei/BOT399.jpg"
+},
+{
+"id": "BOT400",
+"code": "400",
+"name": "400-信義杭州",
+"zone": "central",
+"lat": 25.03556,
+"lng": 121.52414,
+"img": "https://assets.tw.live/images/taipei/BOT400.jpg"
+},
+{
+"id": "BOT401",
+"code": "401",
+"name": "401-民權東路6段180巷口",
+"zone": "neihu",
+"lat": 25.0689,
+"lng": 121.59282,
+"img": "https://assets.tw.live/images/taipei/BOT401.jpg"
+},
+{
+"id": "BOT402",
+"code": "402",
+"name": "402-文林北路(75巷)94巷口",
+"zone": "north",
+"lat": 25.10536,
+"lng": 121.51762,
+"img": "https://assets.tw.live/images/taipei/BOT402.jpg"
+},
+{
+"id": "BOT403",
+"code": "403",
+"name": "403-北士科1(福國路-洲美社區)",
+"zone": "north",
+"lat": 25.10119,
+"lng": 121.50518,
+"img": "https://assets.tw.live/images/taipei/BOT403.jpg"
+},
+{
+"id": "BOT404",
+"code": "404",
+"name": "404-北士科2(福國路-承平路)",
+"zone": "north",
+"lat": 25.1013,
+"lng": 121.50813,
+"img": "https://assets.tw.live/images/taipei/BOT404.jpg"
+},
+{
+"id": "BOT405",
+"code": "405",
+"name": "405-北士科3(福善路-承平路)",
+"zone": "north",
+"lat": 25.09937,
+"lng": 121.50817,
+"img": "https://assets.tw.live/images/taipei/BOT405.jpg"
+},
+{
+"id": "BOT406",
+"code": "406",
+"name": "406-石牌路-立農街2段",
+"zone": "north",
+"lat": 25.11876,
+"lng": 121.51899,
+"img": "https://assets.tw.live/images/taipei/BOT406.jpg"
+},
+{
+"id": "BOT407",
+"code": "407",
+"name": "407-石牌路2段-東華街1段(捷運石牌站)",
+"zone": "north",
+"lat": 25.11528,
+"lng": 121.51527,
+"img": "https://assets.tw.live/images/taipei/BOT407.jpg"
+},
+{
+"id": "BOT408",
+"code": "408",
+"name": "408-石牌路2段-天母西路",
+"zone": "north",
+"lat": 25.11921,
+"lng": 121.52192,
+"img": "https://assets.tw.live/images/taipei/BOT408.jpg"
+},
+{
+"id": "BOT409",
+"code": "409",
+"name": "409-石牌路2段130巷",
+"zone": "north",
+"lat": 25.11807,
+"lng": 121.51749,
+"img": "https://assets.tw.live/images/taipei/BOT409.jpg"
+},
+{
+"id": "BOT410",
+"code": "410",
+"name": "410-木新路1段-指南路1段",
+"zone": "south",
+"lat": 24.98775,
+"lng": 121.57064,
+"img": "https://assets.tw.live/images/taipei/BOT410.jpg"
+},
+{
+"id": "BOT411",
+"code": "411",
+"name": "411-中山北路5段-中正路",
+"zone": "north",
+"lat": 25.09574,
+"lng": 121.52791,
+"img": "https://assets.tw.live/images/taipei/BOT411.jpg"
+},
+{
+"id": "BOT412",
+"code": "412",
+"name": "412-中山北路6段-忠誠路1段",
+"zone": "north",
+"lat": 25.10404,
+"lng": 121.52489,
+"img": "https://assets.tw.live/images/taipei/BOT412.jpg"
+},
+{
+"id": "BOT413",
+"code": "413",
+"name": "413-湖山路-陽金公路",
+"zone": "north",
+"lat": 25.15222,
+"lng": 121.54607,
+"img": "https://assets.tw.live/images/taipei/BOT413.jpg"
+},
+{
+"id": "BOT414",
+"code": "414",
+"name": "414-重慶北路3段-啟聰學校前",
+"zone": "north",
+"lat": 25.0746,
+"lng": 121.51378,
+"img": "https://assets.tw.live/images/taipei/BOT414.jpg"
+},
+{
+"id": "BOT415",
+"code": "415",
+"name": "415-承德路1段-南京西路",
+"zone": "west",
+"lat": 25.05323,
+"lng": 121.51778,
+"img": "https://assets.tw.live/images/taipei/BOT415.jpg"
+},
+{
+"id": "BOT416",
+"code": "416",
+"name": "416-木柵路4段-萬芳路",
+"zone": "south",
+"lat": 24.99488,
+"lng": 121.57173,
+"img": "https://assets.tw.live/images/taipei/BOT416.jpg"
+},
+{
+"id": "BOT417",
+"code": "417",
+"name": "417-和平東路1段-師大路",
+"zone": "central",
+"lat": 25.0266,
+"lng": 121.52847,
+"img": "https://assets.tw.live/images/taipei/BOT417.jpg"
+},
+{
+"id": "BOT418",
+"code": "418",
+"name": "418-市民大道5段-東興路",
+"zone": "central",
+"lat": 25.04828,
+"lng": 121.56578,
+"img": "https://assets.tw.live/images/taipei/BOT418.jpg"
+},
+{
+"id": "BOT419",
+"code": "419",
+"name": "419-西園路二段-西藏路",
+"zone": "west",
+"lat": 25.02878,
+"lng": 121.49515,
+"img": "https://assets.tw.live/images/taipei/BOT419.jpg"
+},
+{
+"id": "BOT420",
+"code": "420",
+"name": "420-重慶南路二段-南海路",
+"zone": "west",
+"lat": 25.03196,
+"lng": 121.51448,
+"img": "https://assets.tw.live/images/taipei/BOT420.jpg"
+},
+{
+"id": "BOT421",
+"code": "421",
+"name": "421-市民大道四段-敦化南路一段(北側)",
+"zone": "central",
+"lat": 25.04498,
+"lng": 121.5491,
+"img": "https://assets.tw.live/images/taipei/BOT421.jpg"
+},
+{
+"id": "BOT422",
+"code": "422",
+"name": "422-經貿二路131號(LaLaport商場)",
+"zone": "central",
+"lat": 25.059,
+"lng": 121.6175,
+"img": "https://assets.tw.live/images/taipei/BOT422.jpg"
+},
+{
+"id": "BOT423",
+"code": "423",
+"name": "423-經貿一路170號(台肥大樓)",
+"zone": "central",
+"lat": 25.05813,
+"lng": 121.61834,
+"img": "https://assets.tw.live/images/taipei/BOT423.jpg"
+},
+{
+"id": "BOT424",
+"code": "424",
+"name": "424-承德河美",
+"zone": "north",
+"lat": 25.09917,
+"lng": 121.51244,
+"img": "https://assets.tw.live/images/taipei/BOT424.jpg"
+},
+{
+"id": "BOT425",
+"code": "425",
+"name": "425-福善路16號(中鼎第二總部)",
+"zone": "north",
+"lat": 25.0995,
+"lng": 121.51024,
+"img": "https://assets.tw.live/images/taipei/BOT425.jpg"
+},
+{
+"id": "BOT426",
+"code": "426",
+"name": "426-福國路-福善路",
+"zone": "north",
+"lat": 25.10137,
+"lng": 121.50659,
+"img": "https://assets.tw.live/images/taipei/BOT426.jpg"
+},
+{
+"id": "BOT427",
+"code": "427",
+"name": "427-承德路七段-文林北路",
+"zone": "north",
+"lat": 25.109912,
+"lng": 121.512518,
+"img": "https://assets.tw.live/images/taipei/BOT427.jpg"
+},
+{
+"id": "BOT430",
+"code": "430",
+"name": "430-木柵路二段-秀明路一段",
+"zone": "south",
+"lat": 24.98903,
+"lng": 121.56309,
+"img": "https://assets.tw.live/images/taipei/BOT430.jpg"
+},
+{
+"id": "BOT431",
+"code": "431",
+"name": "431-研究院路一段130巷(南深左抽水站)",
+"zone": "central",
+"lat": 25.04905,
+"lng": 121.61426,
+"img": "https://assets.tw.live/images/taipei/BOT431.jpg"
+},
+{
+"id": "BOT432",
+"code": "432",
+"name": "432-生技隧道(南口)",
+"zone": "tunnel",
+"lat": 25.04915,
+"lng": 121.61449,
+"img": "https://assets.tw.live/images/taipei/BOT432.jpg"
+},
+{
+"id": "BOT433",
+"code": "433",
+"name": "433-生隧道道(北口)",
+"zone": "tunnel",
+"lat": 25.05208,
+"lng": 121.60796,
+"img": "https://assets.tw.live/images/taipei/BOT433.jpg"
+},
+{
+"id": "BOT434",
+"code": "434",
+"name": "434-忠孝東路-興中路",
+"zone": "central",
+"lat": 25.0522,
+"lng": 121.60808,
+"img": "https://assets.tw.live/images/taipei/BOT434.jpg"
+},
+{
+"id": "BOT435",
+"code": "435",
+"name": "435-大業路-豐年路-北投路(北側)",
+"zone": "north",
+"lat": 25.13485,
+"lng": 121.49633,
+"img": "https://assets.tw.live/images/taipei/BOT435.jpg"
+},
+{
+"id": "BOT436",
+"code": "436",
+"name": "436-大業路-豐年路-北投路(東北側)",
+"zone": "north",
+"lat": 25.13481,
+"lng": 121.49648,
+"img": "https://assets.tw.live/images/taipei/BOT436.jpg"
+},
+{
+"id": "BOT437",
+"code": "437",
+"name": "437-大業路-豐年路-北投路(西南側)",
+"zone": "north",
+"lat": 25.13434,
+"lng": 121.49619,
+"img": "https://assets.tw.live/images/taipei/BOT437.jpg"
+},
+{
+"id": "BOT438",
+"code": "438",
+"name": "438-承德路五段-通河東街-士商路",
+"zone": "north",
+"lat": 25.09615,
+"lng": 121.51389,
+"img": "https://assets.tw.live/images/taipei/BOT438.jpg"
+},
+{
+"id": "BOT439",
+"code": "439",
+"name": "439-至善路二段41號(雙溪分隊)",
+"zone": "north",
+"lat": 25.097777,
+"lng": 121.545039,
+"img": "https://assets.tw.live/images/taipei/BOT439.jpg"
+},
+{
+"id": "BOT440",
+"code": "440",
+"name": "440-至善路一段-福林路254巷",
+"zone": "north",
+"lat": 25.09809,
+"lng": 121.5373,
+"img": "https://assets.tw.live/images/taipei/BOT440.jpg"
+},
+{
+"id": "BOT441",
+"code": "441",
+"name": "441-福林路-忠勇街",
+"zone": "north",
+"lat": 25.09793,
+"lng": 121.53445,
+"img": "https://assets.tw.live/images/taipei/BOT441.jpg"
+},
+{
+"id": "BOT442",
+"code": "442",
+"name": "442-中山北路六段-克強路口",
+"zone": "north",
+"lat": 25.10868,
+"lng": 121.52529,
+"img": "https://assets.tw.live/images/taipei/BOT442.jpg"
+},
+{
+"id": "BOT443",
+"code": "443",
+"name": "443-中山北路六段-士東路口",
+"zone": "north",
+"lat": 25.11176,
+"lng": 121.52588,
+"img": "https://assets.tw.live/images/taipei/BOT443.jpg"
+},
+{
+"id": "BOT444",
+"code": "444",
+"name": "444-中山北路六段392號(近士東國小)",
+"zone": "north",
+"lat": 25.11289,
+"lng": 121.52662,
+"img": "https://assets.tw.live/images/taipei/BOT444.jpg"
+},
+{
+"id": "BOT445",
+"code": "445",
+"name": "445-中山北路六段-天母東西路",
+"zone": "north",
+"lat": 25.11839,
+"lng": 121.53011,
+"img": "https://assets.tw.live/images/taipei/BOT445.jpg"
+}
 ]
