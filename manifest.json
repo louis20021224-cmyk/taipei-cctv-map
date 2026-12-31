@@ -1,0 +1,10 @@
+{
+  "name": "臺北信義區路口監視器地圖",
+  "short_name": "信義監視器",
+  "description": "對應 tw.live 與臺北市交通管制工程處路口監視器，支援 iOS 手機瀏覽、補幀與畫質修復。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary"
+}

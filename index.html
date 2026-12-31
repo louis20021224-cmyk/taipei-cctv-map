@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="信義監視器" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="description" content="對應 tw.live 與臺北市交通管制工程處的互動式路口監視器地圖，支援 iOS Safari、補幀與畫質修復代理串流。" />
+  <title>臺北信義區路口監視器地圖｜BOT134</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <div class="topbar-brand">
+        <h1>信義區路口監視器</h1>
+        <span class="badge">BOT134</span>
+      </div>
+      <div class="topbar-search">
+        <input id="search-input" type="search" placeholder="搜尋編號或路口（如 BOT134、松壽）" autocomplete="off" />
+      </div>
+      <button id="btn-reset" class="btn btn-ghost" type="button">重置定位</button>
+    </header>
+
+    <!-- Corridor Filters -->
+    <nav id="filter-bar" class="filter-bar" aria-label="路段篩選"></nav>
+
+    <!-- Main Layout: Map + Side/Bottom Sheet -->
+    <main class="workspace">
+      <div id="map" class="map-container" aria-label="信義區互動地圖"></div>
+
+      <aside id="sheet" class="sheet">
+        <div class="sheet-handle" id="sheet-toggle" aria-label="展開或收合詳細資訊">
+          <span class="handle-bar"></span>
+        </div>
+
+        <!-- Selected Camera Details -->
+        <section id="camera-detail" class="detail-section"></section>
+
+        <!-- Real-time Enhancement / Stream Panel -->
+        <section class="enhancer-section">
+          <div class="section-header">
+            <h2>即時影像與畫質修復</h2>
+            <span class="hint">相容 iOS HLS / MJPEG</span>
+          </div>
+
+          <div class="stream-input-row">
+            <input
+              id="stream-url-input"
+              type="url"
+              placeholder="貼上自家代理串流網址（如 http://你的主機:8000/stream/BOT134）"
+            />
+            <button id="btn-load-stream" class="btn btn-primary" type="button">載入</button>
+          </div>
+
+          <div class="player-wrap">
+            <video id="hls-video" class="player-media hidden" playsinline webkit-playsinline controls autoplay muted></video>
+            <canvas id="enhanced-canvas" class="player-media hidden" width="640" height="360"></canvas>
+            <div id="player-empty" class="player-empty">
+              <p>外部 <code>tw.live</code> 因 CORS 限制無法直接在前端做像素修復。</p>
+              <p class="sub">請點選「前往 tw.live」觀看原畫面，或啟動 <code>enhance_server.py</code> 貼上代理串流網址以啟用補幀與畫質修復。</p>
+            </div>
+          </div>
+
+          <div class="controls-grid">
+            <label>
+              <span>補幀模式</span>
+              <select id="ctrl-interp">
+                <option value="off">關閉</option>
+                <option value="blend" selected>混幀補幀（Cross-fade）</option>
+              </select>
+            </label>
+            <label>
+              <span>夜間提亮 <strong id="val-bright">+15%</strong></span>
+              <input id="ctrl-bright" type="range" min="0" max="60" value="15" />
+            </label>
+            <label>
+              <span>對比強化 <strong id="val-contrast">+20%</strong></span>
+              <input id="ctrl-contrast" type="range" min="0" max="80" value="20" />
+            </label>
+            <label>
+              <span>飽和度 <strong id="val-sat">115%</strong></span>
+              <input id="ctrl-sat" type="range" min="80" max="160" value="115" />
+            </label>
+          </div>
+        </section>
+
+        <!-- Nearby Cameras List -->
+        <section class="nearby-section">
+          <div class="section-header">
+            <h2>附近路口監視器</h2>
+            <span id="nearby-count" class="hint"></span>
+          </div>
+          <div id="camera-list" class="camera-list"></div>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
