@@ -32,6 +32,7 @@ function saveFavs() {
 }
 
 function twLiveUrl(cam) {
+  if (cam.link) return cam.link;
   if (cam.city === 'newtaipei' || (cam.id && cam.id.startsWith('NWT'))) {
     return `https://tw.live/cam/?id=${encodeURIComponent(cam.id)}`;
   }
@@ -94,7 +95,14 @@ function initMap() {
 function renderFilters() {
   const bar = document.getElementById('filter-bar');
   bar.innerHTML = FILTERS.map((f) => {
-    const label = f.key === 'fav' ? `★ 收藏 (${favorites.size})` : f.key === 'all' ? `全部 (${cameras.length})` : f.label;
+    const label =
+      f.key === 'fav'
+        ? `★ 收藏 (${favorites.size})`
+        : f.key === 'all'
+        ? `全部 (${cameras.length})`
+        : f.key === 'xinyi' || f.key === 'newtaipei'
+        ? `${f.label} (${cameras.filter((c) => c.zone === f.key).length})`
+        : f.label;
     return `<button type="button" data-filter="${f.key}" class="filter-chip ${f.key === activeFilter ? 'active' : ''}">${label}</button>`;
   }).join('');
 
@@ -299,7 +307,7 @@ function renderAll(shouldRefreshImg = true) {
 
 async function boot() {
   initMap();
-  const res = await fetch('./cameras.json?v=5');
+  const res = await fetch('./cameras.json?v=6');
   cameras = await res.json();
   document.getElementById('total-badge').textContent = `${cameras.length} 支`;
 
