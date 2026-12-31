@@ -307,7 +307,7 @@ function renderAll(shouldRefreshImg = true) {
 
 async function boot() {
   initMap();
-  const res = await fetch('./cameras.json?v=6');
+  const res = await fetch('./cameras.json?v=7');
   cameras = await res.json();
   document.getElementById('total-badge').textContent = `${cameras.length} 支`;
 

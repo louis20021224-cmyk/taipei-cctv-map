@@ -4331,4513 +4331,4513 @@
 "city": "taipei"
 },
 {
-"id": "NWT000002",
-"code": "000002",
+"id": "NWT0002",
+"code": "0002",
 "city": "newtaipei",
 "name": "板橋區文化路1段、民生路(下大漢橋)",
 "zone": "newtaipei",
 "lat": 25.022613,
 "lng": 121.467942,
-"img": "https://assets.tw.live/images/newtaipei/NWT000002.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0002.jpg"
 },
 {
-"id": "NWT000003",
-"code": "000003",
+"id": "NWT0003",
+"code": "0003",
 "city": "newtaipei",
 "name": "板橋區縣民大道、民生路",
 "zone": "newtaipei",
 "lat": 25.018879,
 "lng": 121.470993,
-"img": "https://assets.tw.live/images/newtaipei/NWT000003.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0003.jpg"
 },
 {
-"id": "NWT000004",
-"code": "000004",
+"id": "NWT0004",
+"code": "0004",
 "city": "newtaipei",
 "name": "三重區重陽路、三和路(國1三重交流道)",
 "zone": "newtaipei",
 "lat": 25.072586,
 "lng": 121.494106,
-"img": "https://assets.tw.live/images/newtaipei/NWT000004.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0004.jpg"
 },
 {
-"id": "NWT000005",
-"code": "000005",
+"id": "NWT0005",
+"code": "0005",
 "city": "newtaipei",
 "name": "三重區台北橋(環河快速道路上匝道匯流處)",
 "zone": "newtaipei",
 "lat": 25.063614,
 "lng": 121.506065,
-"img": "https://assets.tw.live/images/newtaipei/NWT000005.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0005.jpg"
 },
 {
-"id": "NWT000006",
-"code": "000006",
+"id": "NWT0006",
+"code": "0006",
 "city": "newtaipei",
 "name": "三重區忠孝橋(往台北方向避車彎)",
 "zone": "newtaipei",
 "lat": 25.054365,
 "lng": 121.496268,
-"img": "https://assets.tw.live/images/newtaipei/NWT000006.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0006.jpg"
 },
 {
-"id": "NWT000007",
-"code": "000007",
+"id": "NWT0007",
+"code": "0007",
 "city": "newtaipei",
 "name": "三重區中興橋(環河快速道路上匝道匯流處)",
 "zone": "newtaipei",
 "lat": 25.047974,
 "lng": 121.494003,
-"img": "https://assets.tw.live/images/newtaipei/NWT000007.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0007.jpg"
 },
 {
-"id": "NWT000008",
-"code": "000008",
+"id": "NWT0008",
+"code": "0008",
 "city": "newtaipei",
 "name": "淡水區民權路、187巷前200公尺",
 "zone": "newtaipei",
 "lat": 25.132069,
 "lng": 121.458524,
-"img": "https://assets.tw.live/images/newtaipei/NWT000008.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0008.jpg"
 },
 {
-"id": "NWT000011",
-"code": "000011",
+"id": "NWT0011",
+"code": "0011",
 "city": "newtaipei",
 "name": "土城區中央路、大安路(土城交流道)",
 "zone": "newtaipei",
 "lat": 24.96524,
 "lng": 121.432984,
-"img": "https://assets.tw.live/images/newtaipei/NWT000011.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0011.jpg"
 },
 {
-"id": "NWT000012",
-"code": "000012",
+"id": "NWT0012",
+"code": "0012",
 "city": "newtaipei",
 "name": "板橋區中山路、漢生東路",
 "zone": "newtaipei",
 "lat": 25.013277,
 "lng": 121.468657,
-"img": "https://assets.tw.live/images/newtaipei/NWT000012.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0012.jpg"
 },
 {
-"id": "NWT000013",
-"code": "000013",
+"id": "NWT0013",
+"code": "0013",
 "city": "newtaipei",
 "name": "板橋區縣民大道二段198號中央分隔島",
 "zone": "newtaipei",
 "lat": 25.017215,
 "lng": 121.469114,
-"img": "https://assets.tw.live/images/newtaipei/NWT000013.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0013.jpg"
 },
 {
-"id": "NWT000014",
-"code": "000014",
+"id": "NWT0014",
+"code": "0014",
 "city": "newtaipei",
 "name": "板橋區縣民大道、板橋火車站前(新府路往前60公尺中央分隔島)",
 "zone": "newtaipei",
 "lat": 25.013888,
 "lng": 121.464632,
-"img": "https://assets.tw.live/images/newtaipei/NWT000014.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0014.jpg"
 },
 {
-"id": "NWT000016",
-"code": "000016",
+"id": "NWT0016",
+"code": "0016",
 "city": "newtaipei",
 "name": "三峽區介壽路、中正路(復興路)",
 "zone": "newtaipei",
 "lat": 24.931392,
 "lng": 121.376299,
-"img": "https://assets.tw.live/images/newtaipei/NWT000016.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0016.jpg"
 },
 {
-"id": "NWT000017",
-"code": "000017",
+"id": "NWT0017",
+"code": "0017",
 "city": "newtaipei",
 "name": "鶯歌區三鶯大橋、文化路交接處",
 "zone": "newtaipei",
 "lat": 24.945787,
 "lng": 121.352725,
-"img": "https://assets.tw.live/images/newtaipei/NWT000017.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0017.jpg"
 },
 {
-"id": "NWT000018",
-"code": "000018",
+"id": "NWT0018",
+"code": "0018",
 "city": "newtaipei",
 "name": "三峽區復興路、三鶯交流道(高速公路東側)",
 "zone": "newtaipei",
 "lat": 24.938579,
 "lng": 121.361428,
-"img": "https://assets.tw.live/images/newtaipei/NWT000018.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0018.jpg"
 },
 {
-"id": "NWT000019",
-"code": "000019",
+"id": "NWT0019",
+"code": "0019",
 "city": "newtaipei",
 "name": "板橋區大漢橋(環河路上方)",
 "zone": "newtaipei",
 "lat": 25.032998,
 "lng": 121.46296,
-"img": "https://assets.tw.live/images/newtaipei/NWT000019.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0019.jpg"
 },
 {
-"id": "NWT000020",
-"code": "000020",
+"id": "NWT0020",
+"code": "0020",
 "city": "newtaipei",
 "name": "板橋區民生路、中山路",
 "zone": "newtaipei",
 "lat": 25.015711,
 "lng": 121.473477,
-"img": "https://assets.tw.live/images/newtaipei/NWT000020.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0020.jpg"
 },
 {
-"id": "NWT000021",
-"code": "000021",
+"id": "NWT0021",
+"code": "0021",
 "city": "newtaipei",
 "name": "板橋區台64線、板新路上方",
 "zone": "newtaipei",
 "lat": 25.011917,
 "lng": 121.477188,
-"img": "https://assets.tw.live/images/newtaipei/NWT000021.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0021.jpg"
 },
 {
-"id": "NWT000022",
-"code": "000022",
+"id": "NWT0022",
+"code": "0022",
 "city": "newtaipei",
 "name": "板橋區中山路、三民路",
 "zone": "newtaipei",
 "lat": 25.018772,
 "lng": 121.479246,
-"img": "https://assets.tw.live/images/newtaipei/NWT000022.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0022.jpg"
 },
 {
-"id": "NWT000023",
-"code": "000023",
+"id": "NWT0023",
+"code": "0023",
 "city": "newtaipei",
 "name": "板橋區新海橋(堤防上方)",
 "zone": "newtaipei",
 "lat": 25.03059,
 "lng": 121.456104,
-"img": "https://assets.tw.live/images/newtaipei/NWT000023.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0023.jpg"
 },
 {
-"id": "NWT000024",
-"code": "000024",
+"id": "NWT0024",
+"code": "0024",
 "city": "newtaipei",
 "name": "板橋區四川路、中央路",
 "zone": "newtaipei",
 "lat": 24.993511,
 "lng": 121.450033,
-"img": "https://assets.tw.live/images/newtaipei/NWT000024.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0024.jpg"
 },
 {
-"id": "NWT000025",
-"code": "000025",
+"id": "NWT0025",
+"code": "0025",
 "city": "newtaipei",
 "name": "板橋區中山路一段、158巷",
 "zone": "newtaipei",
 "lat": 25.01202,
 "lng": 121.466005,
-"img": "https://assets.tw.live/images/newtaipei/NWT000025.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0025.jpg"
 },
 {
-"id": "NWT000026",
-"code": "000026",
+"id": "NWT0026",
+"code": "0026",
 "city": "newtaipei",
 "name": "三重區重新路、重陽路",
 "zone": "newtaipei",
 "lat": 25.056459,
 "lng": 121.486658,
-"img": "https://assets.tw.live/images/newtaipei/NWT000026.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0026.jpg"
 },
 {
-"id": "NWT000027",
-"code": "000027",
+"id": "NWT0027",
+"code": "0027",
 "city": "newtaipei",
 "name": "新莊區中正路、思源路",
 "zone": "newtaipei",
 "lat": 25.039081,
 "lng": 121.460526,
-"img": "https://assets.tw.live/images/newtaipei/NWT000027.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0027.jpg"
 },
 {
-"id": "NWT000028",
-"code": "000028",
+"id": "NWT0028",
+"code": "0028",
 "city": "newtaipei",
 "name": "中和區台64線於錦和路上方",
 "zone": "newtaipei",
 "lat": 24.994198,
 "lng": 121.490362,
-"img": "https://assets.tw.live/images/newtaipei/NWT000028.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0028.jpg"
 },
 {
-"id": "NWT000029",
-"code": "000029",
+"id": "NWT0029",
+"code": "0029",
 "city": "newtaipei",
 "name": "中和區中正路、中山路",
 "zone": "newtaipei",
 "lat": 25.005103,
 "lng": 121.484056,
-"img": "https://assets.tw.live/images/newtaipei/NWT000029.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0029.jpg"
 },
 {
-"id": "NWT000030",
-"code": "000030",
+"id": "NWT0030",
+"code": "0030",
 "city": "newtaipei",
 "name": "中和區中正路、連城路",
 "zone": "newtaipei",
 "lat": 24.996335,
 "lng": 121.485109,
-"img": "https://assets.tw.live/images/newtaipei/NWT000030.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0030.jpg"
 },
 {
-"id": "NWT000031",
-"code": "000031",
+"id": "NWT0031",
+"code": "0031",
 "city": "newtaipei",
 "name": "中和區華中橋(環河西路上方)",
 "zone": "newtaipei",
 "lat": 25.007818,
 "lng": 121.495411,
-"img": "https://assets.tw.live/images/newtaipei/NWT000031.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0031.jpg"
 },
 {
-"id": "NWT000032",
-"code": "000032",
+"id": "NWT0032",
+"code": "0032",
 "city": "newtaipei",
 "name": "林口區文化一路、林口交流道",
 "zone": "newtaipei",
 "lat": 25.065982,
 "lng": 121.368497,
-"img": "https://assets.tw.live/images/newtaipei/NWT000032.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0032.jpg"
 },
 {
-"id": "NWT000033",
-"code": "000033",
+"id": "NWT0033",
+"code": "0033",
 "city": "newtaipei",
 "name": "新店區寶橋路235巷",
 "zone": "newtaipei",
 "lat": 24.978978,
 "lng": 121.551606,
-"img": "https://assets.tw.live/images/newtaipei/NWT000033.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0033.jpg"
 },
 {
-"id": "NWT000034",
-"code": "000034",
+"id": "NWT0034",
+"code": "0034",
 "city": "newtaipei",
 "name": "板橋區文化路2段、民生路2段(文化路中央分隔島)",
 "zone": "newtaipei",
 "lat": 25.023203,
 "lng": 121.468443,
-"img": "https://assets.tw.live/images/newtaipei/NWT000034.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0034.jpg"
 },
 {
-"id": "NWT000036",
-"code": "000036",
+"id": "NWT0036",
+"code": "0036",
 "city": "newtaipei",
 "name": "三重區重陽路2段46號前中央分隔島",
 "zone": "newtaipei",
 "lat": 24.961448,
 "lng": 121.537139,
-"img": "https://assets.tw.live/images/newtaipei/NWT000036.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0036.jpg"
 },
 {
-"id": "NWT000037",
-"code": "000037",
+"id": "NWT0037",
+"code": "0037",
 "city": "newtaipei",
 "name": "板橋區光復橋",
 "zone": "newtaipei",
 "lat": 25.02255,
 "lng": 121.486167,
-"img": "https://assets.tw.live/images/newtaipei/NWT000037.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0037.jpg"
 },
 {
-"id": "NWT000038",
-"code": "000038",
+"id": "NWT0038",
+"code": "0038",
 "city": "newtaipei",
 "name": "八里區中華路、商港路口(2)",
 "zone": "newtaipei",
 "lat": 25.143997,
 "lng": 121.397676,
-"img": "https://assets.tw.live/images/newtaipei/NWT000038.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0038.jpg"
 },
 {
-"id": "NWT000039",
-"code": "000039",
+"id": "NWT0039",
+"code": "0039",
 "city": "newtaipei",
 "name": "板橋區台64線萬板路上方",
 "zone": "newtaipei",
 "lat": 25.01983,
 "lng": 121.470233,
-"img": "https://assets.tw.live/images/newtaipei/NWT000039.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0039.jpg"
 },
 {
-"id": "NWT000040",
-"code": "000040",
+"id": "NWT0040",
+"code": "0040",
 "city": "newtaipei",
 "name": "中和區中正路、連城路2",
 "zone": "newtaipei",
 "lat": 24.996033,
 "lng": 121.485117,
-"img": "https://assets.tw.live/images/newtaipei/NWT000040.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0040.jpg"
 },
 {
-"id": "NWT000041",
-"code": "000041",
+"id": "NWT0041",
+"code": "0041",
 "city": "newtaipei",
 "name": "新店區安和路、中安大橋",
 "zone": "newtaipei",
 "lat": 24.979429,
 "lng": 121.516745,
-"img": "https://assets.tw.live/images/newtaipei/NWT000041.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0041.jpg"
 },
 {
-"id": "NWT000042",
-"code": "000042",
+"id": "NWT0042",
+"code": "0042",
 "city": "newtaipei",
 "name": "新店區環河路、中正路(大鵬華城)",
 "zone": "newtaipei",
 "lat": 24.991722,
 "lng": 121.533292,
-"img": "https://assets.tw.live/images/newtaipei/NWT000042.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0042.jpg"
 },
 {
-"id": "NWT000043",
-"code": "000043",
+"id": "NWT0043",
+"code": "0043",
 "city": "newtaipei",
 "name": "新店區北新路1段、安康路1段",
 "zone": "newtaipei",
 "lat": 24.961962,
 "lng": 121.539064,
-"img": "https://assets.tw.live/images/newtaipei/NWT000043.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0043.jpg"
 },
 {
-"id": "NWT000044",
-"code": "000044",
+"id": "NWT0044",
+"code": "0044",
 "city": "newtaipei",
 "name": "新店區北新路1段、民權路",
 "zone": "newtaipei",
 "lat": 24.982946,
 "lng": 121.541251,
-"img": "https://assets.tw.live/images/newtaipei/NWT000044.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0044.jpg"
 },
 {
-"id": "NWT000045",
-"code": "000045",
+"id": "NWT0045",
+"code": "0045",
 "city": "newtaipei",
 "name": "新店區北新路1段88巷前",
 "zone": "newtaipei",
 "lat": 24.967879,
 "lng": 121.541563,
-"img": "https://assets.tw.live/images/newtaipei/NWT000045.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0045.jpg"
 },
 {
-"id": "NWT000046",
-"code": "000046",
+"id": "NWT0046",
+"code": "0046",
 "city": "newtaipei",
 "name": "汐止區大同路1段、民權街",
 "zone": "newtaipei",
 "lat": 25.054932,
 "lng": 121.621554,
-"img": "https://assets.tw.live/images/newtaipei/NWT000046.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0046.jpg"
 },
 {
-"id": "NWT000047",
-"code": "000047",
+"id": "NWT0047",
+"code": "0047",
 "city": "newtaipei",
 "name": "汐止區大同路1段、南陽街",
 "zone": "newtaipei",
 "lat": 25.054949,
 "lng": 121.63084,
-"img": "https://assets.tw.live/images/newtaipei/NWT000047.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0047.jpg"
 },
 {
-"id": "NWT000048",
-"code": "000048",
+"id": "NWT0048",
+"code": "0048",
 "city": "newtaipei",
 "name": "汐止區大同路1段、新台五路1段",
 "zone": "newtaipei",
 "lat": 25.056958,
 "lng": 121.63328,
-"img": "https://assets.tw.live/images/newtaipei/NWT000048.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0048.jpg"
 },
 {
-"id": "NWT000049",
-"code": "000049",
+"id": "NWT0049",
+"code": "0049",
 "city": "newtaipei",
 "name": "汐止區汐止新台五路1段、國道三號下匝道",
 "zone": "newtaipei",
 "lat": 25.055824,
 "lng": 121.637046,
-"img": "https://assets.tw.live/images/newtaipei/NWT000049.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0049.jpg"
 },
 {
-"id": "NWT000050",
-"code": "000050",
+"id": "NWT0050",
+"code": "0050",
 "city": "newtaipei",
 "name": "汐止區汐止新台五路1段、國道三號上匝道",
 "zone": "newtaipei",
 "lat": 25.060418,
 "lng": 121.645384,
-"img": "https://assets.tw.live/images/newtaipei/NWT000050.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0050.jpg"
 },
 {
-"id": "NWT000051",
-"code": "000051",
+"id": "NWT0051",
+"code": "0051",
 "city": "newtaipei",
 "name": "汐止區大同路2段、汐萬路1段",
 "zone": "newtaipei",
 "lat": 25.066811,
 "lng": 121.656112,
-"img": "https://assets.tw.live/images/newtaipei/NWT000051.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0051.jpg"
 },
 {
-"id": "NWT000052",
-"code": "000052",
+"id": "NWT0052",
+"code": "0052",
 "city": "newtaipei",
 "name": "板橋區文化路2段、雙十路",
 "zone": "newtaipei",
 "lat": 25.029787,
 "lng": 121.472173,
-"img": "https://assets.tw.live/images/newtaipei/NWT000052.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0052.jpg"
 },
 {
-"id": "NWT000053",
-"code": "000053",
+"id": "NWT0053",
+"code": "0053",
 "city": "newtaipei",
 "name": "板橋區文化路、新站路",
 "zone": "newtaipei",
 "lat": 25.016232,
 "lng": 121.463035,
-"img": "https://assets.tw.live/images/newtaipei/NWT000053.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0053.jpg"
 },
 {
-"id": "NWT000054",
-"code": "000054",
+"id": "NWT0054",
+"code": "0054",
 "city": "newtaipei",
 "name": "板橋區民生路、萬板路",
 "zone": "newtaipei",
 "lat": 25.020297,
 "lng": 121.469901,
-"img": "https://assets.tw.live/images/newtaipei/NWT000054.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0054.jpg"
 },
 {
-"id": "NWT000056",
-"code": "000056",
+"id": "NWT0056",
+"code": "0056",
 "city": "newtaipei",
 "name": "永和區永和路、中山路(中正路)",
 "zone": "newtaipei",
 "lat": 25.010331,
 "lng": 121.514534,
-"img": "https://assets.tw.live/images/newtaipei/NWT000056.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0056.jpg"
 },
 {
-"id": "NWT000057",
-"code": "000057",
+"id": "NWT0057",
+"code": "0057",
 "city": "newtaipei",
 "name": "永和區中正路、福和路",
 "zone": "newtaipei",
 "lat": 25.007383,
 "lng": 121.516898,
-"img": "https://assets.tw.live/images/newtaipei/NWT000057.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0057.jpg"
 },
 {
-"id": "NWT000058",
-"code": "000058",
+"id": "NWT0058",
+"code": "0058",
 "city": "newtaipei",
 "name": "永和區中正路、永貞路",
 "zone": "newtaipei",
 "lat": 25.004174,
 "lng": 121.517175,
-"img": "https://assets.tw.live/images/newtaipei/NWT000058.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0058.jpg"
 },
 {
-"id": "NWT000060",
-"code": "000060",
+"id": "NWT0060",
+"code": "0060",
 "city": "newtaipei",
 "name": "中和區板南路、中正路161巷",
 "zone": "newtaipei",
 "lat": 24.993552,
 "lng": 121.498281,
-"img": "https://assets.tw.live/images/newtaipei/NWT000060.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0060.jpg"
 },
 {
-"id": "NWT000061",
-"code": "000061",
+"id": "NWT0061",
+"code": "0061",
 "city": "newtaipei",
 "name": "中和區南山路、興南路一段",
 "zone": "newtaipei",
 "lat": 24.986458,
 "lng": 121.507914,
-"img": "https://assets.tw.live/images/newtaipei/NWT000061.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0061.jpg"
 },
 {
-"id": "NWT000064",
-"code": "000064",
+"id": "NWT0064",
+"code": "0064",
 "city": "newtaipei",
 "name": "中和區中正路、中興街",
 "zone": "newtaipei",
 "lat": 24.993498,
 "lng": 121.500091,
-"img": "https://assets.tw.live/images/newtaipei/NWT000064.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0064.jpg"
 },
 {
-"id": "NWT000066",
-"code": "000066",
+"id": "NWT0066",
+"code": "0066",
 "city": "newtaipei",
 "name": "三重區重新路、中正南路",
 "zone": "newtaipei",
 "lat": 25.061019,
 "lng": 121.493268,
-"img": "https://assets.tw.live/images/newtaipei/NWT000066.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0066.jpg"
 },
 {
-"id": "NWT000067",
-"code": "000067",
+"id": "NWT0067",
+"code": "0067",
 "city": "newtaipei",
 "name": "三重區重新路、福德北路",
 "zone": "newtaipei",
 "lat": 25.063927,
 "lng": 121.502551,
-"img": "https://assets.tw.live/images/newtaipei/NWT000067.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0067.jpg"
 },
 {
-"id": "NWT000068",
-"code": "000068",
+"id": "NWT0068",
+"code": "0068",
 "city": "newtaipei",
 "name": "三重區自強路、重陽路",
 "zone": "newtaipei",
 "lat": 25.068649,
 "lng": 121.490559,
-"img": "https://assets.tw.live/images/newtaipei/NWT000068.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0068.jpg"
 },
 {
-"id": "NWT000069",
-"code": "000069",
+"id": "NWT0069",
+"code": "0069",
 "city": "newtaipei",
 "name": "三重區重安街、中正南路",
 "zone": "newtaipei",
 "lat": 25.055812,
 "lng": 121.493383,
-"img": "https://assets.tw.live/images/newtaipei/NWT000069.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0069.jpg"
 },
 {
-"id": "NWT000070",
-"code": "000070",
+"id": "NWT0070",
+"code": "0070",
 "city": "newtaipei",
 "name": "三重區重陽路、中山路",
 "zone": "newtaipei",
 "lat": 25.061335,
 "lng": 121.486762,
-"img": "https://assets.tw.live/images/newtaipei/NWT000070.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0070.jpg"
 },
 {
-"id": "NWT000071",
-"code": "000071",
+"id": "NWT0071",
+"code": "0071",
 "city": "newtaipei",
 "name": "蘆洲區永安南路、中山一路",
 "zone": "newtaipei",
 "lat": 25.076387,
 "lng": 121.468363,
-"img": "https://assets.tw.live/images/newtaipei/NWT000071.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0071.jpg"
 },
 {
-"id": "NWT000072",
-"code": "000072",
+"id": "NWT0072",
+"code": "0072",
 "city": "newtaipei",
 "name": "蘆洲區集賢路、三和路",
 "zone": "newtaipei",
 "lat": 25.080682,
 "lng": 121.479692,
-"img": "https://assets.tw.live/images/newtaipei/NWT000072.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0072.jpg"
 },
 {
-"id": "NWT000073",
-"code": "000073",
+"id": "NWT0073",
+"code": "0073",
 "city": "newtaipei",
 "name": "蘆洲區三民路、中山一路",
 "zone": "newtaipei",
 "lat": 25.081683,
 "lng": 121.476088,
-"img": "https://assets.tw.live/images/newtaipei/NWT000073.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0073.jpg"
 },
 {
-"id": "NWT000074",
-"code": "000074",
+"id": "NWT0074",
+"code": "0074",
 "city": "newtaipei",
 "name": "三重區新北環快，三重龍門路與環快匝道交會處",
 "zone": "newtaipei",
 "lat": 25.07439,
 "lng": 121.502877,
-"img": "https://assets.tw.live/images/newtaipei/NWT000074.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0074.jpg"
 },
 {
-"id": "NWT000075",
-"code": "000075",
+"id": "NWT0075",
+"code": "0075",
 "city": "newtaipei",
 "name": "三重區新北環快，南下3K+880門架",
 "zone": "newtaipei",
 "lat": 25.047172,
 "lng": 121.484424,
-"img": "https://assets.tw.live/images/newtaipei/NWT000075.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0075.jpg"
 },
 {
-"id": "NWT000076",
-"code": "000076",
+"id": "NWT0076",
+"code": "0076",
 "city": "newtaipei",
 "name": "板橋區新北環快，南下5K+232板橋匝道分流處",
 "zone": "newtaipei",
 "lat": 25.039789,
 "lng": 121.480651,
-"img": "https://assets.tw.live/images/newtaipei/NWT000076.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0076.jpg"
 },
 {
-"id": "NWT000077",
-"code": "000077",
+"id": "NWT0077",
+"code": "0077",
 "city": "newtaipei",
 "name": "八里區臨港大道",
 "zone": "newtaipei",
 "lat": 25.154025,
 "lng": 121.397248,
-"img": "https://assets.tw.live/images/newtaipei/NWT000077.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0077.jpg"
 },
 {
-"id": "NWT000079",
-"code": "000079",
+"id": "NWT0079",
+"code": "0079",
 "city": "newtaipei",
 "name": "三重區新北環快，北上2K+900中興橋上環快主線",
 "zone": "newtaipei",
 "lat": 25.051622,
 "lng": 121.493425,
-"img": "https://assets.tw.live/images/newtaipei/NWT000079.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0079.jpg"
 },
 {
-"id": "NWT000080",
-"code": "000080",
+"id": "NWT0080",
+"code": "0080",
 "city": "newtaipei",
 "name": "三重區新北環快，北上3K+420台北中興橋匝道分流",
 "zone": "newtaipei",
 "lat": 25.047848,
 "lng": 121.488866,
-"img": "https://assets.tw.live/images/newtaipei/NWT000080.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0080.jpg"
 },
 {
-"id": "NWT000082",
-"code": "000082",
+"id": "NWT0082",
+"code": "0082",
 "city": "newtaipei",
 "name": "板橋區新北環快，北上5K+015(重翠橋中段)",
 "zone": "newtaipei",
 "lat": 25.042254,
 "lng": 121.479864,
-"img": "https://assets.tw.live/images/newtaipei/NWT000082.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0082.jpg"
 },
 {
-"id": "NWT000083",
-"code": "000083",
+"id": "NWT0083",
+"code": "0083",
 "city": "newtaipei",
 "name": "板橋區新北環快，北上6K+871萬華匝道分流處",
 "zone": "newtaipei",
 "lat": 25.025923,
 "lng": 121.48437,
-"img": "https://assets.tw.live/images/newtaipei/NWT000083.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0083.jpg"
 },
 {
-"id": "NWT000085",
-"code": "000085",
+"id": "NWT0085",
+"code": "0085",
 "city": "newtaipei",
 "name": "三重區環河南路重安街口",
 "zone": "newtaipei",
 "lat": 25.054172,
 "lng": 121.496342,
-"img": "https://assets.tw.live/images/newtaipei/NWT000085.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0085.jpg"
 },
 {
-"id": "NWT000086",
-"code": "000086",
+"id": "NWT0086",
+"code": "0086",
 "city": "newtaipei",
 "name": "三重區新北環快，三重成功路平面匝道口(雙向)",
 "zone": "newtaipei",
 "lat": 25.04934,
 "lng": 121.490561,
-"img": "https://assets.tw.live/images/newtaipei/NWT000086.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0086.jpg"
 },
 {
-"id": "NWT000087",
-"code": "000087",
+"id": "NWT0087",
+"code": "0087",
 "city": "newtaipei",
 "name": "三重區新北環快，福德南路平面匝道口",
 "zone": "newtaipei",
 "lat": 25.061525,
 "lng": 121.503199,
-"img": "https://assets.tw.live/images/newtaipei/NWT000087.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0087.jpg"
 },
 {
-"id": "NWT000088",
-"code": "000088",
+"id": "NWT0088",
+"code": "0088",
 "city": "newtaipei",
 "name": "板橋區新北環快，北上5K+733",
 "zone": "newtaipei",
 "lat": 25.036612,
 "lng": 121.481323,
-"img": "https://assets.tw.live/images/newtaipei/NWT000088.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0088.jpg"
 },
 {
-"id": "NWT000089",
-"code": "000089",
+"id": "NWT0089",
+"code": "0089",
 "city": "newtaipei",
 "name": "板橋區新北環快，南下5K+733台64上主線匝道口",
 "zone": "newtaipei",
 "lat": 25.037238,
 "lng": 121.481516,
-"img": "https://assets.tw.live/images/newtaipei/NWT000089.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0089.jpg"
 },
 {
-"id": "NWT000091",
-"code": "000091",
+"id": "NWT0091",
+"code": "0091",
 "city": "newtaipei",
 "name": "板橋區新北環快，北上7K+388",
 "zone": "newtaipei",
 "lat": 25.021004,
 "lng": 121.485829,
-"img": "https://assets.tw.live/images/newtaipei/NWT000091.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0091.jpg"
 },
 {
-"id": "NWT000092",
-"code": "000092",
+"id": "NWT0092",
+"code": "0092",
 "city": "newtaipei",
 "name": "八里區挖子尾街與忠孝路",
 "zone": "newtaipei",
 "lat": 25.165047,
 "lng": 121.411235,
-"img": "https://assets.tw.live/images/newtaipei/NWT000092.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0092.jpg"
 },
 {
-"id": "NWT000094",
-"code": "000094",
+"id": "NWT0094",
+"code": "0094",
 "city": "newtaipei",
 "name": "三重區新北環快，北上3K+791.5三重成功路匝道分流",
 "zone": "newtaipei",
 "lat": 25.046998,
 "lng": 121.487052,
-"img": "https://assets.tw.live/images/newtaipei/NWT000094.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0094.jpg"
 },
 {
-"id": "NWT000095",
-"code": "000095",
+"id": "NWT0095",
+"code": "0095",
 "city": "newtaipei",
 "name": "三重區新北環快，南下斜張橋北側(人行步道)",
 "zone": "newtaipei",
 "lat": 25.047555,
 "lng": 121.481489,
-"img": "https://assets.tw.live/images/newtaipei/NWT000095.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0095.jpg"
 },
 {
-"id": "NWT000096",
-"code": "000096",
+"id": "NWT0096",
+"code": "0096",
 "city": "newtaipei",
 "name": "三重區新北環快，北上4K+080",
 "zone": "newtaipei",
 "lat": 25.047175,
 "lng": 121.48297,
-"img": "https://assets.tw.live/images/newtaipei/NWT000096.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0096.jpg"
 },
 {
-"id": "NWT000097",
-"code": "000097",
+"id": "NWT0097",
+"code": "0097",
 "city": "newtaipei",
 "name": "三重區新北環快，北上斜張橋南側(人行步道)",
 "zone": "newtaipei",
 "lat": 25.047137,
 "lng": 121.481805,
-"img": "https://assets.tw.live/images/newtaipei/NWT000097.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0097.jpg"
 },
 {
-"id": "NWT000098",
-"code": "000098",
+"id": "NWT0098",
+"code": "0098",
 "city": "newtaipei",
 "name": "三重區新北環快，南下4K+168.5新莊匝道分流處(往新莊環河路)",
 "zone": "newtaipei",
 "lat": 25.047302,
 "lng": 121.481805,
-"img": "https://assets.tw.live/images/newtaipei/NWT000098.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0098.jpg"
 },
 {
-"id": "NWT000099",
-"code": "000099",
+"id": "NWT0099",
+"code": "0099",
 "city": "newtaipei",
 "name": "土城區城林路、亞洲路",
 "zone": "newtaipei",
 "lat": 24.975419,
 "lng": 121.437099,
-"img": "https://assets.tw.live/images/newtaipei/NWT000099.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0099.jpg"
 },
 {
-"id": "NWT000100",
-"code": "000100",
+"id": "NWT0100",
+"code": "0100",
 "city": "newtaipei",
 "name": "板橋區台65線7.6K處",
 "zone": "newtaipei",
 "lat": 25.000834,
 "lng": 121.452055,
-"img": "https://assets.tw.live/images/newtaipei/NWT000100.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0100.jpg"
 },
 {
-"id": "NWT000102",
-"code": "000102",
+"id": "NWT0102",
+"code": "0102",
 "city": "newtaipei",
 "name": "新莊區中環路、中原路",
 "zone": "newtaipei",
 "lat": 25.054348,
 "lng": 121.442327,
-"img": "https://assets.tw.live/images/newtaipei/NWT000102.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0102.jpg"
 },
 {
-"id": "NWT000103",
-"code": "000103",
+"id": "NWT0103",
+"code": "0103",
 "city": "newtaipei",
 "name": "新莊區中環路、新泰路",
 "zone": "newtaipei",
 "lat": 25.046176,
 "lng": 121.442361,
-"img": "https://assets.tw.live/images/newtaipei/NWT000103.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0103.jpg"
 },
 {
-"id": "NWT000104",
-"code": "000104",
+"id": "NWT0104",
+"code": "0104",
 "city": "newtaipei",
 "name": "新莊區中環路、幸福路",
 "zone": "newtaipei",
 "lat": 25.049141,
 "lng": 121.442311,
-"img": "https://assets.tw.live/images/newtaipei/NWT000104.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0104.jpg"
 },
 {
-"id": "NWT000105",
-"code": "000105",
+"id": "NWT0105",
+"code": "0105",
 "city": "newtaipei",
 "name": "新莊區中環路、中正路",
 "zone": "newtaipei",
 "lat": 25.034137,
 "lng": 121.441916,
-"img": "https://assets.tw.live/images/newtaipei/NWT000105.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0105.jpg"
 },
 {
-"id": "NWT000106",
-"code": "000106",
+"id": "NWT0106",
+"code": "0106",
 "city": "newtaipei",
 "name": "泰山區中山路、貴子路",
 "zone": "newtaipei",
 "lat": 25.040164,
 "lng": 121.429527,
-"img": "https://assets.tw.live/images/newtaipei/NWT000106.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0106.jpg"
 },
 {
-"id": "NWT000107",
-"code": "000107",
+"id": "NWT0107",
+"code": "0107",
 "city": "newtaipei",
 "name": "泰山區中山路、泰林路",
 "zone": "newtaipei",
 "lat": 25.052346,
 "lng": 121.438563,
-"img": "https://assets.tw.live/images/newtaipei/NWT000107.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0107.jpg"
 },
 {
-"id": "NWT000108",
-"code": "000108",
+"id": "NWT0108",
+"code": "0108",
 "city": "newtaipei",
 "name": "新莊區中正路、新泰路",
 "zone": "newtaipei",
 "lat": 25.035346,
 "lng": 121.448911,
-"img": "https://assets.tw.live/images/newtaipei/NWT000108.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0108.jpg"
 },
 {
-"id": "NWT000109",
-"code": "000109",
+"id": "NWT0109",
+"code": "0109",
 "city": "newtaipei",
 "name": "新莊區中華路、中原路",
 "zone": "newtaipei",
 "lat": 25.054497,
 "lng": 121.451999,
-"img": "https://assets.tw.live/images/newtaipei/NWT000109.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0109.jpg"
 },
 {
-"id": "NWT000110",
-"code": "000110",
+"id": "NWT0110",
+"code": "0110",
 "city": "newtaipei",
 "name": "新莊區中華路、幸福路",
 "zone": "newtaipei",
 "lat": 25.049178,
 "lng": 121.452562,
-"img": "https://assets.tw.live/images/newtaipei/NWT000110.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0110.jpg"
 },
 {
-"id": "NWT000111",
-"code": "000111",
+"id": "NWT0111",
+"code": "0111",
 "city": "newtaipei",
 "name": "三重區新北環快，忠孝橋三重端上方",
 "zone": "newtaipei",
 "lat": 25.054302,
 "lng": 121.496627,
-"img": "https://assets.tw.live/images/newtaipei/NWT000111.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0111.jpg"
 },
 {
-"id": "NWT000112",
-"code": "000112",
+"id": "NWT0112",
+"code": "0112",
 "city": "newtaipei",
 "name": "新莊區台1高架，中山路思源路口(中山路東向上方)",
 "zone": "newtaipei",
 "lat": 25.060471,
 "lng": 121.459951,
-"img": "https://assets.tw.live/images/newtaipei/NWT000112.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0112.jpg"
 },
 {
-"id": "NWT000113",
-"code": "000113",
+"id": "NWT0113",
+"code": "0113",
 "city": "newtaipei",
 "name": "泰山區台1高架，民生路上、下匝道口(既有F型鋼構)",
 "zone": "newtaipei",
 "lat": 25.046975,
 "lng": 121.434763,
-"img": "https://assets.tw.live/images/newtaipei/NWT000113.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0113.jpg"
 },
 {
-"id": "NWT000114",
-"code": "000114",
+"id": "NWT0114",
+"code": "0114",
 "city": "newtaipei",
 "name": "泰山區泰山台65線泰山交流道(西)",
 "zone": "newtaipei",
 "lat": 25.06353,
 "lng": 121.439081,
-"img": "https://assets.tw.live/images/newtaipei/NWT000114.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0114.jpg"
 },
 {
-"id": "NWT000115",
-"code": "000115",
+"id": "NWT0115",
+"code": "0115",
 "city": "newtaipei",
 "name": "板橋區環河路、湳仔橋(環河路170號前號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.000875,
 "lng": 121.451682,
-"img": "https://assets.tw.live/images/newtaipei/NWT000115.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0115.jpg"
 },
 {
-"id": "NWT000116",
-"code": "000116",
+"id": "NWT0116",
+"code": "0116",
 "city": "newtaipei",
 "name": "板橋區縣民大道、板城路",
 "zone": "newtaipei",
 "lat": 25.003719,
 "lng": 121.452948,
-"img": "https://assets.tw.live/images/newtaipei/NWT000116.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0116.jpg"
 },
 {
-"id": "NWT000118",
-"code": "000118",
+"id": "NWT0118",
+"code": "0118",
 "city": "newtaipei",
 "name": "永和區環河西路二段與新生路210巷口(平面)",
 "zone": "newtaipei",
 "lat": 25.013466,
 "lng": 121.505188,
-"img": "https://assets.tw.live/images/newtaipei/NWT000118.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0118.jpg"
 },
 {
-"id": "NWT000119",
-"code": "000119",
+"id": "NWT0119",
+"code": "0119",
 "city": "newtaipei",
 "name": "永和區環河西路二段與新生路210巷口(高架)",
 "zone": "newtaipei",
 "lat": 25.013536,
 "lng": 121.505211,
-"img": "https://assets.tw.live/images/newtaipei/NWT000119.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0119.jpg"
 },
 {
-"id": "NWT000120",
-"code": "000120",
+"id": "NWT0120",
+"code": "0120",
 "city": "newtaipei",
 "name": "永和區環河西路一段95巷4弄3號前(高架)",
 "zone": "newtaipei",
 "lat": 25.017572,
 "lng": 121.511528,
-"img": "https://assets.tw.live/images/newtaipei/NWT000120.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0120.jpg"
 },
 {
-"id": "NWT000121",
-"code": "000121",
+"id": "NWT0121",
+"code": "0121",
 "city": "newtaipei",
 "name": "永和區環河西路一段85巷前(高架)",
 "zone": "newtaipei",
 "lat": 25.018063,
 "lng": 121.51266,
-"img": "https://assets.tw.live/images/newtaipei/NWT000121.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0121.jpg"
 },
 {
-"id": "NWT000122",
-"code": "000122",
+"id": "NWT0122",
+"code": "0122",
 "city": "newtaipei",
 "name": "永和區環河東路一段、光復路口",
 "zone": "newtaipei",
 "lat": 25.017768,
 "lng": 121.516686,
-"img": "https://assets.tw.live/images/newtaipei/NWT000122.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0122.jpg"
 },
 {
-"id": "NWT000123",
-"code": "000123",
+"id": "NWT0123",
+"code": "0123",
 "city": "newtaipei",
 "name": "永和區環河東路一段170號、竹林路75巷4弄口",
 "zone": "newtaipei",
 "lat": 25.014273,
 "lng": 121.521529,
-"img": "https://assets.tw.live/images/newtaipei/NWT000123.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0123.jpg"
 },
 {
-"id": "NWT000124",
-"code": "000124",
+"id": "NWT0124",
+"code": "0124",
 "city": "newtaipei",
 "name": "永和區環河東路二段、豫溪街191巷口(往新店側)",
 "zone": "newtaipei",
 "lat": 25.010496,
 "lng": 121.524094,
-"img": "https://assets.tw.live/images/newtaipei/NWT000124.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0124.jpg"
 },
 {
-"id": "NWT000125",
-"code": "000125",
+"id": "NWT0125",
+"code": "0125",
 "city": "newtaipei",
 "name": "永和區環河東路二段、豫溪街191巷口(往板橋側)",
 "zone": "newtaipei",
 "lat": 25.010484,
 "lng": 121.524057,
-"img": "https://assets.tw.live/images/newtaipei/NWT000125.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0125.jpg"
 },
 {
-"id": "NWT000127",
-"code": "000127",
+"id": "NWT0127",
+"code": "0127",
 "city": "newtaipei",
 "name": "永和區環河東路三段、民樂街39巷口(天琴大樓)往新店側",
 "zone": "newtaipei",
 "lat": 25.000512,
 "lng": 121.529005,
-"img": "https://assets.tw.live/images/newtaipei/NWT000127.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0127.jpg"
 },
 {
-"id": "NWT000129",
-"code": "000129",
+"id": "NWT0129",
+"code": "0129",
 "city": "newtaipei",
 "name": "新店區中興路三段與寶中路口(中央分隔島)",
 "zone": "newtaipei",
 "lat": 24.97905,
 "lng": 121.5449,
-"img": "https://assets.tw.live/images/newtaipei/NWT000129.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0129.jpg"
 },
 {
-"id": "NWT000130",
-"code": "000130",
+"id": "NWT0130",
+"code": "0130",
 "city": "newtaipei",
 "name": "新店區中興路三段與寶橋路口(往台北路側)",
 "zone": "newtaipei",
 "lat": 24.97838,
 "lng": 121.5454,
-"img": "https://assets.tw.live/images/newtaipei/NWT000130.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0130.jpg"
 },
 {
-"id": "NWT000131",
-"code": "000131",
+"id": "NWT0131",
+"code": "0131",
 "city": "newtaipei",
 "name": "板橋區浮洲橋上(路燈桿上)，環河道路上方近樹林",
 "zone": "newtaipei",
 "lat": 24.995423,
 "lng": 121.435241,
-"img": "https://assets.tw.live/images/newtaipei/NWT000131.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0131.jpg"
 },
 {
-"id": "NWT000132",
-"code": "000132",
+"id": "NWT0132",
+"code": "0132",
 "city": "newtaipei",
 "name": "板橋區三民路與中正路(北側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.01134,
 "lng": 121.478724,
-"img": "https://assets.tw.live/images/newtaipei/NWT000132.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0132.jpg"
 },
 {
-"id": "NWT000133",
-"code": "000133",
+"id": "NWT0133",
+"code": "0133",
 "city": "newtaipei",
 "name": "板橋區三民路、縣民大道(華翠橋)(南側路燈桿上)",
 "zone": "newtaipei",
 "lat": 25.024018,
 "lng": 121.47838,
-"img": "https://assets.tw.live/images/newtaipei/NWT000133.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0133.jpg"
 },
 {
-"id": "NWT000135",
-"code": "000135",
+"id": "NWT0135",
+"code": "0135",
 "city": "newtaipei",
 "name": "永和區永福橋上(環河東路三段上方)",
 "zone": "newtaipei",
 "lat": 25.009123,
 "lng": 121.525265,
-"img": "https://assets.tw.live/images/newtaipei/NWT000135.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0135.jpg"
 },
 {
-"id": "NWT000136",
-"code": "000136",
+"id": "NWT0136",
+"code": "0136",
 "city": "newtaipei",
 "name": "永和區福和橋上(環河東路三段上方)(路燈桿上)",
 "zone": "newtaipei",
 "lat": 25.005973,
 "lng": 121.527282,
-"img": "https://assets.tw.live/images/newtaipei/NWT000136.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0136.jpg"
 },
 {
-"id": "NWT000137",
-"code": "000137",
+"id": "NWT0137",
+"code": "0137",
 "city": "newtaipei",
 "name": "永和區林森路、永元路口(南側號誌門架上)",
 "zone": "newtaipei",
 "lat": 25.003406,
 "lng": 121.522819,
-"img": "https://assets.tw.live/images/newtaipei/NWT000137.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0137.jpg"
 },
 {
-"id": "NWT000138",
-"code": "000138",
+"id": "NWT0138",
+"code": "0138",
 "city": "newtaipei",
 "name": "永和區福和路與永貞路口(南側警用桿上)",
 "zone": "newtaipei",
 "lat": 25.007801,
 "lng": 121.520781,
-"img": "https://assets.tw.live/images/newtaipei/NWT000138.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0138.jpg"
 },
 {
-"id": "NWT000139",
-"code": "000139",
+"id": "NWT0139",
+"code": "0139",
 "city": "newtaipei",
 "name": "中和區景平路、環河東路口(秀朗橋門架上)",
 "zone": "newtaipei",
 "lat": 24.990142,
 "lng": 121.527196,
-"img": "https://assets.tw.live/images/newtaipei/NWT000139.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0139.jpg"
 },
 {
-"id": "NWT000140",
-"code": "000140",
+"id": "NWT0140",
+"code": "0140",
 "city": "newtaipei",
 "name": "中和區中山路、漢民路口(南側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.006517,
 "lng": 121.472415,
-"img": "https://assets.tw.live/images/newtaipei/NWT000140.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0140.jpg"
 },
 {
-"id": "NWT000141",
-"code": "000141",
+"id": "NWT0141",
+"code": "0141",
 "city": "newtaipei",
 "name": "中和區中山路、中和路口(中山路行人陸橋上)",
 "zone": "newtaipei",
 "lat": 25.002647,
 "lng": 121.499516,
-"img": "https://assets.tw.live/images/newtaipei/NWT000141.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0141.jpg"
 },
 {
-"id": "NWT000142",
-"code": "000142",
+"id": "NWT0142",
+"code": "0142",
 "city": "newtaipei",
 "name": "中和區中和路、景安路口(西側號誌桿上)",
 "zone": "newtaipei",
 "lat": 24.999614,
 "lng": 121.508142,
-"img": "https://assets.tw.live/images/newtaipei/NWT000142.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0142.jpg"
 },
 {
-"id": "NWT000143",
-"code": "000143",
+"id": "NWT0143",
+"code": "0143",
 "city": "newtaipei",
 "name": "中和區中山路、建一路口(南側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.004806,
 "lng": 121.48795,
-"img": "https://assets.tw.live/images/newtaipei/NWT000143.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0143.jpg"
 },
 {
-"id": "NWT000144",
-"code": "000144",
+"id": "NWT0144",
+"code": "0144",
 "city": "newtaipei",
 "name": "中和區中正路、錦和路口(東側號誌桿上)",
 "zone": "newtaipei",
 "lat": 24.994304,
 "lng": 121.490525,
-"img": "https://assets.tw.live/images/newtaipei/NWT000144.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0144.jpg"
 },
 {
-"id": "NWT000145",
-"code": "000145",
+"id": "NWT0145",
+"code": "0145",
 "city": "newtaipei",
 "name": "土城區台65高架上(中央路三段與大安路口上方)(西側路燈桿上)",
 "zone": "newtaipei",
 "lat": 24.966393,
 "lng": 121.432718,
-"img": "https://assets.tw.live/images/newtaipei/NWT000145.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0145.jpg"
 },
 {
-"id": "NWT000146",
-"code": "000146",
+"id": "NWT0146",
+"code": "0146",
 "city": "newtaipei",
 "name": "土城區中央路三段、中華路二段口(北側號誌桿上)",
 "zone": "newtaipei",
 "lat": 24.968513,
 "lng": 121.438126,
-"img": "https://assets.tw.live/images/newtaipei/NWT000146.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0146.jpg"
 },
 {
-"id": "NWT000147",
-"code": "000147",
+"id": "NWT0147",
+"code": "0147",
 "city": "newtaipei",
 "name": "新店區中正路、復興路口(南側號誌桿上)",
 "zone": "newtaipei",
 "lat": 24.988022,
 "lng": 121.533741,
-"img": "https://assets.tw.live/images/newtaipei/NWT000147.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0147.jpg"
 },
 {
-"id": "NWT000148",
-"code": "000148",
+"id": "NWT0148",
+"code": "0148",
 "city": "newtaipei",
 "name": "新店區中興路三段、寶慶街口(北側號誌桿上)",
 "zone": "newtaipei",
 "lat": 24.986748,
 "lng": 121.542015,
-"img": "https://assets.tw.live/images/newtaipei/NWT000148.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0148.jpg"
 },
 {
-"id": "NWT000149",
-"code": "000149",
+"id": "NWT0149",
+"code": "0149",
 "city": "newtaipei",
 "name": "新店區中興路二段、國道3號匝道口(東側號誌桿上)",
 "zone": "newtaipei",
 "lat": 24.971859,
 "lng": 121.54739,
-"img": "https://assets.tw.live/images/newtaipei/NWT000149.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0149.jpg"
 },
 {
-"id": "NWT000150",
-"code": "000150",
+"id": "NWT0150",
+"code": "0150",
 "city": "newtaipei",
 "name": "新店區北新路二段、寶橋路口(南側號誌桿上)",
 "zone": "newtaipei",
 "lat": 24.973512,
 "lng": 121.542982,
-"img": "https://assets.tw.live/images/newtaipei/NWT000150.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0150.jpg"
 },
 {
-"id": "NWT000151",
-"code": "000151",
+"id": "NWT0151",
+"code": "0151",
 "city": "newtaipei",
 "name": "新店區環河路、中央路口(東側號誌桿上)",
 "zone": "newtaipei",
 "lat": 24.972287,
 "lng": 121.529106,
-"img": "https://assets.tw.live/images/newtaipei/NWT000151.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0151.jpg"
 },
 {
-"id": "NWT000152",
-"code": "000152",
+"id": "NWT0152",
+"code": "0152",
 "city": "newtaipei",
 "name": "新店區環河路、中山路口(南側號誌門架上)",
 "zone": "newtaipei",
 "lat": 24.97786,
 "lng": 121.523636,
-"img": "https://assets.tw.live/images/newtaipei/NWT000152.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0152.jpg"
 },
 {
-"id": "NWT000153",
-"code": "000153",
+"id": "NWT0153",
+"code": "0153",
 "city": "newtaipei",
 "name": "新店區安康路一段、華城路口(北側號誌桿上)",
 "zone": "newtaipei",
 "lat": 24.961082,
 "lng": 121.530599,
-"img": "https://assets.tw.live/images/newtaipei/NWT000153.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0153.jpg"
 },
 {
-"id": "NWT000154",
-"code": "000154",
+"id": "NWT0154",
+"code": "0154",
 "city": "newtaipei",
 "name": "新店區北宜路二段、新烏路口(北側號誌桿上)",
 "zone": "newtaipei",
 "lat": 24.952046,
 "lng": 121.54754,
-"img": "https://assets.tw.live/images/newtaipei/NWT000154.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0154.jpg"
 },
 {
-"id": "NWT000155",
-"code": "000155",
+"id": "NWT0155",
+"code": "0155",
 "city": "newtaipei",
 "name": "新店區北新路三段、順安街口(南側號誌桿上)",
 "zone": "newtaipei",
 "lat": 24.984706,
 "lng": 121.540942,
-"img": "https://assets.tw.live/images/newtaipei/NWT000155.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0155.jpg"
 },
 {
-"id": "NWT000156",
-"code": "000156",
+"id": "NWT0156",
+"code": "0156",
 "city": "newtaipei",
 "name": "新店區安康路二段與安和路一段",
 "zone": "newtaipei",
 "lat": 24.964078,
 "lng": 121.516918,
-"img": "https://assets.tw.live/images/newtaipei/NWT000156.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0156.jpg"
 },
 {
-"id": "NWT000157",
-"code": "000157",
+"id": "NWT0157",
+"code": "0157",
 "city": "newtaipei",
 "name": "深坑區新光路二段、文山路三段(西側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.002122,
 "lng": 121.599961,
-"img": "https://assets.tw.live/images/newtaipei/NWT000157.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0157.jpg"
 },
 {
-"id": "NWT000158",
-"code": "000158",
+"id": "NWT0158",
+"code": "0158",
 "city": "newtaipei",
 "name": "石碇區文山路一段與國五南下匝道口(西側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.008549,
 "lng": 121.646921,
-"img": "https://assets.tw.live/images/newtaipei/NWT000158.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0158.jpg"
 },
 {
-"id": "NWT000159",
-"code": "000159",
+"id": "NWT0159",
+"code": "0159",
 "city": "newtaipei",
 "name": "八里區龍米路一段65巷口(西側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.121949,
 "lng": 121.455461,
-"img": "https://assets.tw.live/images/newtaipei/NWT000159.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0159.jpg"
 },
 {
-"id": "NWT000160",
-"code": "000160",
+"id": "NWT0160",
+"code": "0160",
 "city": "newtaipei",
 "name": "淡水區民權路、民富街口(南側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.140341,
 "lng": 121.459629,
-"img": "https://assets.tw.live/images/newtaipei/NWT000160.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0160.jpg"
 },
 {
-"id": "NWT000161",
-"code": "000161",
+"id": "NWT0161",
+"code": "0161",
 "city": "newtaipei",
 "name": "新莊區中山路、青山路口(南側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.027653,
 "lng": 121.412183,
-"img": "https://assets.tw.live/images/newtaipei/NWT000161.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0161.jpg"
 },
 {
-"id": "NWT000162",
-"code": "000162",
+"id": "NWT0162",
+"code": "0162",
 "city": "newtaipei",
 "name": "新莊區中山路、中正路口(南側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.023279,
 "lng": 121.414093,
-"img": "https://assets.tw.live/images/newtaipei/NWT000162.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0162.jpg"
 },
 {
-"id": "NWT000163",
-"code": "000163",
+"id": "NWT0163",
+"code": "0163",
 "city": "newtaipei",
 "name": "新莊區新五路、中山路口(北側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.057553,
 "lng": 121.443104,
-"img": "https://assets.tw.live/images/newtaipei/NWT000163.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0163.jpg"
 },
 {
-"id": "NWT000164",
-"code": "000164",
+"id": "NWT0164",
+"code": "0164",
 "city": "newtaipei",
 "name": "三重區自強路五段、仁義街口",
 "zone": "newtaipei",
 "lat": 25.0828,
 "lng": 121.496117,
-"img": "https://assets.tw.live/images/newtaipei/NWT000164.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0164.jpg"
 },
 {
-"id": "NWT000165",
-"code": "000165",
+"id": "NWT0165",
+"code": "0165",
 "city": "newtaipei",
 "name": "三重區重新路二段、正義北路口(西側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.062276,
 "lng": 121.497908,
-"img": "https://assets.tw.live/images/newtaipei/NWT000165.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0165.jpg"
 },
 {
-"id": "NWT000166",
-"code": "000166",
+"id": "NWT0166",
+"code": "0166",
 "city": "newtaipei",
 "name": "三重區集賢路、三信路口(西側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.089165,
 "lng": 121.491407,
-"img": "https://assets.tw.live/images/newtaipei/NWT000166.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0166.jpg"
 },
 {
-"id": "NWT000167",
-"code": "000167",
+"id": "NWT0167",
+"code": "0167",
 "city": "newtaipei",
 "name": "蘆洲區成蘆大橋環河分流點(西側路燈桿上)",
 "zone": "newtaipei",
 "lat": 25.095966,
 "lng": 121.459274,
-"img": "https://assets.tw.live/images/newtaipei/NWT000167.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0167.jpg"
 },
 {
-"id": "NWT000168",
-"code": "000168",
+"id": "NWT0168",
+"code": "0168",
 "city": "newtaipei",
 "name": "五股區中興路四段、新五路二段(北側號誌桿上)",
 "zone": "newtaipei",
 "lat": 25.082179,
 "lng": 121.44037,
-"img": "https://assets.tw.live/images/newtaipei/NWT000168.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0168.jpg"
 },
 {
-"id": "NWT000169",
-"code": "000169",
+"id": "NWT0169",
+"code": "0169",
 "city": "newtaipei",
 "name": "林口區文化北路一段、八德一路口",
 "zone": "newtaipei",
 "lat": 25.066047,
 "lng": 121.355428,
-"img": "https://assets.tw.live/images/newtaipei/NWT000169.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0169.jpg"
 },
 {
-"id": "NWT000170",
-"code": "000170",
+"id": "NWT0170",
+"code": "0170",
 "city": "newtaipei",
 "name": "三峽區復興路、國3南下匝道口(西側號誌桿上)",
 "zone": "newtaipei",
 "lat": 24.939876,
 "lng": 121.357758,
-"img": "https://assets.tw.live/images/newtaipei/NWT000170.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0170.jpg"
 },
 {
-"id": "NWT000171",
-"code": "000171",
+"id": "NWT0171",
+"code": "0171",
 "city": "newtaipei",
 "name": "汐止區新台五路一段、新興路口",
 "zone": "newtaipei",
 "lat": 25.063695,
 "lng": 121.656929,
-"img": "https://assets.tw.live/images/newtaipei/NWT000171.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0171.jpg"
 },
 {
-"id": "NWT000172",
-"code": "000172",
+"id": "NWT0172",
+"code": "0172",
 "city": "newtaipei",
 "name": "淡水區民權路、自強路口",
 "zone": "newtaipei",
 "lat": 25.124679,
 "lng": 121.463057,
-"img": "https://assets.tw.live/images/newtaipei/NWT000172.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0172.jpg"
 },
 {
-"id": "NWT000174",
-"code": "000174",
+"id": "NWT0174",
+"code": "0174",
 "city": "newtaipei",
 "name": "淡水區中正東路42巷",
 "zone": "newtaipei",
 "lat": 25.1648,
 "lng": 121.450498,
-"img": "https://assets.tw.live/images/newtaipei/NWT000174.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0174.jpg"
 },
 {
-"id": "NWT000175",
-"code": "000175",
+"id": "NWT0175",
+"code": "0175",
 "city": "newtaipei",
 "name": "淡水區淡金路中正東路口",
 "zone": "newtaipei",
 "lat": 25.157947,
 "lng": 121.457974,
-"img": "https://assets.tw.live/images/newtaipei/NWT000175.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0175.jpg"
 },
 {
-"id": "NWT000176",
-"code": "000176",
+"id": "NWT0176",
+"code": "0176",
 "city": "newtaipei",
 "name": "淡水區中正路、中山路口",
 "zone": "newtaipei",
 "lat": 25.169121,
 "lng": 121.444565,
-"img": "https://assets.tw.live/images/newtaipei/NWT000176.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0176.jpg"
 },
 {
-"id": "NWT000178",
-"code": "000178",
+"id": "NWT0178",
+"code": "0178",
 "city": "newtaipei",
 "name": "淡水區文化路、新生街",
 "zone": "newtaipei",
 "lat": 25.172931,
 "lng": 121.438821,
-"img": "https://assets.tw.live/images/newtaipei/NWT000178.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0178.jpg"
 },
 {
-"id": "NWT000179",
-"code": "000179",
+"id": "NWT0179",
+"code": "0179",
 "city": "newtaipei",
 "name": "淡水區中山北路三段、淡金路口",
 "zone": "newtaipei",
 "lat": 25.197602,
 "lng": 121.446215,
-"img": "https://assets.tw.live/images/newtaipei/NWT000179.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0179.jpg"
 },
 {
-"id": "NWT000184",
-"code": "000184",
+"id": "NWT0184",
+"code": "0184",
 "city": "newtaipei",
 "name": "林口區文化二路忠孝二路",
 "zone": "newtaipei",
 "lat": 25.06906,
 "lng": 121.365747,
-"img": "https://assets.tw.live/images/newtaipei/NWT000184.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0184.jpg"
 },
 {
-"id": "NWT000185",
-"code": "000185",
+"id": "NWT0185",
+"code": "0185",
 "city": "newtaipei",
 "name": "林口區文化三路一段191巷",
 "zone": "newtaipei",
 "lat": 25.069989,
 "lng": 121.362308,
-"img": "https://assets.tw.live/images/newtaipei/NWT000185.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0185.jpg"
 },
 {
-"id": "NWT000186",
-"code": "000186",
+"id": "NWT0186",
+"code": "0186",
 "city": "newtaipei",
 "name": "三峽區復興路、隆恩街",
 "zone": "newtaipei",
 "lat": 24.940456,
 "lng": 121.356657,
-"img": "https://assets.tw.live/images/newtaipei/NWT000186.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0186.jpg"
 },
 {
-"id": "NWT000187",
-"code": "000187",
+"id": "NWT0187",
+"code": "0187",
 "city": "newtaipei",
 "name": "三峽區復興路、學成路(國慶路口)",
 "zone": "newtaipei",
 "lat": 24.938951,
 "lng": 121.368245,
-"img": "https://assets.tw.live/images/newtaipei/NWT000187.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0187.jpg"
 },
 {
-"id": "NWT000188",
-"code": "000188",
+"id": "NWT0188",
+"code": "0188",
 "city": "newtaipei",
 "name": "土城區城林路中華路",
 "zone": "newtaipei",
 "lat": 24.975245,
 "lng": 121.438694,
-"img": "https://assets.tw.live/images/newtaipei/NWT000188.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0188.jpg"
 },
 {
-"id": "NWT000189",
-"code": "000189",
+"id": "NWT0189",
+"code": "0189",
 "city": "newtaipei",
 "name": "汐止區大同路禮門街",
 "zone": "newtaipei",
 "lat": 25.067086,
 "lng": 121.656913,
-"img": "https://assets.tw.live/images/newtaipei/NWT000189.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0189.jpg"
 },
 {
-"id": "NWT000192",
-"code": "000192",
+"id": "NWT0192",
+"code": "0192",
 "city": "newtaipei",
 "name": "八里區臨港路商港路口",
 "zone": "newtaipei",
 "lat": 25.150365,
 "lng": 121.392728,
-"img": "https://assets.tw.live/images/newtaipei/NWT000192.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0192.jpg"
 },
 {
-"id": "NWT000193",
-"code": "000193",
+"id": "NWT0193",
+"code": "0193",
 "city": "newtaipei",
 "name": "八里區中華路商港路口",
 "zone": "newtaipei",
 "lat": 25.144049,
 "lng": 121.397604,
-"img": "https://assets.tw.live/images/newtaipei/NWT000193.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0193.jpg"
 },
 {
-"id": "NWT000194",
-"code": "000194",
+"id": "NWT0194",
+"code": "0194",
 "city": "newtaipei",
 "name": "三重區台1高架，重新路上分路燈桿",
 "zone": "newtaipei",
 "lat": 25.058405,
 "lng": 121.489306,
-"img": "https://assets.tw.live/images/newtaipei/NWT000194.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0194.jpg"
 },
 {
-"id": "NWT000195",
-"code": "000195",
+"id": "NWT0195",
+"code": "0195",
 "city": "newtaipei",
 "name": "新莊區台1高架，化成路上方門架",
 "zone": "newtaipei",
 "lat": 25.061214,
 "lng": 121.464651,
-"img": "https://assets.tw.live/images/newtaipei/NWT000195.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0195.jpg"
 },
 {
-"id": "NWT000196",
-"code": "000196",
+"id": "NWT0196",
+"code": "0196",
 "city": "newtaipei",
 "name": "新莊區台1高架，中信街上方門架",
 "zone": "newtaipei",
 "lat": 25.059476,
 "lng": 121.446693,
-"img": "https://assets.tw.live/images/newtaipei/NWT000196.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0196.jpg"
 },
 {
-"id": "NWT000197",
-"code": "000197",
+"id": "NWT0197",
+"code": "0197",
 "city": "newtaipei",
 "name": "五股區成泰路、洲后路",
 "zone": "newtaipei",
 "lat": 25.10378,
 "lng": 121.452856,
-"img": "https://assets.tw.live/images/newtaipei/NWT000197.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0197.jpg"
 },
 {
-"id": "NWT000199",
-"code": "000199",
+"id": "NWT0199",
+"code": "0199",
 "city": "newtaipei",
 "name": "五股區台65往南,O K門架",
 "zone": "newtaipei",
 "lat": 25.065548,
 "lng": 121.438031,
-"img": "https://assets.tw.live/images/newtaipei/NWT000199.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0199.jpg"
 },
 {
-"id": "NWT000200",
-"code": "000200",
+"id": "NWT0200",
+"code": "0200",
 "city": "newtaipei",
 "name": "三重區台1高架,疏洪東路上方門架",
 "zone": "newtaipei",
 "lat": 25.061489,
 "lng": 121.479614,
-"img": "https://assets.tw.live/images/newtaipei/NWT000200.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0200.jpg"
 },
 {
-"id": "NWT000201",
-"code": "000201",
+"id": "NWT0201",
+"code": "0201",
 "city": "newtaipei",
 "name": "三重區重新路2段92號(CMS共構)",
 "zone": "newtaipei",
 "lat": 25.061864,
 "lng": 121.497028,
-"img": "https://assets.tw.live/images/newtaipei/NWT000201.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0201.jpg"
 },
 {
-"id": "NWT000202",
-"code": "000202",
+"id": "NWT0202",
+"code": "0202",
 "city": "newtaipei",
 "name": "三重區成功路106-2號(CMS共構)",
 "zone": "newtaipei",
 "lat": 25.051648,
 "lng": 121.487342,
-"img": "https://assets.tw.live/images/newtaipei/NWT000202.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0202.jpg"
 },
 {
-"id": "NWT000203",
-"code": "000203",
+"id": "NWT0203",
+"code": "0203",
 "city": "newtaipei",
 "name": "三重區重新路四段184巷(CMS共構)",
 "zone": "newtaipei",
 "lat": 25.055126,
 "lng": 121.486273,
-"img": "https://assets.tw.live/images/newtaipei/NWT000203.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0203.jpg"
 },
 {
-"id": "NWT000204",
-"code": "000204",
+"id": "NWT0204",
+"code": "0204",
 "city": "newtaipei",
 "name": "坪林區國中路1號旁(消防隊)",
 "zone": "newtaipei",
 "lat": 24.93647,
 "lng": 121.712583,
-"img": "https://assets.tw.live/images/newtaipei/NWT000204.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0204.jpg"
 },
 {
-"id": "NWT000205",
-"code": "000205",
+"id": "NWT0205",
+"code": "0205",
 "city": "newtaipei",
 "name": "坪林區國中路坪林管制站前(往國5)",
 "zone": "newtaipei",
 "lat": 24.941763,
 "lng": 121.712555,
-"img": "https://assets.tw.live/images/newtaipei/NWT000205.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0205.jpg"
 },
 {
-"id": "NWT000206",
-"code": "000206",
+"id": "NWT0206",
+"code": "0206",
 "city": "newtaipei",
 "name": "板橋區新北環快、環河西路匝道",
 "zone": "newtaipei",
 "lat": 25.037936,
 "lng": 121.477986,
-"img": "https://assets.tw.live/images/newtaipei/NWT000206.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0206.jpg"
 },
 {
-"id": "NWT000207",
-"code": "000207",
+"id": "NWT0207",
+"code": "0207",
 "city": "newtaipei",
 "name": "新莊區中正路、思源路(大漢橋匝道)",
 "zone": "newtaipei",
 "lat": 25.039883,
 "lng": 121.460015,
-"img": "https://assets.tw.live/images/newtaipei/NWT000207.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0207.jpg"
 },
 {
-"id": "NWT000208",
-"code": "000208",
+"id": "NWT0208",
+"code": "0208",
 "city": "newtaipei",
 "name": "板橋區縣民大道、館前西路",
 "zone": "newtaipei",
 "lat": 25.006919,
 "lng": 121.457919,
-"img": "https://assets.tw.live/images/newtaipei/NWT000208.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0208.jpg"
 },
 {
-"id": "NWT000209",
-"code": "000209",
+"id": "NWT0209",
+"code": "0209",
 "city": "newtaipei",
 "name": "板橋區中山路、重慶路",
 "zone": "newtaipei",
 "lat": 25.008394,
 "lng": 121.460276,
-"img": "https://assets.tw.live/images/newtaipei/NWT000209.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0209.jpg"
 },
 {
-"id": "NWT000210",
-"code": "000210",
+"id": "NWT0210",
+"code": "0210",
 "city": "newtaipei",
 "name": "板橋區縣民大道、南雅南路",
 "zone": "newtaipei",
 "lat": 25.003997,
 "lng": 121.45487,
-"img": "https://assets.tw.live/images/newtaipei/NWT000210.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0210.jpg"
 },
 {
-"id": "NWT000211",
-"code": "000211",
+"id": "NWT0211",
+"code": "0211",
 "city": "newtaipei",
 "name": "泰山區泰山台65線泰山交流道(東)",
 "zone": "newtaipei",
 "lat": 25.063715,
 "lng": 121.439304,
-"img": "https://assets.tw.live/images/newtaipei/NWT000211.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0211.jpg"
 },
 {
-"id": "NWT000212",
-"code": "000212",
+"id": "NWT0212",
+"code": "0212",
 "city": "newtaipei",
 "name": "泰山區新五路台1高架入口",
 "zone": "newtaipei",
 "lat": 25.059432,
 "lng": 121.441485,
-"img": "https://assets.tw.live/images/newtaipei/NWT000212.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0212.jpg"
 },
 {
-"id": "NWT000213",
-"code": "000213",
+"id": "NWT0213",
+"code": "0213",
 "city": "newtaipei",
 "name": "三芝區淡金公路(台2)、淡金路1段(往三芝市區)",
 "zone": "newtaipei",
 "lat": 25.25976,
 "lng": 121.49806,
-"img": "https://assets.tw.live/images/newtaipei/NWT000213.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0213.jpg"
 },
 {
-"id": "NWT000214",
-"code": "000214",
+"id": "NWT0214",
+"code": "0214",
 "city": "newtaipei",
 "name": "三芝區台2、白沙灣風景區(約台2 22K+800處)",
 "zone": "newtaipei",
 "lat": 25.28247,
 "lng": 121.51989,
-"img": "https://assets.tw.live/images/newtaipei/NWT000214.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0214.jpg"
 },
 {
-"id": "NWT000215",
-"code": "000215",
+"id": "NWT0215",
+"code": "0215",
 "city": "newtaipei",
 "name": "板橋區民生路三段119巷(號誌控制器旁L桿)",
 "zone": "newtaipei",
 "lat": 25.02717,
 "lng": 121.46552,
-"img": "https://assets.tw.live/images/newtaipei/NWT000215.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0215.jpg"
 },
 {
-"id": "NWT000216",
-"code": "000216",
+"id": "NWT0216",
+"code": "0216",
 "city": "newtaipei",
 "name": "三峽區介壽路二段(台3)、龍埔路",
 "zone": "newtaipei",
 "lat": 24.93502,
 "lng": 121.39022,
-"img": "https://assets.tw.live/images/newtaipei/NWT000216.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0216.jpg"
 },
 {
-"id": "NWT000217",
-"code": "000217",
+"id": "NWT0217",
+"code": "0217",
 "city": "newtaipei",
 "name": "樹林區中山路二段、中華路(大安路)",
 "zone": "newtaipei",
 "lat": 24.98075,
 "lng": 121.41047,
-"img": "https://assets.tw.live/images/newtaipei/NWT000217.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0217.jpg"
 },
 {
-"id": "NWT000218",
-"code": "000218",
+"id": "NWT0218",
+"code": "0218",
 "city": "newtaipei",
 "name": "樹林區柑園街一段、柑園二橋",
 "zone": "newtaipei",
 "lat": 24.96197,
 "lng": 121.40599,
-"img": "https://assets.tw.live/images/newtaipei/NWT000218.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0218.jpg"
 },
 {
-"id": "NWT000219",
-"code": "000219",
+"id": "NWT0219",
+"code": "0219",
 "city": "newtaipei",
 "name": "樹林區環河路、柑園二橋",
 "zone": "newtaipei",
 "lat": 24.96929,
 "lng": 121.40465,
-"img": "https://assets.tw.live/images/newtaipei/NWT000219.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0219.jpg"
 },
 {
-"id": "NWT000220",
-"code": "000220",
+"id": "NWT0220",
+"code": "0220",
 "city": "newtaipei",
 "name": "樹林區佳園路三段、學府路",
 "zone": "newtaipei",
 "lat": 24.95127,
 "lng": 121.38692,
-"img": "https://assets.tw.live/images/newtaipei/NWT000220.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0220.jpg"
 },
 {
-"id": "NWT000221",
-"code": "000221",
+"id": "NWT0221",
+"code": "0221",
 "city": "newtaipei",
 "name": "鶯歌區文化路、尖山路",
 "zone": "newtaipei",
 "lat": 24.95065,
 "lng": 121.35232,
-"img": "https://assets.tw.live/images/newtaipei/NWT000221.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0221.jpg"
 },
 {
-"id": "NWT000222",
-"code": "000222",
+"id": "NWT0222",
+"code": "0222",
 "city": "newtaipei",
 "name": "鶯歌區中山高架橋、西湖街",
 "zone": "newtaipei",
 "lat": 24.95819,
 "lng": 121.34027,
-"img": "https://assets.tw.live/images/newtaipei/NWT000222.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0222.jpg"
 },
 {
-"id": "NWT000223",
-"code": "000223",
+"id": "NWT0223",
+"code": "0223",
 "city": "newtaipei",
 "name": "新店區順安街、寶慶街(景美橋)",
 "zone": "newtaipei",
 "lat": 24.98679,
 "lng": 121.54078,
-"img": "https://assets.tw.live/images/newtaipei/NWT000223.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0223.jpg"
 },
 {
-"id": "NWT000224",
-"code": "000224",
+"id": "NWT0224",
+"code": "0224",
 "city": "newtaipei",
 "name": "鶯歌區鶯桃路、福德一路",
 "zone": "newtaipei",
 "lat": 24.96756,
 "lng": 121.33083,
-"img": "https://assets.tw.live/images/newtaipei/NWT000224.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0224.jpg"
 },
 {
-"id": "NWT000226",
-"code": "000226",
+"id": "NWT0226",
+"code": "0226",
 "city": "newtaipei",
 "name": "瑞芳區台2、台2丁",
 "zone": "newtaipei",
 "lat": 25.12097,
 "lng": 121.82209,
-"img": "https://assets.tw.live/images/newtaipei/NWT000226.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0226.jpg"
 },
 {
-"id": "NWT000227",
-"code": "000227",
+"id": "NWT0227",
+"code": "0227",
 "city": "newtaipei",
 "name": "瑞芳區台2、台62出口",
 "zone": "newtaipei",
 "lat": 25.12263,
 "lng": 121.81948,
-"img": "https://assets.tw.live/images/newtaipei/NWT000227.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0227.jpg"
 },
 {
-"id": "NWT000228",
-"code": "000228",
+"id": "NWT0228",
+"code": "0228",
 "city": "newtaipei",
 "name": "瑞芳區台2、北34",
 "zone": "newtaipei",
 "lat": 25.12248,
 "lng": 121.86383,
-"img": "https://assets.tw.live/images/newtaipei/NWT000228.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0228.jpg"
 },
 {
-"id": "NWT000230",
-"code": "000230",
+"id": "NWT0230",
+"code": "0230",
 "city": "newtaipei",
 "name": "瑞芳區台2丁、明燈路二段",
 "zone": "newtaipei",
 "lat": 25.10745,
 "lng": 121.80933,
-"img": "https://assets.tw.live/images/newtaipei/NWT000230.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0230.jpg"
 },
 {
-"id": "NWT000231",
-"code": "000231",
+"id": "NWT0231",
+"code": "0231",
 "city": "newtaipei",
 "name": "瑞芳區台2丁、台62瑞芳一匝道",
 "zone": "newtaipei",
 "lat": 25.11002,
 "lng": 121.79647,
-"img": "https://assets.tw.live/images/newtaipei/NWT000231.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0231.jpg"
 },
 {
-"id": "NWT000232",
-"code": "000232",
+"id": "NWT0232",
+"code": "0232",
 "city": "newtaipei",
 "name": "瑞芳區瑞金公路、基山街",
 "zone": "newtaipei",
 "lat": 25.10995,
 "lng": 121.84514,
-"img": "https://assets.tw.live/images/newtaipei/NWT000232.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0232.jpg"
 },
 {
-"id": "NWT000233",
-"code": "000233",
+"id": "NWT0233",
+"code": "0233",
 "city": "newtaipei",
 "name": "瑞芳區瑞金公路、北35",
 "zone": "newtaipei",
 "lat": 25.1096,
 "lng": 121.84285,
-"img": "https://assets.tw.live/images/newtaipei/NWT000233.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0233.jpg"
 },
 {
-"id": "NWT000234",
-"code": "000234",
+"id": "NWT0234",
+"code": "0234",
 "city": "newtaipei",
 "name": "樹林區佳園路三段66巷",
 "zone": "newtaipei",
 "lat": 24.952058,
 "lng": 121.387454,
-"img": "https://assets.tw.live/images/newtaipei/NWT000234.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0234.jpg"
 },
 {
-"id": "NWT000235",
-"code": "000235",
+"id": "NWT0235",
+"code": "0235",
 "city": "newtaipei",
 "name": "貢寮區興隆街(台2)、下雙溪街(台2丙)",
 "zone": "newtaipei",
 "lat": 25.019,
 "lng": 121.93325,
-"img": "https://assets.tw.live/images/newtaipei/NWT000235.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0235.jpg"
 },
 {
-"id": "NWT000236",
-"code": "000236",
+"id": "NWT0236",
+"code": "0236",
 "city": "newtaipei",
 "name": "金山區環金路(台2)、中山路",
 "zone": "newtaipei",
 "lat": 25.2174,
 "lng": 121.64168,
-"img": "https://assets.tw.live/images/newtaipei/NWT000236.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0236.jpg"
 },
 {
-"id": "NWT000237",
-"code": "000237",
+"id": "NWT0237",
+"code": "0237",
 "city": "newtaipei",
 "name": "金山區台2、台2甲",
 "zone": "newtaipei",
 "lat": 25.22131,
 "lng": 121.63183,
-"img": "https://assets.tw.live/images/newtaipei/NWT000237.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0237.jpg"
 },
 {
-"id": "NWT000238",
-"code": "000238",
+"id": "NWT0238",
+"code": "0238",
 "city": "newtaipei",
 "name": "鶯歌區鶯桃路、鶯歌路",
 "zone": "newtaipei",
 "lat": 24.968084,
 "lng": 121.330467,
-"img": "https://assets.tw.live/images/newtaipei/NWT000238.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0238.jpg"
 },
 {
-"id": "NWT000239",
-"code": "000239",
+"id": "NWT0239",
+"code": "0239",
 "city": "newtaipei",
 "name": "萬里區台2、瑪鍊路",
 "zone": "newtaipei",
 "lat": 25.18229,
 "lng": 121.68828,
-"img": "https://assets.tw.live/images/newtaipei/NWT000239.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0239.jpg"
 },
 {
-"id": "NWT000240",
-"code": "000240",
+"id": "NWT0240",
+"code": "0240",
 "city": "newtaipei",
 "name": "萬里區台2、玉田路(近明光港測)",
 "zone": "newtaipei",
 "lat": 25.20137,
 "lng": 121.67429,
-"img": "https://assets.tw.live/images/newtaipei/NWT000240.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0240.jpg"
 },
 {
-"id": "NWT000241",
-"code": "000241",
+"id": "NWT0241",
+"code": "0241",
 "city": "newtaipei",
 "name": "萬里區景美路、中福路",
 "zone": "newtaipei",
 "lat": 25.1756,
 "lng": 121.6877,
-"img": "https://assets.tw.live/images/newtaipei/NWT000241.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0241.jpg"
 },
 {
-"id": "NWT000242",
-"code": "000242",
+"id": "NWT0242",
+"code": "0242",
 "city": "newtaipei",
 "name": "萬里區台2、玉田路(近翡翠灣飯店)",
 "zone": "newtaipei",
 "lat": 25.18758,
 "lng": 121.68323,
-"img": "https://assets.tw.live/images/newtaipei/NWT000242.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0242.jpg"
 },
 {
-"id": "NWT000243",
-"code": "000243",
+"id": "NWT0243",
+"code": "0243",
 "city": "newtaipei",
 "name": "汐止區新台五路、國3北上出口匝道",
 "zone": "newtaipei",
 "lat": 25.05645,
 "lng": 121.64019,
-"img": "https://assets.tw.live/images/newtaipei/NWT000243.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0243.jpg"
 },
 {
-"id": "NWT000244",
-"code": "000244",
+"id": "NWT0244",
+"code": "0244",
 "city": "newtaipei",
 "name": "汐止區工建路、新社后橋",
 "zone": "newtaipei",
 "lat": 25.0625,
 "lng": 121.6367,
-"img": "https://assets.tw.live/images/newtaipei/NWT000244.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0244.jpg"
 },
 {
-"id": "NWT000246",
-"code": "000246",
+"id": "NWT0246",
+"code": "0246",
 "city": "newtaipei",
 "name": "新店區環河路、安康路(碧潭大橋)",
 "zone": "newtaipei",
 "lat": 24.96133,
 "lng": 121.53715,
-"img": "https://assets.tw.live/images/newtaipei/NWT000246.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0246.jpg"
 },
 {
-"id": "NWT000247",
-"code": "000247",
+"id": "NWT0247",
+"code": "0247",
 "city": "newtaipei",
 "name": "中和區中和景平路、成功路(中央分隔島)",
 "zone": "newtaipei",
 "lat": 24.990329,
 "lng": 121.525775,
-"img": "https://assets.tw.live/images/newtaipei/NWT000247.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0247.jpg"
 },
 {
-"id": "NWT000248",
-"code": "000248",
+"id": "NWT0248",
+"code": "0248",
 "city": "newtaipei",
 "name": "五股區成蘆橋(防汛道路正上方)",
 "zone": "newtaipei",
 "lat": 25.10215,
 "lng": 121.45381,
-"img": "https://assets.tw.live/images/newtaipei/NWT000248.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0248.jpg"
 },
 {
-"id": "NWT000249",
-"code": "000249",
+"id": "NWT0249",
+"code": "0249",
 "city": "newtaipei",
 "name": "三重區重陽橋",
 "zone": "newtaipei",
 "lat": 25.08453,
 "lng": 121.49922,
-"img": "https://assets.tw.live/images/newtaipei/NWT000249.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0249.jpg"
 },
 {
-"id": "NWT000250",
-"code": "000250",
+"id": "NWT0250",
+"code": "0250",
 "city": "newtaipei",
 "name": "蘆洲區永安大橋",
 "zone": "newtaipei",
 "lat": 25.08147,
 "lng": 121.45507,
-"img": "https://assets.tw.live/images/newtaipei/NWT000250.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0250.jpg"
 },
 {
-"id": "NWT000251",
-"code": "000251",
+"id": "NWT0251",
+"code": "0251",
 "city": "newtaipei",
 "name": "板橋區城林橋(板橋端)",
 "zone": "newtaipei",
 "lat": 24.98072,
 "lng": 121.42884,
-"img": "https://assets.tw.live/images/newtaipei/NWT000251.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0251.jpg"
 },
 {
-"id": "NWT000252",
-"code": "000252",
+"id": "NWT0252",
+"code": "0252",
 "city": "newtaipei",
 "name": "八里區關渡大橋(八里龍米路上方門架)",
 "zone": "newtaipei",
 "lat": 25.12433,
 "lng": 121.45507,
-"img": "https://assets.tw.live/images/newtaipei/NWT000252.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0252.jpg"
 },
 {
-"id": "NWT000253",
-"code": "000253",
+"id": "NWT0253",
+"code": "0253",
 "city": "newtaipei",
 "name": "新莊區中正路、建國一路",
 "zone": "newtaipei",
 "lat": 25.03244,
 "lng": 121.43363,
-"img": "https://assets.tw.live/images/newtaipei/NWT000253.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0253.jpg"
 },
 {
-"id": "NWT000254",
-"code": "000254",
+"id": "NWT0254",
+"code": "0254",
 "city": "newtaipei",
 "name": "板橋區新北環快華江橋上方",
 "zone": "newtaipei",
 "lat": 25.03585,
 "lng": 121.48147,
-"img": "https://assets.tw.live/images/newtaipei/NWT000254.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0254.jpg"
 },
 {
-"id": "NWT000255",
-"code": "000255",
+"id": "NWT0255",
+"code": "0255",
 "city": "newtaipei",
 "name": "新莊區環河道路、21號越堤道",
 "zone": "newtaipei",
 "lat": 25.0018,
 "lng": 121.43551,
-"img": "https://assets.tw.live/images/newtaipei/NWT000255.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0255.jpg"
 },
 {
-"id": "NWT000256",
-"code": "000256",
+"id": "NWT0256",
+"code": "0256",
 "city": "newtaipei",
 "name": "三重區台1高架與重陽路上方",
 "zone": "newtaipei",
 "lat": 25.06148,
 "lng": 121.48676,
-"img": "https://assets.tw.live/images/newtaipei/NWT000256.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0256.jpg"
 },
 {
-"id": "NWT000257",
-"code": "000257",
+"id": "NWT0257",
+"code": "0257",
 "city": "newtaipei",
 "name": "三重區重新橋(新莊端)",
 "zone": "newtaipei",
 "lat": 25.04956,
 "lng": 121.47969,
-"img": "https://assets.tw.live/images/newtaipei/NWT000257.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0257.jpg"
 },
 {
-"id": "NWT000258",
-"code": "000258",
+"id": "NWT0258",
+"code": "0258",
 "city": "newtaipei",
 "name": "泰山區泰林路二段、大科路",
 "zone": "newtaipei",
 "lat": 25.06487,
 "lng": 121.42005,
-"img": "https://assets.tw.live/images/newtaipei/NWT000258.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0258.jpg"
 },
 {
-"id": "NWT000259",
-"code": "000259",
+"id": "NWT0259",
+"code": "0259",
 "city": "newtaipei",
 "name": "新莊區建國一路138號(新莊好市多)",
 "zone": "newtaipei",
 "lat": 25.027186,
 "lng": 121.434934,
-"img": "https://assets.tw.live/images/newtaipei/NWT000259.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0259.jpg"
 },
 {
-"id": "NWT000261",
-"code": "000261",
+"id": "NWT0261",
+"code": "0261",
 "city": "newtaipei",
 "name": "五股區新五路、自強路口",
 "zone": "newtaipei",
 "lat": 25.074076,
 "lng": 121.437103,
-"img": "https://assets.tw.live/images/newtaipei/NWT000261.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0261.jpg"
 },
 {
-"id": "NWT000262",
-"code": "000262",
+"id": "NWT0262",
+"code": "0262",
 "city": "newtaipei",
 "name": "五股區新五路、蓬萊路口",
 "zone": "newtaipei",
 "lat": 25.078554,
 "lng": 121.438498,
-"img": "https://assets.tw.live/images/newtaipei/NWT000262.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0262.jpg"
 },
 {
-"id": "NWT000263",
-"code": "000263",
+"id": "NWT0263",
+"code": "0263",
 "city": "newtaipei",
 "name": "林口區文化一路1段、仁愛路2段路口",
 "zone": "newtaipei",
 "lat": 25.07448,
 "lng": 121.37757,
-"img": "https://assets.tw.live/images/newtaipei/NWT000263.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0263.jpg"
 },
 {
-"id": "NWT000264",
-"code": "000264",
+"id": "NWT0264",
+"code": "0264",
 "city": "newtaipei",
 "name": "林口區文化一路1段、忠孝路口",
 "zone": "newtaipei",
 "lat": 25.06961,
 "lng": 121.3712,
-"img": "https://assets.tw.live/images/newtaipei/NWT000264.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0264.jpg"
 },
 {
-"id": "NWT000265",
-"code": "000265",
+"id": "NWT0265",
+"code": "0265",
 "city": "newtaipei",
 "name": "林口區南勢街、南勢六街口",
 "zone": "newtaipei",
 "lat": 25.076588,
 "lng": 121.35703,
-"img": "https://assets.tw.live/images/newtaipei/NWT000265.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0265.jpg"
 },
 {
-"id": "NWT000266",
-"code": "000266",
+"id": "NWT0266",
+"code": "0266",
 "city": "newtaipei",
 "name": "林口區文化三路1段、八德路口",
 "zone": "newtaipei",
 "lat": 25.0656,
 "lng": 121.36122,
-"img": "https://assets.tw.live/images/newtaipei/NWT000266.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0266.jpg"
 },
 {
-"id": "NWT000267",
-"code": "000267",
+"id": "NWT0267",
+"code": "0267",
 "city": "newtaipei",
 "name": "林口區中山路、粉寮路1段路口",
 "zone": "newtaipei",
 "lat": 25.07816,
 "lng": 121.3967,
-"img": "https://assets.tw.live/images/newtaipei/NWT000267.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0267.jpg"
 },
 {
-"id": "NWT000268",
-"code": "000268",
+"id": "NWT0268",
+"code": "0268",
 "city": "newtaipei",
 "name": "三重區光復路2段、疏洪西路",
 "zone": "newtaipei",
 "lat": 25.06205,
 "lng": 121.47215,
-"img": "https://assets.tw.live/images/newtaipei/NWT000268.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0268.jpg"
 },
 {
-"id": "NWT000269",
-"code": "000269",
+"id": "NWT0269",
+"code": "0269",
 "city": "newtaipei",
 "name": "五股區成泰路4段22巷口",
 "zone": "newtaipei",
 "lat": 25.10692,
 "lng": 121.45342,
-"img": "https://assets.tw.live/images/newtaipei/NWT000269.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0269.jpg"
 },
 {
-"id": "NWT000270",
-"code": "000270",
+"id": "NWT0270",
+"code": "0270",
 "city": "newtaipei",
 "name": "中和區橋和路、中山路2段332巷口",
 "zone": "newtaipei",
 "lat": 25.00609,
 "lng": 121.49335,
-"img": "https://assets.tw.live/images/newtaipei/NWT000270.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0270.jpg"
 },
 {
-"id": "NWT000271",
-"code": "000271",
+"id": "NWT0271",
+"code": "0271",
 "city": "newtaipei",
 "name": "蘆洲區中原路永安南路口",
 "zone": "newtaipei",
 "lat": 25.081527,
 "lng": 121.457389,
-"img": "https://assets.tw.live/images/newtaipei/NWT000271.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0271.jpg"
 },
 {
-"id": "NWT000272",
-"code": "000272",
+"id": "NWT0272",
+"code": "0272",
 "city": "newtaipei",
 "name": "新店區寶橋路、中興路口",
 "zone": "newtaipei",
 "lat": 24.976025,
 "lng": 121.547006,
-"img": "https://assets.tw.live/images/newtaipei/NWT000272.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0272.jpg"
 },
 {
-"id": "NWT000273",
-"code": "000273",
+"id": "NWT0273",
+"code": "0273",
 "city": "newtaipei",
 "name": "樹林區學府路、大義路口(三鶯二橋)",
 "zone": "newtaipei",
 "lat": 24.949691,
 "lng": 121.376164,
-"img": "https://assets.tw.live/images/newtaipei/NWT000273.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0273.jpg"
 },
 {
-"id": "NWT000274",
-"code": "000274",
+"id": "NWT0274",
+"code": "0274",
 "city": "newtaipei",
 "name": "樹林區大義路柑園路二段",
 "zone": "newtaipei",
 "lat": 24.95231,
 "lng": 121.37462,
-"img": "https://assets.tw.live/images/newtaipei/NWT000274.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0274.jpg"
 },
 {
-"id": "NWT000275",
-"code": "000275",
+"id": "NWT0275",
+"code": "0275",
 "city": "newtaipei",
 "name": "汐止區大同路、同興路",
 "zone": "newtaipei",
 "lat": 25.05958,
 "lng": 121.63914,
-"img": "https://assets.tw.live/images/newtaipei/NWT000275.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0275.jpg"
 },
 {
-"id": "NWT000276",
-"code": "000276",
+"id": "NWT0276",
+"code": "0276",
 "city": "newtaipei",
 "name": "汐止區大同路、樟樹二路口",
 "zone": "newtaipei",
 "lat": 25.0601,
 "lng": 121.64027,
-"img": "https://assets.tw.live/images/newtaipei/NWT000276.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0276.jpg"
 },
 {
-"id": "NWT000277",
-"code": "000277",
+"id": "NWT0277",
+"code": "0277",
 "city": "newtaipei",
 "name": "汐止區大同路、樟樹一路口",
 "zone": "newtaipei",
 "lat": 25.06104,
 "lng": 121.64235,
-"img": "https://assets.tw.live/images/newtaipei/NWT000277.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0277.jpg"
 },
 {
-"id": "NWT000278",
-"code": "000278",
+"id": "NWT0278",
+"code": "0278",
 "city": "newtaipei",
 "name": "汐止區大同路、南興路口",
 "zone": "newtaipei",
 "lat": 25.06397,
 "lng": 121.65162,
-"img": "https://assets.tw.live/images/newtaipei/NWT000278.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0278.jpg"
 },
 {
-"id": "NWT000279",
-"code": "000279",
+"id": "NWT0279",
+"code": "0279",
 "city": "newtaipei",
 "name": "汐止區大同路、信義路口",
 "zone": "newtaipei",
 "lat": 25.06934,
 "lng": 121.66225,
-"img": "https://assets.tw.live/images/newtaipei/NWT000279.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0279.jpg"
 },
 {
-"id": "NWT000280",
-"code": "000280",
+"id": "NWT0280",
+"code": "0280",
 "city": "newtaipei",
 "name": "汐止區大同路、鄉長路一段",
 "zone": "newtaipei",
 "lat": 25.07322,
 "lng": 121.66526,
-"img": "https://assets.tw.live/images/newtaipei/NWT000280.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0280.jpg"
 },
 {
-"id": "NWT000281",
-"code": "000281",
+"id": "NWT0281",
+"code": "0281",
 "city": "newtaipei",
 "name": "汐止區大同路、中國貨櫃",
 "zone": "newtaipei",
 "lat": 25.07547,
 "lng": 121.6738,
-"img": "https://assets.tw.live/images/newtaipei/NWT000281.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0281.jpg"
 },
 {
-"id": "NWT000282",
-"code": "000282",
+"id": "NWT0282",
+"code": "0282",
 "city": "newtaipei",
 "name": "汐止區大同路、汐平路",
 "zone": "newtaipei",
 "lat": 25.07117,
 "lng": 121.68059,
-"img": "https://assets.tw.live/images/newtaipei/NWT000282.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0282.jpg"
 },
 {
-"id": "NWT000283",
-"code": "000283",
+"id": "NWT0283",
+"code": "0283",
 "city": "newtaipei",
 "name": "汐止區大同路、保新街",
 "zone": "newtaipei",
 "lat": 25.07348,
 "lng": 121.68363,
-"img": "https://assets.tw.live/images/newtaipei/NWT000283.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0283.jpg"
 },
 {
-"id": "NWT000284",
-"code": "000284",
+"id": "NWT0284",
+"code": "0284",
 "city": "newtaipei",
 "name": "三重區環河路、三信路",
 "zone": "newtaipei",
 "lat": 25.08989,
 "lng": 121.49238,
-"img": "https://assets.tw.live/images/newtaipei/NWT000284.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0284.jpg"
 },
 {
-"id": "NWT000285",
-"code": "000285",
+"id": "NWT0285",
+"code": "0285",
 "city": "newtaipei",
 "name": "五股區成泰路、新五路",
 "zone": "newtaipei",
 "lat": 25.09008,
 "lng": 121.44413,
-"img": "https://assets.tw.live/images/newtaipei/NWT000285.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0285.jpg"
 },
 {
-"id": "NWT000286",
-"code": "000286",
+"id": "NWT0286",
+"code": "0286",
 "city": "newtaipei",
 "name": "三峽區台3線、台7乙",
 "zone": "newtaipei",
 "lat": 24.91004,
 "lng": 121.36592,
-"img": "https://assets.tw.live/images/newtaipei/NWT000286.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0286.jpg"
 },
 {
-"id": "NWT000287",
-"code": "000287",
+"id": "NWT0287",
+"code": "0287",
 "city": "newtaipei",
 "name": "三峽區中正路、中園街",
 "zone": "newtaipei",
 "lat": 24.91916,
 "lng": 121.366955,
-"img": "https://assets.tw.live/images/newtaipei/NWT000287.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0287.jpg"
 },
 {
-"id": "NWT000288",
-"code": "000288",
+"id": "NWT0288",
+"code": "0288",
 "city": "newtaipei",
 "name": "淡水區中正東路二段143巷",
 "zone": "newtaipei",
 "lat": 25.14762,
 "lng": 121.45961,
-"img": "https://assets.tw.live/images/newtaipei/NWT000288.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0288.jpg"
 },
 {
-"id": "NWT000289",
-"code": "000289",
+"id": "NWT0289",
+"code": "0289",
 "city": "newtaipei",
 "name": "三峽區文化路、中山路",
 "zone": "newtaipei",
 "lat": 24.93565,
 "lng": 121.36603,
-"img": "https://assets.tw.live/images/newtaipei/NWT000289.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0289.jpg"
 },
 {
-"id": "NWT000290",
-"code": "000290",
+"id": "NWT0290",
+"code": "0290",
 "city": "newtaipei",
 "name": "板橋區華翠橋(三民路上方路南向燈桿)",
 "zone": "newtaipei",
 "lat": 25.023895,
 "lng": 121.478566,
-"img": "https://assets.tw.live/images/newtaipei/NWT000290.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0290.jpg"
 },
 {
-"id": "NWT000291",
-"code": "000291",
+"id": "NWT0291",
+"code": "0291",
 "city": "newtaipei",
 "name": "板橋區民權路、民族路",
 "zone": "newtaipei",
 "lat": 25.00939,
 "lng": 121.463155,
-"img": "https://assets.tw.live/images/newtaipei/NWT000291.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0291.jpg"
 },
 {
-"id": "NWT000292",
-"code": "000292",
+"id": "NWT0292",
+"code": "0292",
 "city": "newtaipei",
 "name": "中和區中山路民有街口",
 "zone": "newtaipei",
 "lat": 25.005852,
 "lng": 121.475561,
-"img": "https://assets.tw.live/images/newtaipei/NWT000292.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0292.jpg"
 },
 {
-"id": "NWT000293",
-"code": "000293",
+"id": "NWT0293",
+"code": "0293",
 "city": "newtaipei",
 "name": "板橋區縣民大道新站路口",
 "zone": "newtaipei",
 "lat": 25.014526,
 "lng": 121.465559,
-"img": "https://assets.tw.live/images/newtaipei/NWT000293.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0293.jpg"
 },
 {
-"id": "NWT000294",
-"code": "000294",
+"id": "NWT0294",
+"code": "0294",
 "city": "newtaipei",
 "name": "板橋區縣民大道板新路口",
 "zone": "newtaipei",
 "lat": 25.016205,
 "lng": 121.467868,
-"img": "https://assets.tw.live/images/newtaipei/NWT000294.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0294.jpg"
 },
 {
-"id": "NWT000295",
-"code": "000295",
+"id": "NWT0295",
+"code": "0295",
 "city": "newtaipei",
 "name": "瑞芳區瑞金公路、9號停車場",
 "zone": "newtaipei",
 "lat": 25.11084,
 "lng": 121.829326,
-"img": "https://assets.tw.live/images/newtaipei/NWT000295.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0295.jpg"
 },
 {
-"id": "NWT000296",
-"code": "000296",
+"id": "NWT0296",
+"code": "0296",
 "city": "newtaipei",
 "name": "淡水區中正東路2段105巷口",
 "zone": "newtaipei",
 "lat": 25.151447,
 "lng": 121.45945,
-"img": "https://assets.tw.live/images/newtaipei/NWT000296.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0296.jpg"
 },
 {
-"id": "NWT000297",
-"code": "000297",
+"id": "NWT0297",
+"code": "0297",
 "city": "newtaipei",
 "name": "淡水區中正東路八勢路",
 "zone": "newtaipei",
 "lat": 25.153368,
 "lng": 121.45937,
-"img": "https://assets.tw.live/images/newtaipei/NWT000297.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0297.jpg"
 },
 {
-"id": "NWT000298",
-"code": "000298",
+"id": "NWT0298",
+"code": "0298",
 "city": "newtaipei",
 "name": "淡水區中正東路、坪頂路",
 "zone": "newtaipei",
 "lat": 25.159485,
 "lng": 121.454928,
-"img": "https://assets.tw.live/images/newtaipei/NWT000298.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0298.jpg"
 },
 {
-"id": "NWT000299",
-"code": "000299",
+"id": "NWT0299",
+"code": "0299",
 "city": "newtaipei",
 "name": "淡水區民生路、民權路",
 "zone": "newtaipei",
 "lat": 25.137734,
 "lng": 121.45989,
-"img": "https://assets.tw.live/images/newtaipei/NWT000299.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0299.jpg"
 },
 {
-"id": "NWT000300",
-"code": "000300",
+"id": "NWT0300",
+"code": "0300",
 "city": "newtaipei",
 "name": "新莊區中正路、大觀街",
 "zone": "newtaipei",
 "lat": 25.03647,
 "lng": 121.453687,
-"img": "https://assets.tw.live/images/newtaipei/NWT000300.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0300.jpg"
 },
 {
-"id": "NWT000301",
-"code": "000301",
+"id": "NWT0301",
+"code": "0301",
 "city": "newtaipei",
 "name": "新莊區新北大道、思源路",
 "zone": "newtaipei",
 "lat": 25.060581,
 "lng": 121.460023,
-"img": "https://assets.tw.live/images/newtaipei/NWT000301.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0301.jpg"
 },
 {
-"id": "NWT000302",
-"code": "000302",
+"id": "NWT0302",
+"code": "0302",
 "city": "newtaipei",
 "name": "樹林區博愛街240號、瑋鋒科技前",
 "zone": "newtaipei",
 "lat": 24.987104,
 "lng": 121.423935,
-"img": "https://assets.tw.live/images/newtaipei/NWT000302.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0302.jpg"
 },
 {
-"id": "NWT000303",
-"code": "000303",
+"id": "NWT0303",
+"code": "0303",
 "city": "newtaipei",
 "name": "新莊區中正路、新樹路",
 "zone": "newtaipei",
 "lat": 25.033448,
 "lng": 121.441187,
-"img": "https://assets.tw.live/images/newtaipei/NWT000303.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0303.jpg"
 },
 {
-"id": "NWT000304",
-"code": "000304",
+"id": "NWT0304",
+"code": "0304",
 "city": "newtaipei",
 "name": "汐止區民權路一段、橫科路",
 "zone": "newtaipei",
 "lat": 25.050443,
 "lng": 121.619583,
-"img": "https://assets.tw.live/images/newtaipei/NWT000304.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0304.jpg"
 },
 {
-"id": "NWT000310",
-"code": "000310",
+"id": "NWT0310",
+"code": "0310",
 "city": "newtaipei",
 "name": "樹林區中正路、三龍街",
 "zone": "newtaipei",
 "lat": 25.018208,
 "lng": 121.408929,
-"img": "https://assets.tw.live/images/newtaipei/NWT000310.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0310.jpg"
 },
 {
-"id": "NWT000311",
-"code": "000311",
+"id": "NWT0311",
+"code": "0311",
 "city": "newtaipei",
 "name": "蘆洲區中原路、長安街口",
 "zone": "newtaipei",
 "lat": 25.082544,
 "lng": 121.459685,
-"img": "https://assets.tw.live/images/newtaipei/NWT000311.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0311.jpg"
 },
 {
-"id": "NWT000312",
-"code": "000312",
+"id": "NWT0312",
+"code": "0312",
 "city": "newtaipei",
 "name": "淡水區中正路、中正路1段8巷",
 "zone": "newtaipei",
 "lat": 25.175618,
 "lng": 121.428174,
-"img": "https://assets.tw.live/images/newtaipei/NWT000312.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0312.jpg"
 },
 {
-"id": "NWT000313",
-"code": "000313",
+"id": "NWT0313",
+"code": "0313",
 "city": "newtaipei",
 "name": "新店區安康路與車子路口",
 "zone": "newtaipei",
 "lat": 24.957994,
 "lng": 121.504821,
-"img": "https://assets.tw.live/images/newtaipei/NWT000313.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0313.jpg"
 },
 {
-"id": "NWT000314",
-"code": "000314",
+"id": "NWT0314",
+"code": "0314",
 "city": "newtaipei",
 "name": "新店區安一路安捷路口",
 "zone": "newtaipei",
 "lat": 24.957884,
 "lng": 121.515073,
-"img": "https://assets.tw.live/images/newtaipei/NWT000314.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0314.jpg"
 },
 {
-"id": "NWT000315",
-"code": "000315",
+"id": "NWT0315",
+"code": "0315",
 "city": "newtaipei",
 "name": "新店區板橋區文化路二段、華江橋頭",
 "zone": "newtaipei",
 "lat": 24.954855,
 "lng": 121.509552,
-"img": "https://assets.tw.live/images/newtaipei/NWT000315.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0315.jpg"
 },
 {
-"id": "NWT000316",
-"code": "000316",
+"id": "NWT0316",
+"code": "0316",
 "city": "newtaipei",
 "name": "新店區安一路、車子路口",
 "zone": "newtaipei",
 "lat": 24.954473,
 "lng": 121.504678,
-"img": "https://assets.tw.live/images/newtaipei/NWT000316.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0316.jpg"
 },
 {
-"id": "NWT000317",
-"code": "000317",
+"id": "NWT0317",
+"code": "0317",
 "city": "newtaipei",
 "name": "新店區安康路2段、安祥路口",
 "zone": "newtaipei",
 "lat": 24.954056,
 "lng": 121.494184,
-"img": "https://assets.tw.live/images/newtaipei/NWT000317.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0317.jpg"
 },
 {
-"id": "NWT000318",
-"code": "000318",
+"id": "NWT0318",
+"code": "0318",
 "city": "newtaipei",
 "name": "新店區安一路、安祥路",
 "zone": "newtaipei",
 "lat": 24.952448,
 "lng": 121.495908,
-"img": "https://assets.tw.live/images/newtaipei/NWT000318.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0318.jpg"
 },
 {
-"id": "NWT000319",
-"code": "000319",
+"id": "NWT0319",
+"code": "0319",
 "city": "newtaipei",
 "name": "板橋區站前路、新府路",
 "zone": "newtaipei",
 "lat": 25.013156,
 "lng": 121.46194,
-"img": "https://assets.tw.live/images/newtaipei/NWT000319.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0319.jpg"
 },
 {
-"id": "NWT000320",
-"code": "000320",
+"id": "NWT0320",
+"code": "0320",
 "city": "newtaipei",
 "name": "板橋區橋頭路(第十河川局門口)",
 "zone": "newtaipei",
 "lat": 24.993941,
 "lng": 121.446884,
-"img": "https://assets.tw.live/images/newtaipei/NWT000320.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0320.jpg"
 },
 {
-"id": "NWT000321",
-"code": "000321",
+"id": "NWT0321",
+"code": "0321",
 "city": "newtaipei",
 "name": "新店區安一路安康路1段口",
 "zone": "newtaipei",
 "lat": 24.963864,
 "lng": 121.51997,
-"img": "https://assets.tw.live/images/newtaipei/NWT000321.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0321.jpg"
 },
 {
-"id": "NWT000322",
-"code": "000322",
+"id": "NWT0322",
+"code": "0322",
 "city": "newtaipei",
 "name": "新店區安一路玫瑰路口",
 "zone": "newtaipei",
 "lat": 24.951057,
 "lng": 121.494057,
-"img": "https://assets.tw.live/images/newtaipei/NWT000322.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0322.jpg"
 },
 {
-"id": "NWT000323",
-"code": "000323",
+"id": "NWT0323",
+"code": "0323",
 "city": "newtaipei",
 "name": "新店區車子路祥和路口",
 "zone": "newtaipei",
 "lat": 24.959805,
 "lng": 121.504444,
-"img": "https://assets.tw.live/images/newtaipei/NWT000323.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0323.jpg"
 },
 {
-"id": "NWT000325",
-"code": "000325",
+"id": "NWT0325",
+"code": "0325",
 "city": "newtaipei",
 "name": "新店區祥和路安德街60巷口",
 "zone": "newtaipei",
 "lat": 24.963822,
 "lng": 121.511107,
-"img": "https://assets.tw.live/images/newtaipei/NWT000325.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0325.jpg"
 },
 {
-"id": "NWT000326",
-"code": "000326",
+"id": "NWT0326",
+"code": "0326",
 "city": "newtaipei",
 "name": "新店區祥和路安興路",
 "zone": "newtaipei",
 "lat": 24.977487,
 "lng": 121.51517,
-"img": "https://assets.tw.live/images/newtaipei/NWT000326.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0326.jpg"
 },
 {
-"id": "NWT000329",
-"code": "000329",
+"id": "NWT0329",
+"code": "0329",
 "city": "newtaipei",
 "name": "林口區文化二路、八德路",
 "zone": "newtaipei",
 "lat": 25.065779,
 "lng": 121.364176,
-"img": "https://assets.tw.live/images/newtaipei/NWT000329.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0329.jpg"
 },
 {
-"id": "NWT000330",
-"code": "000330",
+"id": "NWT0330",
+"code": "0330",
 "city": "newtaipei",
 "name": "汐止區北山大橋",
 "zone": "newtaipei",
 "lat": 25.0549,
 "lng": 121.623926,
-"img": "https://assets.tw.live/images/newtaipei/NWT000330.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0330.jpg"
 },
 {
-"id": "NWT000339",
-"code": "000339",
+"id": "NWT0339",
+"code": "0339",
 "city": "newtaipei",
 "name": "林口區文化一路、麗園一街",
 "zone": "newtaipei",
 "lat": 25.072735,
 "lng": 121.375523,
-"img": "https://assets.tw.live/images/newtaipei/NWT000339.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0339.jpg"
 },
 {
-"id": "NWT000347",
-"code": "000347",
+"id": "NWT0347",
+"code": "0347",
 "city": "newtaipei",
 "name": "林口區南勢街、南勢四街",
 "zone": "newtaipei",
 "lat": 25.076291,
 "lng": 121.357505,
-"img": "https://assets.tw.live/images/newtaipei/NWT000347.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0347.jpg"
 },
 {
-"id": "NWT000375",
-"code": "000375",
+"id": "NWT0375",
+"code": "0375",
 "city": "newtaipei",
 "name": "板橋區文化路、漢生東路",
 "zone": "newtaipei",
 "lat": 25.017583,
 "lng": 121.464238,
-"img": "https://assets.tw.live/images/newtaipei/NWT000375.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0375.jpg"
 },
 {
-"id": "NWT000376",
-"code": "000376",
+"id": "NWT0376",
+"code": "0376",
 "city": "newtaipei",
 "name": "淡水區觀海路、中正路",
 "zone": "newtaipei",
 "lat": 25.185719,
 "lng": 121.417681,
-"img": "https://assets.tw.live/images/newtaipei/NWT000376.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0376.jpg"
 },
 {
-"id": "NWT000377",
-"code": "000377",
+"id": "NWT0377",
+"code": "0377",
 "city": "newtaipei",
 "name": "淡水區中正路二段、50巷",
 "zone": "newtaipei",
 "lat": 25.183078,
 "lng": 121.419423,
-"img": "https://assets.tw.live/images/newtaipei/NWT000377.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0377.jpg"
 },
 {
-"id": "NWT000378",
-"code": "000378",
+"id": "NWT0378",
+"code": "0378",
 "city": "newtaipei",
 "name": "新莊區中央路、中港路",
 "zone": "newtaipei",
 "lat": 25.058881,
 "lng": 121.45016,
-"img": "https://assets.tw.live/images/newtaipei/NWT000378.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0378.jpg"
 },
 {
-"id": "NWT000379",
-"code": "000379",
+"id": "NWT0379",
+"code": "0379",
 "city": "newtaipei",
 "name": "泰山區新北大道、中信街",
 "zone": "newtaipei",
 "lat": 25.059333,
 "lng": 121.446833,
-"img": "https://assets.tw.live/images/newtaipei/NWT000379.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0379.jpg"
 },
 {
-"id": "NWT000381",
-"code": "000381",
+"id": "NWT0381",
+"code": "0381",
 "city": "newtaipei",
 "name": "新莊區中央路、中信街",
 "zone": "newtaipei",
 "lat": 25.057907,
 "lng": 121.447568,
-"img": "https://assets.tw.live/images/newtaipei/NWT000381.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0381.jpg"
 },
 {
-"id": "NWT000382",
-"code": "000382",
+"id": "NWT0382",
+"code": "0382",
 "city": "newtaipei",
 "name": "新莊區新北大道、中港南路(宏匯廣場旁)",
 "zone": "newtaipei",
 "lat": 25.060358,
 "lng": 121.451135,
-"img": "https://assets.tw.live/images/newtaipei/NWT000382.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0382.jpg"
 },
 {
-"id": "NWT000383",
-"code": "000383",
+"id": "NWT0383",
+"code": "0383",
 "city": "newtaipei",
 "name": "新莊區思源路、中原路",
 "zone": "newtaipei",
 "lat": 25.054389,
 "lng": 121.459743,
-"img": "https://assets.tw.live/images/newtaipei/NWT000383.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0383.jpg"
 },
 {
-"id": "NWT000384",
-"code": "000384",
+"id": "NWT0384",
+"code": "0384",
 "city": "newtaipei",
 "name": "鶯歌區西湖路、大湖路",
 "zone": "newtaipei",
 "lat": 25.035122,
 "lng": 121.468175,
-"img": "https://assets.tw.live/images/newtaipei/NWT000384.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0384.jpg"
 },
 {
-"id": "NWT000387",
-"code": "000387",
+"id": "NWT0387",
+"code": "0387",
 "city": "newtaipei",
 "name": "板橋區文化路與民權路口",
 "zone": "newtaipei",
 "lat": 25.012661,
 "lng": 121.460039,
-"img": "https://assets.tw.live/images/newtaipei/NWT000387.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0387.jpg"
 },
 {
-"id": "NWT000388",
-"code": "000388",
+"id": "NWT0388",
+"code": "0388",
 "city": "newtaipei",
 "name": "板橋區縣民大道與民權路口",
 "zone": "newtaipei",
 "lat": 25.011289,
 "lng": 121.461882,
-"img": "https://assets.tw.live/images/newtaipei/NWT000388.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0388.jpg"
 },
 {
-"id": "NWT000389",
-"code": "000389",
+"id": "NWT0389",
+"code": "0389",
 "city": "newtaipei",
 "name": "汐止區中興路、福德一路",
 "zone": "newtaipei",
 "lat": 25.064267,
 "lng": 121.632848,
-"img": "https://assets.tw.live/images/newtaipei/NWT000389.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0389.jpg"
 },
 {
-"id": "NWT000390",
-"code": "000390",
+"id": "NWT0390",
+"code": "0390",
 "city": "newtaipei",
 "name": "汐止區康寧街、中油加油站",
 "zone": "newtaipei",
 "lat": 25.06756,
 "lng": 121.617787,
-"img": "https://assets.tw.live/images/newtaipei/NWT000390.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0390.jpg"
 },
 {
-"id": "NWT000397",
-"code": "000397",
+"id": "NWT0397",
+"code": "0397",
 "city": "newtaipei",
 "name": "中和區景新街與安樂路2巷口",
 "zone": "newtaipei",
 "lat": 24.991533,
 "lng": 121.511713,
-"img": "https://assets.tw.live/images/newtaipei/NWT000397.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0397.jpg"
 },
 {
-"id": "NWT000398",
-"code": "000398",
+"id": "NWT0398",
+"code": "0398",
 "city": "newtaipei",
 "name": "汐止區康寧街與明峰街口(西)",
 "zone": "newtaipei",
 "lat": 25.066973,
 "lng": 121.625034,
-"img": "https://assets.tw.live/images/newtaipei/NWT000398.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0398.jpg"
 },
 {
-"id": "NWT000399",
-"code": "000399",
+"id": "NWT0399",
+"code": "0399",
 "city": "newtaipei",
 "name": "汐止區康寧街與汐湖二橋",
 "zone": "newtaipei",
 "lat": 25.066422,
 "lng": 121.619345,
-"img": "https://assets.tw.live/images/newtaipei/NWT000399.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0399.jpg"
 },
 {
-"id": "NWT000400",
-"code": "000400",
+"id": "NWT0400",
+"code": "0400",
 "city": "newtaipei",
 "name": "蘆洲區環河西路四段、華江七路",
 "zone": "newtaipei",
 "lat": 25.081513,
 "lng": 121.457411,
-"img": "https://assets.tw.live/images/newtaipei/NWT000400.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0400.jpg"
 },
 {
-"id": "NWT000401",
-"code": "000401",
+"id": "NWT0401",
+"code": "0401",
 "city": "newtaipei",
 "name": "淡水區新民隧道-北上隧道內",
 "zone": "newtaipei",
 "lat": 25.186063,
 "lng": 121.42793,
-"img": "https://assets.tw.live/images/newtaipei/NWT000401.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0401.jpg"
 },
 {
-"id": "NWT000402",
-"code": "000402",
+"id": "NWT0402",
+"code": "0402",
 "city": "newtaipei",
 "name": "淡水區新民隧道-南下隧道內",
 "zone": "newtaipei",
 "lat": 25.186174,
 "lng": 121.427812,
-"img": "https://assets.tw.live/images/newtaipei/NWT000402.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0402.jpg"
 },
 {
-"id": "NWT000404",
-"code": "000404",
+"id": "NWT0404",
+"code": "0404",
 "city": "newtaipei",
 "name": "新店區中正路、環河路",
 "zone": "newtaipei",
 "lat": 24.991833,
 "lng": 121.533243,
-"img": "https://assets.tw.live/images/newtaipei/NWT000404.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0404.jpg"
 },
 {
-"id": "NWT000405",
-"code": "000405",
+"id": "NWT0405",
+"code": "0405",
 "city": "newtaipei",
 "name": "汐止區新台五路、大同路(大同路西側14米直立桿)",
 "zone": "newtaipei",
 "lat": 25.057039,
 "lng": 121.633264,
-"img": "https://assets.tw.live/images/newtaipei/NWT000405.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0405.jpg"
 },
 {
-"id": "NWT000406",
-"code": "000406",
+"id": "NWT0406",
+"code": "0406",
 "city": "newtaipei",
 "name": "汐止區新台五路、大同路(大同路東側6米T字桿)",
 "zone": "newtaipei",
 "lat": 25.057148,
 "lng": 121.63351,
-"img": "https://assets.tw.live/images/newtaipei/NWT000406.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0406.jpg"
 },
 {
-"id": "NWT000407",
-"code": "000407",
+"id": "NWT0407",
+"code": "0407",
 "city": "newtaipei",
 "name": "汐止區新台五路、大同路(新台五路右轉大同路車道6米直立桿)",
 "zone": "newtaipei",
 "lat": 25.056915,
 "lng": 121.634144,
-"img": "https://assets.tw.live/images/newtaipei/NWT000407.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0407.jpg"
 },
 {
-"id": "NWT000408",
-"code": "000408",
+"id": "NWT0408",
+"code": "0408",
 "city": "newtaipei",
 "name": "汐止交流道大同路禮門街口",
 "zone": "newtaipei",
 "lat": 25.067204,
 "lng": 121.656902,
-"img": "https://assets.tw.live/images/newtaipei/NWT000408.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0408.jpg"
 },
 {
-"id": "NWT000409",
-"code": "000409",
+"id": "NWT0409",
+"code": "0409",
 "city": "newtaipei",
 "name": "林口交流道文化一路忠孝路口",
 "zone": "newtaipei",
 "lat": 25.069664,
 "lng": 121.371153,
-"img": "https://assets.tw.live/images/newtaipei/NWT000409.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0409.jpg"
 },
 {
-"id": "NWT000410",
-"code": "000410",
+"id": "NWT0410",
+"code": "0410",
 "city": "newtaipei",
 "name": "五股交流道新五路楓江路口",
 "zone": "newtaipei",
 "lat": 25.064483,
 "lng": 121.438819,
-"img": "https://assets.tw.live/images/newtaipei/NWT000410.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0410.jpg"
 },
 {
-"id": "NWT000411",
-"code": "000411",
+"id": "NWT0411",
+"code": "0411",
 "city": "newtaipei",
 "name": "三重交流道三和路三段125巷口",
 "zone": "newtaipei",
 "lat": 25.073217,
 "lng": 121.492728,
-"img": "https://assets.tw.live/images/newtaipei/NWT000411.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0411.jpg"
 },
 {
-"id": "NWT000412",
-"code": "000412",
+"id": "NWT0412",
+"code": "0412",
 "city": "newtaipei",
 "name": "三重交流道三和路重陽路口",
 "zone": "newtaipei",
 "lat": 25.072618,
 "lng": 121.493967,
-"img": "https://assets.tw.live/images/newtaipei/NWT000412.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0412.jpg"
 },
 {
-"id": "NWT000413",
-"code": "000413",
+"id": "NWT0413",
+"code": "0413",
 "city": "newtaipei",
 "name": "中和交流道中和中山路中正路口",
 "zone": "newtaipei",
 "lat": 25.004889,
 "lng": 121.484323,
-"img": "https://assets.tw.live/images/newtaipei/NWT000413.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0413.jpg"
 },
 {
-"id": "NWT000414",
-"code": "000414",
+"id": "NWT0414",
+"code": "0414",
 "city": "newtaipei",
 "name": "中和交流道中和中正路中正路637巷口",
 "zone": "newtaipei",
 "lat": 24.994714,
 "lng": 121.485475,
-"img": "https://assets.tw.live/images/newtaipei/NWT000414.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0414.jpg"
 },
 {
-"id": "NWT000415",
-"code": "000415",
+"id": "NWT0415",
+"code": "0415",
 "city": "newtaipei",
 "name": "土城交流道土城中央路大安路口",
 "zone": "newtaipei",
 "lat": 24.965359,
 "lng": 121.432497,
-"img": "https://assets.tw.live/images/newtaipei/NWT000415.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0415.jpg"
 },
 {
-"id": "NWT000416",
-"code": "000416",
+"id": "NWT0416",
+"code": "0416",
 "city": "newtaipei",
 "name": "淡水區中正東路二段/中正東路一段(近端號誌桿)",
 "zone": "newtaipei",
 "lat": 25.158053,
 "lng": 121.458011,
-"img": "https://assets.tw.live/images/newtaipei/NWT000416.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0416.jpg"
 },
 {
-"id": "NWT000417",
-"code": "000417",
+"id": "NWT0417",
+"code": "0417",
 "city": "newtaipei",
 "name": "淡水區淡金路/中正東路二段(近端號誌桿)",
 "zone": "newtaipei",
 "lat": 25.158179,
 "lng": 121.457928,
-"img": "https://assets.tw.live/images/newtaipei/NWT000417.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0417.jpg"
 },
 {
-"id": "NWT000418",
-"code": "000418",
+"id": "NWT0418",
+"code": "0418",
 "city": "newtaipei",
 "name": "淡水區中正東路一段/中正東路二段(近端號誌桿)",
 "zone": "newtaipei",
 "lat": 25.157893,
 "lng": 121.458213,
-"img": "https://assets.tw.live/images/newtaipei/NWT000418.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0418.jpg"
 },
 {
-"id": "NWT000419",
-"code": "000419",
+"id": "NWT0419",
+"code": "0419",
 "city": "newtaipei",
 "name": "淡水區中正東路二段/八勢一街(遠端號誌桿)",
 "zone": "newtaipei",
 "lat": 25.156039,
 "lng": 121.459317,
-"img": "https://assets.tw.live/images/newtaipei/NWT000419.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0419.jpg"
 },
 {
-"id": "NWT000420",
-"code": "000420",
+"id": "NWT0420",
+"code": "0420",
 "city": "newtaipei",
 "name": "淡水區中正東路一段/中正東路一段127巷(近端號誌桿)",
 "zone": "newtaipei",
 "lat": 25.159222,
 "lng": 121.455481,
-"img": "https://assets.tw.live/images/newtaipei/NWT000420.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0420.jpg"
 },
 {
-"id": "NWT000421",
-"code": "000421",
+"id": "NWT0421",
+"code": "0421",
 "city": "newtaipei",
 "name": "淡水區淡金路/坪頂路(遠端號誌桿)",
 "zone": "newtaipei",
 "lat": 25.161135,
 "lng": 121.456269,
-"img": "https://assets.tw.live/images/newtaipei/NWT000421.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0421.jpg"
 },
 {
-"id": "NWT000422",
-"code": "000422",
+"id": "NWT0422",
+"code": "0422",
 "city": "newtaipei",
 "name": "蘆洲區永安大橋-中原路往西 (全景)",
 "zone": "newtaipei",
 "lat": 25.081561,
 "lng": 121.457427,
-"img": "https://assets.tw.live/images/newtaipei/NWT000422.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0422.jpg"
 },
 {
-"id": "NWT000423",
-"code": "000423",
+"id": "NWT0423",
+"code": "0423",
 "city": "newtaipei",
 "name": "蘆洲區永安大橋-無名路往東",
 "zone": "newtaipei",
 "lat": 25.081506,
 "lng": 121.457373,
-"img": "https://assets.tw.live/images/newtaipei/NWT000423.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0423.jpg"
 },
 {
-"id": "NWT000424",
-"code": "000424",
+"id": "NWT0424",
+"code": "0424",
 "city": "newtaipei",
 "name": "蘆洲區永安大橋-永安大橋往南",
 "zone": "newtaipei",
 "lat": 25.081528,
 "lng": 121.457451,
-"img": "https://assets.tw.live/images/newtaipei/NWT000424.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0424.jpg"
 },
 {
-"id": "NWT000425",
-"code": "000425",
+"id": "NWT0425",
+"code": "0425",
 "city": "newtaipei",
 "name": "蘆洲區永安大橋-永安南路往南",
 "zone": "newtaipei",
 "lat": 25.081506,
 "lng": 121.457373,
-"img": "https://assets.tw.live/images/newtaipei/NWT000425.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0425.jpg"
 },
 {
-"id": "NWT000426",
-"code": "000426",
+"id": "NWT0426",
+"code": "0426",
 "city": "newtaipei",
 "name": "蘆洲區永安大橋-永安南路往北",
 "zone": "newtaipei",
 "lat": 25.081528,
 "lng": 121.457451,
-"img": "https://assets.tw.live/images/newtaipei/NWT000426.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0426.jpg"
 },
 {
-"id": "NWT000427",
-"code": "000427",
+"id": "NWT0427",
+"code": "0427",
 "city": "newtaipei",
 "name": "淡水區淡金路、北新路",
 "zone": "newtaipei",
 "lat": 25.180826,
 "lng": 121.453198,
-"img": "https://assets.tw.live/images/newtaipei/NWT000427.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0427.jpg"
 },
 {
-"id": "NWT000428",
-"code": "000428",
+"id": "NWT0428",
+"code": "0428",
 "city": "newtaipei",
 "name": "汐止區北山大橋與環東分流處",
 "zone": "newtaipei",
 "lat": 25.054904,
 "lng": 121.623411,
-"img": "https://assets.tw.live/images/newtaipei/NWT000428.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0428.jpg"
 },
 {
-"id": "NWT000429",
-"code": "000429",
+"id": "NWT0429",
+"code": "0429",
 "city": "newtaipei",
 "name": "中和區環河西路三段/光環路二段(環河西路往新店)",
 "zone": "newtaipei",
 "lat": 25.013809,
 "lng": 121.487408,
-"img": "https://assets.tw.live/images/newtaipei/NWT000429.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0429.jpg"
 },
 {
-"id": "NWT000430",
-"code": "000430",
+"id": "NWT0430",
+"code": "0430",
 "city": "newtaipei",
 "name": "中和區環河西路三段/光環路二段(光環路)",
 "zone": "newtaipei",
 "lat": 25.013819,
 "lng": 121.487571,
-"img": "https://assets.tw.live/images/newtaipei/NWT000430.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0430.jpg"
 },
 {
-"id": "NWT000431",
-"code": "000431",
+"id": "NWT0431",
+"code": "0431",
 "city": "newtaipei",
 "name": "中和區環河西路三段/光環路二段(環河西路往新莊)",
 "zone": "newtaipei",
 "lat": 25.013768,
 "lng": 121.487392,
-"img": "https://assets.tw.live/images/newtaipei/NWT000431.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0431.jpg"
 },
 {
-"id": "NWT000432",
-"code": "000432",
+"id": "NWT0432",
+"code": "0432",
 "city": "newtaipei",
 "name": "中和區環河西路三段/光環路二段(球機-上匝道)",
 "zone": "newtaipei",
 "lat": 25.013814,
 "lng": 121.487547,
-"img": "https://assets.tw.live/images/newtaipei/NWT000432.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0432.jpg"
 },
 {
-"id": "NWT000437",
-"code": "000437",
+"id": "NWT0437",
+"code": "0437",
 "city": "newtaipei",
 "name": "中和區環河西路三段/中原三街(球機-環河西路往新店)",
 "zone": "newtaipei",
 "lat": 25.010781,
 "lng": 121.489033,
-"img": "https://assets.tw.live/images/newtaipei/NWT000437.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0437.jpg"
 },
 {
-"id": "NWT000440",
-"code": "000440",
+"id": "NWT0440",
+"code": "0440",
 "city": "newtaipei",
 "name": "中和區環河西路三段/中原街(環河西路往新店)",
 "zone": "newtaipei",
 "lat": 25.008302,
 "lng": 121.492179,
-"img": "https://assets.tw.live/images/newtaipei/NWT000440.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0440.jpg"
 },
 {
-"id": "NWT000441",
-"code": "000441",
+"id": "NWT0441",
+"code": "0441",
 "city": "newtaipei",
 "name": "中和區環河西路三段/中原街(中原街)",
 "zone": "newtaipei",
 "lat": 25.008171,
 "lng": 121.492101,
-"img": "https://assets.tw.live/images/newtaipei/NWT000441.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0441.jpg"
 },
 {
-"id": "NWT000442",
-"code": "000442",
+"id": "NWT0442",
+"code": "0442",
 "city": "newtaipei",
 "name": "中和區環河西路三段/中原街(環河西路往新莊)",
 "zone": "newtaipei",
 "lat": 25.008199,
 "lng": 121.492082,
-"img": "https://assets.tw.live/images/newtaipei/NWT000442.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0442.jpg"
 },
 {
-"id": "NWT000443",
-"code": "000443",
+"id": "NWT0443",
+"code": "0443",
 "city": "newtaipei",
 "name": "中和區環河西路三段/華中橋下(環河西路往新店-近控制器)",
 "zone": "newtaipei",
 "lat": 25.00783,
 "lng": 121.495568,
-"img": "https://assets.tw.live/images/newtaipei/NWT000443.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0443.jpg"
 },
 {
-"id": "NWT000444",
-"code": "000444",
+"id": "NWT0444",
+"code": "0444",
 "city": "newtaipei",
 "name": "中和區環河西路三段/華中橋下(永和路89巷)",
 "zone": "newtaipei",
 "lat": 25.007637,
 "lng": 121.495534,
-"img": "https://assets.tw.live/images/newtaipei/NWT000444.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0444.jpg"
 },
 {
-"id": "NWT000445",
-"code": "000445",
+"id": "NWT0445",
+"code": "0445",
 "city": "newtaipei",
 "name": "中和區環河西路三段/華中橋下(立業路)",
 "zone": "newtaipei",
 "lat": 25.007627,
 "lng": 121.495191,
-"img": "https://assets.tw.live/images/newtaipei/NWT000445.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0445.jpg"
 },
 {
-"id": "NWT000446",
-"code": "000446",
+"id": "NWT0446",
+"code": "0446",
 "city": "newtaipei",
 "name": "中和區環河西路三段/華中橋下(環河西路往新莊)",
 "zone": "newtaipei",
 "lat": 25.007684,
 "lng": 121.495151,
-"img": "https://assets.tw.live/images/newtaipei/NWT000446.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0446.jpg"
 },
 {
-"id": "NWT000447",
-"code": "000447",
+"id": "NWT0447",
+"code": "0447",
 "city": "newtaipei",
 "name": "中和區環河西路三段/華中橋下(環河西路往新店)",
 "zone": "newtaipei",
 "lat": 25.007807,
 "lng": 121.495209,
-"img": "https://assets.tw.live/images/newtaipei/NWT000447.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0447.jpg"
 },
 {
-"id": "NWT000452",
-"code": "000452",
+"id": "NWT0452",
+"code": "0452",
 "city": "newtaipei",
 "name": "中和區中原二街/中原五街(中原二街-北)",
 "zone": "newtaipei",
 "lat": 25.011569,
 "lng": 121.486886,
-"img": "https://assets.tw.live/images/newtaipei/NWT000452.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0452.jpg"
 },
 {
-"id": "NWT000453",
-"code": "000453",
+"id": "NWT0453",
+"code": "0453",
 "city": "newtaipei",
 "name": "中和區中原二街/中原五街(中原五街-東)",
 "zone": "newtaipei",
 "lat": 25.011552,
 "lng": 121.486944,
-"img": "https://assets.tw.live/images/newtaipei/NWT000453.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0453.jpg"
 },
 {
-"id": "NWT000454",
-"code": "000454",
+"id": "NWT0454",
+"code": "0454",
 "city": "newtaipei",
 "name": "中和區中原二街/中原五街(中原二街-南)",
 "zone": "newtaipei",
 "lat": 25.011514,
 "lng": 121.486925,
-"img": "https://assets.tw.live/images/newtaipei/NWT000454.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0454.jpg"
 },
 {
-"id": "NWT000455",
-"code": "000455",
+"id": "NWT0455",
+"code": "0455",
 "city": "newtaipei",
 "name": "中和區中原二街/中原五街(中原五街-西)",
 "zone": "newtaipei",
 "lat": 25.011516,
 "lng": 121.486886,
-"img": "https://assets.tw.live/images/newtaipei/NWT000455.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0455.jpg"
 },
 {
-"id": "NWT000456",
-"code": "000456",
+"id": "NWT0456",
+"code": "0456",
 "city": "newtaipei",
 "name": "中和區中原街/中板路(中原街-北)",
 "zone": "newtaipei",
 "lat": 25.011742,
 "lng": 121.48492,
-"img": "https://assets.tw.live/images/newtaipei/NWT000456.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0456.jpg"
 },
 {
-"id": "NWT000457",
-"code": "000457",
+"id": "NWT0457",
+"code": "0457",
 "city": "newtaipei",
 "name": "中和區中原街/中板路(中原街-南)",
 "zone": "newtaipei",
 "lat": 25.011709,
 "lng": 121.484945,
-"img": "https://assets.tw.live/images/newtaipei/NWT000457.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0457.jpg"
 },
 {
-"id": "NWT000458",
-"code": "000458",
+"id": "NWT0458",
+"code": "0458",
 "city": "newtaipei",
 "name": "中和區中原街/中板路(中板路5巷)",
 "zone": "newtaipei",
 "lat": 25.011657,
 "lng": 121.484851,
-"img": "https://assets.tw.live/images/newtaipei/NWT000458.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0458.jpg"
 },
 {
-"id": "NWT000459",
-"code": "000459",
+"id": "NWT0459",
+"code": "0459",
 "city": "newtaipei",
 "name": "中和區中原街/中板路(中板路)",
 "zone": "newtaipei",
 "lat": 25.01168,
 "lng": 121.484819,
-"img": "https://assets.tw.live/images/newtaipei/NWT000459.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0459.jpg"
 },
 {
-"id": "NWT000460",
-"code": "000460",
+"id": "NWT0460",
+"code": "0460",
 "city": "newtaipei",
 "name": "中和區中原街/立業路(中原一街)",
 "zone": "newtaipei",
 "lat": 25.008236,
 "lng": 121.490419,
-"img": "https://assets.tw.live/images/newtaipei/NWT000460.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0460.jpg"
 },
 {
-"id": "NWT000461",
-"code": "000461",
+"id": "NWT0461",
+"code": "0461",
 "city": "newtaipei",
 "name": "中和區中原街/立業路(中原街-東)",
 "zone": "newtaipei",
 "lat": 25.008091,
 "lng": 121.490582,
-"img": "https://assets.tw.live/images/newtaipei/NWT000461.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0461.jpg"
 },
 {
-"id": "NWT000462",
-"code": "000462",
+"id": "NWT0462",
+"code": "0462",
 "city": "newtaipei",
 "name": "中和區中原街/立業路(立業路)",
 "zone": "newtaipei",
 "lat": 25.008067,
 "lng": 121.490545,
-"img": "https://assets.tw.live/images/newtaipei/NWT000462.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0462.jpg"
 },
 {
-"id": "NWT000463",
-"code": "000463",
+"id": "NWT0463",
+"code": "0463",
 "city": "newtaipei",
 "name": "中和區中原街/立業路(中原街-西)",
 "zone": "newtaipei",
 "lat": 25.008203,
 "lng": 121.490322,
-"img": "https://assets.tw.live/images/newtaipei/NWT000463.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0463.jpg"
 },
 {
-"id": "NWT000464",
-"code": "000464",
+"id": "NWT0464",
+"code": "0464",
 "city": "newtaipei",
 "name": "新店區北宜路 新烏路(北宜路-往東)",
 "zone": "newtaipei",
 "lat": 24.951978,
 "lng": 121.547628,
-"img": "https://assets.tw.live/images/newtaipei/NWT000464.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0464.jpg"
 },
 {
-"id": "NWT000465",
-"code": "000465",
+"id": "NWT0465",
+"code": "0465",
 "city": "newtaipei",
 "name": "新店區北宜路 新烏路(北宜路-往西)",
 "zone": "newtaipei",
 "lat": 24.951978,
 "lng": 121.547628,
-"img": "https://assets.tw.live/images/newtaipei/NWT000465.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0465.jpg"
 },
 {
-"id": "NWT000466",
-"code": "000466",
+"id": "NWT0466",
+"code": "0466",
 "city": "newtaipei",
 "name": "新店區北宜路 新烏路(新烏路-往北)",
 "zone": "newtaipei",
 "lat": 24.951884,
 "lng": 121.547422,
-"img": "https://assets.tw.live/images/newtaipei/NWT000466.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0466.jpg"
 },
 {
-"id": "NWT000467",
-"code": "000467",
+"id": "NWT0467",
+"code": "0467",
 "city": "newtaipei",
 "name": "新店區北宜路 北宜路56巷(北宜路-往西)",
 "zone": "newtaipei",
 "lat": 24.951474,
 "lng": 121.549331,
-"img": "https://assets.tw.live/images/newtaipei/NWT000467.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0467.jpg"
 },
 {
-"id": "NWT000468",
-"code": "000468",
+"id": "NWT0468",
+"code": "0468",
 "city": "newtaipei",
 "name": "新店區北宜路一段173號(北宜路-往東)",
 "zone": "newtaipei",
 "lat": 24.953093,
 "lng": 121.543858,
-"img": "https://assets.tw.live/images/newtaipei/NWT000468.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0468.jpg"
 },
 {
-"id": "NWT000469",
-"code": "000469",
+"id": "NWT0469",
+"code": "0469",
 "city": "newtaipei",
 "name": "新店區新烏路 新烏路26巷 新烏路46巷(新烏路-往北)",
 "zone": "newtaipei",
 "lat": 24.950004,
 "lng": 121.54624,
-"img": "https://assets.tw.live/images/newtaipei/NWT000469.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0469.jpg"
 },
 {
-"id": "NWT000470",
-"code": "000470",
+"id": "NWT0470",
+"code": "0470",
 "city": "newtaipei",
 "name": "中和區中正路 景平路 南山路(景平路-往東)",
 "zone": "newtaipei",
 "lat": 24.993472,
 "lng": 121.503464,
-"img": "https://assets.tw.live/images/newtaipei/NWT000470.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0470.jpg"
 },
 {
-"id": "NWT000471",
-"code": "000471",
+"id": "NWT0471",
+"code": "0471",
 "city": "newtaipei",
 "name": "中和區景平路 安平路(景平路-往西)",
 "zone": "newtaipei",
 "lat": 24.993124,
 "lng": 121.50899,
-"img": "https://assets.tw.live/images/newtaipei/NWT000471.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0471.jpg"
 },
 {
-"id": "NWT000472",
-"code": "000472",
+"id": "NWT0472",
+"code": "0472",
 "city": "newtaipei",
 "name": "中和區景安路 明義街(景安路-往南)",
 "zone": "newtaipei",
 "lat": 24.995112,
 "lng": 121.505346,
-"img": "https://assets.tw.live/images/newtaipei/NWT000472.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0472.jpg"
 },
 {
-"id": "NWT000473",
-"code": "000473",
+"id": "NWT0473",
+"code": "0473",
 "city": "newtaipei",
 "name": "中和區景安路 板南路 和平街(景安路-往北)",
 "zone": "newtaipei",
 "lat": 24.992136,
 "lng": 121.504603,
-"img": "https://assets.tw.live/images/newtaipei/NWT000473.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0473.jpg"
 },
 {
-"id": "NWT000474",
-"code": "000474",
+"id": "NWT0474",
+"code": "0474",
 "city": "newtaipei",
 "name": "中和區南山路 板南路(南山路-往北)",
 "zone": "newtaipei",
 "lat": 24.992457,
 "lng": 121.503955,
-"img": "https://assets.tw.live/images/newtaipei/NWT000474.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0474.jpg"
 },
 {
-"id": "NWT000475",
-"code": "000475",
+"id": "NWT0475",
+"code": "0475",
 "city": "newtaipei",
 "name": "中和區景安路 南山路(南山路-往北)",
 "zone": "newtaipei",
 "lat": 24.991745,
 "lng": 121.504582,
-"img": "https://assets.tw.live/images/newtaipei/NWT000475.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0475.jpg"
 },
 {
-"id": "NWT000476",
-"code": "000476",
+"id": "NWT0476",
+"code": "0476",
 "city": "newtaipei",
 "name": "中和區南山路 捷運路(南山路-往北)",
 "zone": "newtaipei",
 "lat": 24.991116,
 "lng": 121.505206,
-"img": "https://assets.tw.live/images/newtaipei/NWT000476.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0476.jpg"
 },
 {
-"id": "NWT000477",
-"code": "000477",
+"id": "NWT0477",
+"code": "0477",
 "city": "newtaipei",
 "name": "中和區景安路 復興路(景安路-往北)",
 "zone": "newtaipei",
 "lat": 24.990275,
 "lng": 121.503741,
-"img": "https://assets.tw.live/images/newtaipei/NWT000477.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0477.jpg"
 },
 {
-"id": "NWT000478",
-"code": "000478",
+"id": "NWT0478",
+"code": "0478",
 "city": "newtaipei",
 "name": "中和區景平路 景平路385巷(景平路-往南)",
 "zone": "newtaipei",
 "lat": 24.994594,
 "lng": 121.502381,
-"img": "https://assets.tw.live/images/newtaipei/NWT000478.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0478.jpg"
 },
 {
-"id": "NWT000479",
-"code": "000479",
+"id": "NWT0479",
+"code": "0479",
 "city": "newtaipei",
 "name": "中和區景平路 景新街(景平路-往東)",
 "zone": "newtaipei",
 "lat": 24.992672,
 "lng": 121.510517,
-"img": "https://assets.tw.live/images/newtaipei/NWT000479.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0479.jpg"
 },
 {
-"id": "NWT000480",
-"code": "000480",
+"id": "NWT0480",
+"code": "0480",
 "city": "newtaipei",
 "name": "中和區景平路 景平路151巷(景平路-往西)",
 "zone": "newtaipei",
 "lat": 24.992498,
 "lng": 121.513978,
-"img": "https://assets.tw.live/images/newtaipei/NWT000480.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0480.jpg"
 },
 {
-"id": "NWT000481",
-"code": "000481",
+"id": "NWT0481",
+"code": "0481",
 "city": "newtaipei",
 "name": "中和區安樂路 安和路(中正路-往南)",
 "zone": "newtaipei",
 "lat": 24.993362,
 "lng": 121.512008,
-"img": "https://assets.tw.live/images/newtaipei/NWT000481.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0481.jpg"
 },
 {
-"id": "NWT000482",
-"code": "000482",
+"id": "NWT0482",
+"code": "0482",
 "city": "newtaipei",
 "name": "中和區興南路 安樂路 景新街(安樂路-往北, 景新街-往北)",
 "zone": "newtaipei",
 "lat": 24.991364,
 "lng": 121.511743,
-"img": "https://assets.tw.live/images/newtaipei/NWT000482.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0482.jpg"
 },
 {
-"id": "NWT000483",
-"code": "000483",
+"id": "NWT0483",
+"code": "0483",
 "city": "newtaipei",
 "name": "中和區景新街 景新街383巷(景新街-往北)",
 "zone": "newtaipei",
 "lat": 24.990173,
 "lng": 121.512353,
-"img": "https://assets.tw.live/images/newtaipei/NWT000483.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0483.jpg"
 },
 {
-"id": "NWT000484",
-"code": "000484",
+"id": "NWT0484",
+"code": "0484",
 "city": "newtaipei",
 "name": "中和區興南路 信義街(興南路-往北)",
 "zone": "newtaipei",
 "lat": 24.989948,
 "lng": 121.510548,
-"img": "https://assets.tw.live/images/newtaipei/NWT000484.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0484.jpg"
 },
 {
-"id": "NWT000485",
-"code": "000485",
+"id": "NWT0485",
+"code": "0485",
 "city": "newtaipei",
 "name": "中和區景新街 安平路(景新街-往東南, 安平街-往南)",
 "zone": "newtaipei",
 "lat": 24.993951,
 "lng": 121.509045,
-"img": "https://assets.tw.live/images/newtaipei/NWT000485.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0485.jpg"
 },
 {
-"id": "NWT000486",
-"code": "000486",
+"id": "NWT0486",
+"code": "0486",
 "city": "newtaipei",
 "name": "新店區寶中路、品牌路",
 "zone": "newtaipei",
 "lat": 24.979656,
 "lng": 121.546057,
-"img": "https://assets.tw.live/images/newtaipei/NWT000486.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0486.jpg"
 },
 {
-"id": "NWT000487",
-"code": "000487",
+"id": "NWT0487",
+"code": "0487",
 "city": "newtaipei",
 "name": "新店區中興路、品牌路",
 "zone": "newtaipei",
 "lat": 24.977054,
 "lng": 121.54658,
-"img": "https://assets.tw.live/images/newtaipei/NWT000487.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0487.jpg"
 },
 {
-"id": "NWT000488",
-"code": "000488",
+"id": "NWT0488",
+"code": "0488",
 "city": "newtaipei",
 "name": "汐止區康寧街、新設匝道",
 "zone": "newtaipei",
 "lat": 25.075635,
 "lng": 121.643337,
-"img": "https://assets.tw.live/images/newtaipei/NWT000488.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0488.jpg"
 },
 {
-"id": "NWT000489",
-"code": "000489",
+"id": "NWT0489",
+"code": "0489",
 "city": "newtaipei",
 "name": "新莊區台64西行13K",
 "zone": "newtaipei",
 "lat": 25.068603,
 "lng": 121.459921,
-"img": "https://assets.tw.live/images/newtaipei/NWT000489.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0489.jpg"
 },
 {
-"id": "NWT000490",
-"code": "000490",
+"id": "NWT0490",
+"code": "0490",
 "city": "newtaipei",
 "name": "新莊區中環路、領航路(中央分隔島)",
 "zone": "newtaipei",
 "lat": 25.038415,
 "lng": 121.441947,
-"img": "https://assets.tw.live/images/newtaipei/NWT000490.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0490.jpg"
 },
 {
-"id": "NWT000491",
-"code": "000491",
+"id": "NWT0491",
+"code": "0491",
 "city": "newtaipei",
 "name": "板橋區台65南下匝道出口（合宜一路/環河道路平面）",
 "zone": "newtaipei",
 "lat": 24.995169,
 "lng": 121.446179,
-"img": "https://assets.tw.live/images/newtaipei/NWT000491.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0491.jpg"
 },
 {
-"id": "NWT000492",
-"code": "000492",
+"id": "NWT0492",
+"code": "0492",
 "city": "newtaipei",
 "name": "板橋區民族路 民族路276巷(往東)",
 "zone": "newtaipei",
 "lat": 25.006957,
 "lng": 121.470008,
-"img": "https://assets.tw.live/images/newtaipei/NWT000492.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0492.jpg"
 },
 {
-"id": "NWT000493",
-"code": "000493",
+"id": "NWT0493",
+"code": "0493",
 "city": "newtaipei",
 "name": "中和區中山路3段 民享街(往西)",
 "zone": "newtaipei",
 "lat": 25.006242,
 "lng": 121.473915,
-"img": "https://assets.tw.live/images/newtaipei/NWT000493.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0493.jpg"
 },
 {
-"id": "NWT000494",
-"code": "000494",
+"id": "NWT0494",
+"code": "0494",
 "city": "newtaipei",
 "name": "中和區中山路3段 民享街(往東)",
 "zone": "newtaipei",
 "lat": 25.006178,
 "lng": 121.47378,
-"img": "https://assets.tw.live/images/newtaipei/NWT000494.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0494.jpg"
 },
 {
-"id": "NWT000495",
-"code": "000495",
+"id": "NWT0495",
+"code": "0495",
 "city": "newtaipei",
 "name": "中和區中山路2段 員山路(往西)",
 "zone": "newtaipei",
 "lat": 25.006029,
 "lng": 121.479953,
-"img": "https://assets.tw.live/images/newtaipei/NWT000495.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0495.jpg"
 },
 {
-"id": "NWT000496",
-"code": "000496",
+"id": "NWT0496",
+"code": "0496",
 "city": "newtaipei",
 "name": "中和區中山路2段 員山路(往東)",
 "zone": "newtaipei",
 "lat": 25.005928,
 "lng": 121.479953,
-"img": "https://assets.tw.live/images/newtaipei/NWT000496.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0496.jpg"
 },
 {
-"id": "NWT000497",
-"code": "000497",
+"id": "NWT0497",
+"code": "0497",
 "city": "newtaipei",
 "name": "中和區中山路2段 橋和路(往西)",
 "zone": "newtaipei",
 "lat": 25.004867,
 "lng": 121.487813,
-"img": "https://assets.tw.live/images/newtaipei/NWT000497.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0497.jpg"
 },
 {
-"id": "NWT000498",
-"code": "000498",
+"id": "NWT0498",
+"code": "0498",
 "city": "newtaipei",
 "name": "中和區中山路2段 板南路(往東)",
 "zone": "newtaipei",
 "lat": 25.003277,
 "lng": 121.490938,
-"img": "https://assets.tw.live/images/newtaipei/NWT000498.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0498.jpg"
 },
 {
-"id": "NWT000499",
-"code": "000499",
+"id": "NWT0499",
+"code": "0499",
 "city": "newtaipei",
 "name": "中和區中山路2段 景平路(往西)",
 "zone": "newtaipei",
 "lat": 25.00246,
 "lng": 121.496774,
-"img": "https://assets.tw.live/images/newtaipei/NWT000499.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0499.jpg"
 },
 {
-"id": "NWT000500",
-"code": "000500",
+"id": "NWT0500",
+"code": "0500",
 "city": "newtaipei",
 "name": "板橋區漢生東路 漢生東路326巷(往西)",
 "zone": "newtaipei",
 "lat": 25.007896,
 "lng": 121.471797,
-"img": "https://assets.tw.live/images/newtaipei/NWT000500.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0500.jpg"
 },
 {
-"id": "NWT000501",
-"code": "000501",
+"id": "NWT0501",
+"code": "0501",
 "city": "newtaipei",
 "name": "板橋區漢生東路 漢生東路326巷(往東)",
 "zone": "newtaipei",
 "lat": 25.00792,
 "lng": 121.471813,
-"img": "https://assets.tw.live/images/newtaipei/NWT000501.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0501.jpg"
 },
 {
-"id": "NWT000502",
-"code": "000502",
+"id": "NWT0502",
+"code": "0502",
 "city": "newtaipei",
 "name": "三重區台1高架(疏洪西路上方)",
 "zone": "newtaipei",
 "lat": 25.061532,
 "lng": 121.472579,
-"img": "https://assets.tw.live/images/newtaipei/NWT000502.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0502.jpg"
 },
 {
-"id": "NWT000503",
-"code": "000503",
+"id": "NWT0503",
+"code": "0503",
 "city": "newtaipei",
 "name": "八里區凌雲路3段(台64西行觀音山交流道入口)",
 "zone": "newtaipei",
 "lat": 25.108867,
 "lng": 121.430775,
-"img": "https://assets.tw.live/images/newtaipei/NWT000503.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0503.jpg"
 },
 {
-"id": "NWT000504",
-"code": "000504",
+"id": "NWT0504",
+"code": "0504",
 "city": "newtaipei",
 "name": "八里區龍米路2段、觀海大道",
 "zone": "newtaipei",
 "lat": 25.15899,
 "lng": 121.429365,
-"img": "https://assets.tw.live/images/newtaipei/NWT000504.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0504.jpg"
 },
 {
-"id": "NWT000505",
-"code": "000505",
+"id": "NWT0505",
+"code": "0505",
 "city": "newtaipei",
 "name": "八里區龍米路2段、渡船頭街",
 "zone": "newtaipei",
 "lat": 25.158263,
 "lng": 121.434431,
-"img": "https://assets.tw.live/images/newtaipei/NWT000505.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0505.jpg"
 },
 {
-"id": "NWT000506",
-"code": "000506",
+"id": "NWT0506",
+"code": "0506",
 "city": "newtaipei",
 "name": "三重區重新路5段、光復路1段",
 "zone": "newtaipei",
 "lat": 25.046501,
 "lng": 121.472174,
-"img": "https://assets.tw.live/images/newtaipei/NWT000506.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0506.jpg"
 },
 {
-"id": "NWT000507",
-"code": "000507",
+"id": "NWT0507",
+"code": "0507",
 "city": "newtaipei",
 "name": "三重區新北大道一段、中華路",
 "zone": "newtaipei",
 "lat": 25.061572,
 "lng": 121.483395,
-"img": "https://assets.tw.live/images/newtaipei/NWT000507.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0507.jpg"
 },
 {
-"id": "NWT000508",
-"code": "000508",
+"id": "NWT0508",
+"code": "0508",
 "city": "newtaipei",
 "name": "三重區集賢路、五華國小(行穿號誌桿)",
 "zone": "newtaipei",
 "lat": 25.088078,
 "lng": 121.493009,
-"img": "https://assets.tw.live/images/newtaipei/NWT000508.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0508.jpg"
 },
 {
-"id": "NWT000509",
-"code": "000509",
+"id": "NWT0509",
+"code": "0509",
 "city": "newtaipei",
 "name": "三重區水漾路、捷運路",
 "zone": "newtaipei",
 "lat": 25.055511,
 "lng": 121.482598,
-"img": "https://assets.tw.live/images/newtaipei/NWT000509.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0509.jpg"
 },
 {
-"id": "NWT000510",
-"code": "000510",
+"id": "NWT0510",
+"code": "0510",
 "city": "newtaipei",
 "name": "三重區自強路3段、三和路4段",
 "zone": "newtaipei",
 "lat": 25.075725,
 "lng": 121.488077,
-"img": "https://assets.tw.live/images/newtaipei/NWT000510.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0510.jpg"
 },
 {
-"id": "NWT000511",
-"code": "000511",
+"id": "NWT0511",
+"code": "0511",
 "city": "newtaipei",
 "name": "三峽區復興路、民生街",
 "zone": "newtaipei",
 "lat": 24.935774,
 "lng": 121.374549,
-"img": "https://assets.tw.live/images/newtaipei/NWT000511.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0511.jpg"
 },
 {
-"id": "NWT000512",
-"code": "000512",
+"id": "NWT0512",
+"code": "0512",
 "city": "newtaipei",
 "name": "三峽區三樹路、龍埔路",
 "zone": "newtaipei",
 "lat": 24.93999,
 "lng": 121.377998,
-"img": "https://assets.tw.live/images/newtaipei/NWT000512.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0512.jpg"
 },
 {
-"id": "NWT000513",
-"code": "000513",
+"id": "NWT0513",
+"code": "0513",
 "city": "newtaipei",
 "name": "土城區中央路3段、永安街",
 "zone": "newtaipei",
 "lat": 24.965702,
 "lng": 121.434614,
-"img": "https://assets.tw.live/images/newtaipei/NWT000513.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0513.jpg"
 },
 {
-"id": "NWT000514",
-"code": "000514",
+"id": "NWT0514",
+"code": "0514",
 "city": "newtaipei",
 "name": "中和區連城路、嘉慶橋",
 "zone": "newtaipei",
 "lat": 24.993234,
 "lng": 121.478085,
-"img": "https://assets.tw.live/images/newtaipei/NWT000514.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0514.jpg"
 },
 {
-"id": "NWT000515",
-"code": "000515",
+"id": "NWT0515",
+"code": "0515",
 "city": "newtaipei",
 "name": "中和區板南路、健康路",
 "zone": "newtaipei",
 "lat": 25.000247,
 "lng": 121.492687,
-"img": "https://assets.tw.live/images/newtaipei/NWT000515.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0515.jpg"
 },
 {
-"id": "NWT000516",
-"code": "000516",
+"id": "NWT0516",
+"code": "0516",
 "city": "newtaipei",
 "name": "板橋區板城路、合宜一路",
 "zone": "newtaipei",
 "lat": 24.99509,
 "lng": 121.446156,
-"img": "https://assets.tw.live/images/newtaipei/NWT000516.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0516.jpg"
 },
 {
-"id": "NWT000517",
-"code": "000517",
+"id": "NWT0517",
+"code": "0517",
 "city": "newtaipei",
 "name": "板橋區浮洲橋往樹林上橋處門架",
 "zone": "newtaipei",
 "lat": 24.994747,
 "lng": 121.442724,
-"img": "https://assets.tw.live/images/newtaipei/NWT000517.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0517.jpg"
 },
 {
-"id": "NWT000518",
-"code": "000518",
+"id": "NWT0518",
+"code": "0518",
 "city": "newtaipei",
 "name": "板橋區板城路、資收場前路口",
 "zone": "newtaipei",
 "lat": 24.99437,
 "lng": 121.4464,
-"img": "https://assets.tw.live/images/newtaipei/NWT000518.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0518.jpg"
 },
 {
-"id": "NWT000519",
-"code": "000519",
+"id": "NWT0519",
+"code": "0519",
 "city": "newtaipei",
 "name": "板橋區華江橋往台北(上橋處門架)",
 "zone": "newtaipei",
 "lat": 25.03528,
 "lng": 121.477323,
-"img": "https://assets.tw.live/images/newtaipei/NWT000519.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0519.jpg"
 },
 {
-"id": "NWT000520",
-"code": "000520",
+"id": "NWT0520",
+"code": "0520",
 "city": "newtaipei",
 "name": "板橋區光環路1段、光復橫移門",
 "zone": "newtaipei",
 "lat": 25.019012,
 "lng": 121.486424,
-"img": "https://assets.tw.live/images/newtaipei/NWT000520.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0520.jpg"
 },
 {
-"id": "NWT000521",
-"code": "000521",
+"id": "NWT0521",
+"code": "0521",
 "city": "newtaipei",
 "name": "板橋區溪城路、中華路",
 "zone": "newtaipei",
 "lat": 24.984608,
 "lng": 121.425991,
-"img": "https://assets.tw.live/images/newtaipei/NWT000521.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0521.jpg"
 },
 {
-"id": "NWT000522",
-"code": "000522",
+"id": "NWT0522",
+"code": "0522",
 "city": "newtaipei",
 "name": "林口區文化北路1段、南勢街",
 "zone": "newtaipei",
 "lat": 25.074253,
 "lng": 121.361924,
-"img": "https://assets.tw.live/images/newtaipei/NWT000522.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0522.jpg"
 },
 {
-"id": "NWT000523",
-"code": "000523",
+"id": "NWT0523",
+"code": "0523",
 "city": "newtaipei",
 "name": "林口區文化三路1段、忠孝路",
 "zone": "newtaipei",
 "lat": 25.073567,
 "lng": 121.366948,
-"img": "https://assets.tw.live/images/newtaipei/NWT000523.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0523.jpg"
 },
 {
-"id": "NWT000524",
-"code": "000524",
+"id": "NWT0524",
+"code": "0524",
 "city": "newtaipei",
 "name": "林口區文化二路1段、忠孝路",
 "zone": "newtaipei",
 "lat": 25.072087,
 "lng": 121.368743,
-"img": "https://assets.tw.live/images/newtaipei/NWT000524.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0524.jpg"
 },
 {
-"id": "NWT000525",
-"code": "000525",
+"id": "NWT0525",
+"code": "0525",
 "city": "newtaipei",
 "name": "林口區文化二路1段、仁愛路",
 "zone": "newtaipei",
 "lat": 25.076712,
 "lng": 121.374368,
-"img": "https://assets.tw.live/images/newtaipei/NWT000525.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0525.jpg"
 },
 {
-"id": "NWT000526",
-"code": "000526",
+"id": "NWT0526",
+"code": "0526",
 "city": "newtaipei",
 "name": "林口區台15線、東華路",
 "zone": "newtaipei",
 "lat": 25.116619,
 "lng": 121.285725,
-"img": "https://assets.tw.live/images/newtaipei/NWT000526.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0526.jpg"
 },
 {
-"id": "NWT000527",
-"code": "000527",
+"id": "NWT0527",
+"code": "0527",
 "city": "newtaipei",
 "name": "林口區文化一路2段、中山路",
 "zone": "newtaipei",
 "lat": 25.080741,
 "lng": 121.383115,
-"img": "https://assets.tw.live/images/newtaipei/NWT000527.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0527.jpg"
 },
 {
-"id": "NWT000528",
-"code": "000528",
+"id": "NWT0528",
+"code": "0528",
 "city": "newtaipei",
 "name": "貢寮區台2線、福隆街",
 "zone": "newtaipei",
 "lat": 25.0167,
 "lng": 121.945,
-"img": "https://assets.tw.live/images/newtaipei/NWT000528.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0528.jpg"
 },
 {
-"id": "NWT000529",
-"code": "000529",
+"id": "NWT0529",
+"code": "0529",
 "city": "newtaipei",
 "name": "淡水區民權路、關渡橋下方",
 "zone": "newtaipei",
 "lat": 25.127427,
 "lng": 121.460505,
-"img": "https://assets.tw.live/images/newtaipei/NWT000529.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0529.jpg"
 },
 {
-"id": "NWT000530",
-"code": "000530",
+"id": "NWT0530",
+"code": "0530",
 "city": "newtaipei",
 "name": "淡水區淡金路、水源街",
 "zone": "newtaipei",
 "lat": 25.175967,
 "lng": 121.456662,
-"img": "https://assets.tw.live/images/newtaipei/NWT000530.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0530.jpg"
 },
 {
-"id": "NWT000531",
-"code": "000531",
+"id": "NWT0531",
+"code": "0531",
 "city": "newtaipei",
 "name": "淡水區淡金路、濱海路",
 "zone": "newtaipei",
 "lat": 25.189041,
 "lng": 121.446914,
-"img": "https://assets.tw.live/images/newtaipei/NWT000531.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0531.jpg"
 },
 {
-"id": "NWT000532",
-"code": "000532",
+"id": "NWT0532",
+"code": "0532",
 "city": "newtaipei",
 "name": "淡水區淡金路、新市一路3段",
 "zone": "newtaipei",
 "lat": 25.183162,
 "lng": 121.448932,
-"img": "https://assets.tw.live/images/newtaipei/NWT000532.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0532.jpg"
 },
 {
-"id": "NWT000533",
-"code": "000533",
+"id": "NWT0533",
+"code": "0533",
 "city": "newtaipei",
 "name": "淡水區中山北路2段、188巷/189巷",
 "zone": "newtaipei",
 "lat": 25.185209,
 "lng": 121.444234,
-"img": "https://assets.tw.live/images/newtaipei/NWT000533.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0533.jpg"
 },
 {
-"id": "NWT000534",
-"code": "000534",
+"id": "NWT0534",
+"code": "0534",
 "city": "newtaipei",
 "name": "新店區環河路、中安大橋前",
 "zone": "newtaipei",
 "lat": 24.983809,
 "lng": 121.525547,
-"img": "https://assets.tw.live/images/newtaipei/NWT000534.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0534.jpg"
 },
 {
-"id": "NWT000535",
-"code": "000535",
+"id": "NWT0535",
+"code": "0535",
 "city": "newtaipei",
 "name": "新店區北宜路1段、能仁街",
 "zone": "newtaipei",
 "lat": 24.953365,
 "lng": 121.54053,
-"img": "https://assets.tw.live/images/newtaipei/NWT000535.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0535.jpg"
 },
 {
-"id": "NWT000536",
-"code": "000536",
+"id": "NWT0536",
+"code": "0536",
 "city": "newtaipei",
 "name": "新店區北宜路1段、中興路1段",
 "zone": "newtaipei",
 "lat": 24.957778,
 "lng": 121.5382,
-"img": "https://assets.tw.live/images/newtaipei/NWT000536.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0536.jpg"
 },
 {
-"id": "NWT000537",
-"code": "000537",
+"id": "NWT0537",
+"code": "0537",
 "city": "newtaipei",
 "name": "新店區復興路、建國路",
 "zone": "newtaipei",
 "lat": 24.986935,
 "lng": 121.537446,
-"img": "https://assets.tw.live/images/newtaipei/NWT000537.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0537.jpg"
 },
 {
-"id": "NWT000538",
-"code": "000538",
+"id": "NWT0538",
+"code": "0538",
 "city": "newtaipei",
 "name": "新莊區中正路、化成路",
 "zone": "newtaipei",
 "lat": 25.041524,
 "lng": 121.464609,
-"img": "https://assets.tw.live/images/newtaipei/NWT000538.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0538.jpg"
 },
 {
-"id": "NWT000539",
-"code": "000539",
+"id": "NWT0539",
+"code": "0539",
 "city": "newtaipei",
 "name": "新莊區思源路、幸福路",
 "zone": "newtaipei",
 "lat": 25.049481,
 "lng": 121.459909,
-"img": "https://assets.tw.live/images/newtaipei/NWT000539.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0539.jpg"
 },
 {
-"id": "NWT000540",
-"code": "000540",
+"id": "NWT0540",
+"code": "0540",
 "city": "newtaipei",
 "name": "新莊區中華路、公園路",
 "zone": "newtaipei",
 "lat": 25.040019,
 "lng": 121.452393,
-"img": "https://assets.tw.live/images/newtaipei/NWT000540.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0540.jpg"
 },
 {
-"id": "NWT000541",
-"code": "000541",
+"id": "NWT0541",
+"code": "0541",
 "city": "newtaipei",
 "name": "新莊區環漢路3段、19號越堤道(北)",
 "zone": "newtaipei",
 "lat": 25.020781,
 "lng": 121.44037,
-"img": "https://assets.tw.live/images/newtaipei/NWT000541.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0541.jpg"
 },
 {
-"id": "NWT000542",
-"code": "000542",
+"id": "NWT0542",
+"code": "0542",
 "city": "newtaipei",
 "name": "新莊區環漢路3段、19號越堤道(南)",
 "zone": "newtaipei",
 "lat": 25.018665,
 "lng": 121.439475,
-"img": "https://assets.tw.live/images/newtaipei/NWT000542.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0542.jpg"
 },
 {
-"id": "NWT000543",
-"code": "000543",
+"id": "NWT0543",
+"code": "0543",
 "city": "newtaipei",
 "name": "新莊區環漢路3段、17號越堤道",
 "zone": "newtaipei",
 "lat": 25.022601,
 "lng": 121.441323,
-"img": "https://assets.tw.live/images/newtaipei/NWT000543.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0543.jpg"
 },
 {
-"id": "NWT000544",
-"code": "000544",
+"id": "NWT0544",
+"code": "0544",
 "city": "newtaipei",
 "name": "新莊區新樹路、民安路",
 "zone": "newtaipei",
 "lat": 25.022342,
 "lng": 121.434981,
-"img": "https://assets.tw.live/images/newtaipei/NWT000544.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0544.jpg"
 },
 {
-"id": "NWT000545",
-"code": "000545",
+"id": "NWT0545",
+"code": "0545",
 "city": "newtaipei",
 "name": "新莊區中環路一段、台65新莊二北上出口",
 "zone": "newtaipei",
 "lat": 25.029321,
 "lng": 121.442486,
-"img": "https://assets.tw.live/images/newtaipei/NWT000545.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0545.jpg"
 },
 {
-"id": "NWT000546",
-"code": "000546",
+"id": "NWT0546",
+"code": "0546",
 "city": "newtaipei",
 "name": "新莊區中環路一段、台65新莊二南下入口",
 "zone": "newtaipei",
 "lat": 25.028917,
 "lng": 121.442187,
-"img": "https://assets.tw.live/images/newtaipei/NWT000546.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0546.jpg"
 },
 {
-"id": "NWT000547",
-"code": "000547",
+"id": "NWT0547",
+"code": "0547",
 "city": "newtaipei",
 "name": "樹林區八德街、佳德路",
 "zone": "newtaipei",
 "lat": 24.968536,
 "lng": 121.390993,
-"img": "https://assets.tw.live/images/newtaipei/NWT000547.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0547.jpg"
 },
 {
-"id": "NWT000548",
-"code": "000548",
+"id": "NWT0548",
+"code": "0548",
 "city": "newtaipei",
 "name": "樹林區篤行路1段、大觀路3段50巷",
 "zone": "newtaipei",
 "lat": 24.995919,
 "lng": 121.432274,
-"img": "https://assets.tw.live/images/newtaipei/NWT000548.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0548.jpg"
 },
 {
-"id": "NWT000549",
-"code": "000549",
+"id": "NWT0549",
+"code": "0549",
 "city": "newtaipei",
 "name": "樹林區新樹路、瓊林南路",
 "zone": "newtaipei",
 "lat": 25.005539,
 "lng": 121.433154,
-"img": "https://assets.tw.live/images/newtaipei/NWT000549.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0549.jpg"
 },
 {
-"id": "NWT000550",
-"code": "000550",
+"id": "NWT0550",
+"code": "0550",
 "city": "newtaipei",
 "name": "樹林區鎮前街、博愛一街",
 "zone": "newtaipei",
 "lat": 24.991176,
 "lng": 121.424997,
-"img": "https://assets.tw.live/images/newtaipei/NWT000550.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0550.jpg"
 },
 {
-"id": "NWT000551",
-"code": "000551",
+"id": "NWT0551",
+"code": "0551",
 "city": "newtaipei",
 "name": "鶯歌區國慶街、重慶街",
 "zone": "newtaipei",
 "lat": 24.95251,
 "lng": 121.351397,
-"img": "https://assets.tw.live/images/newtaipei/NWT000551.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0551.jpg"
 },
 {
-"id": "NWT000552",
-"code": "000552",
+"id": "NWT0552",
+"code": "0552",
 "city": "newtaipei",
 "name": "鶯歌區中正一路、仁愛路",
 "zone": "newtaipei",
 "lat": 24.957078,
 "lng": 121.353509,
-"img": "https://assets.tw.live/images/newtaipei/NWT000552.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0552.jpg"
 },
 {
-"id": "NWT000554",
-"code": "000554",
+"id": "NWT0554",
+"code": "0554",
 "city": "newtaipei",
 "name": "板橋區台64板橋段",
 "zone": "newtaipei",
 "lat": 25.017176,
 "lng": 121.472124,
-"img": "https://assets.tw.live/images/newtaipei/NWT000554.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0554.jpg"
 },
 {
-"id": "NWT000576",
-"code": "000576",
+"id": "NWT0576",
+"code": "0576",
 "city": "newtaipei",
 "name": "淡水區中正路、沙崙路",
 "zone": "newtaipei",
 "lat": 25.180664,
 "lng": 121.420434,
-"img": "https://assets.tw.live/images/newtaipei/NWT000576.jpg"
+"img": "https://assets.tw.live/images/newtaipei/NWT0576.jpg"
 }
 ]
