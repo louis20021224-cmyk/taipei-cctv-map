@@ -51,12 +51,34 @@ function getFiltered() {
   });
 }
 
+function isMobile() {
+  return window.innerWidth <= 820;
+}
+
+function focusMap(lat, lng, targetZoom = 15, animate = true) {
+  if (!map) return;
+  if (isMobile()) {
+    // Shift view slightly south so the marker sits in the upper visible half above the bottom sheet
+    const px = map.project([lat, lng], targetZoom);
+    const shifted = map.unproject([px.x, px.y + 130], targetZoom);
+    if (animate) map.flyTo(shifted, targetZoom, { duration: 0.45 });
+    else map.setView(shifted, targetZoom);
+  } else {
+    if (animate) map.flyTo([lat, lng], targetZoom, { duration: 0.45 });
+    else map.setView([lat, lng], targetZoom);
+  }
+}
+
 function initMap() {
   map = L.map('map', { zoomControl: true }).setView([25.0356, 121.5681], 15);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-    attribution: '&copy; OpenStreetMap &copy; CARTO',
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap contributors',
     maxZoom: 19
   }).addTo(map);
+  setTimeout(() => {
+    map.invalidateSize();
+    focusMap(25.0356, 121.5681, 15, false);
+  }, 150);
 }
 
 function renderFilters() {
@@ -96,7 +118,7 @@ function renderMarkers() {
     marker.bindTooltip(`${c.name} (${c.id})`, { direction: 'top', offset: [0, -8] });
     marker.on('click', () => {
       selectedId = c.id;
-      map.flyTo([c.lat, c.lng], Math.max(map.getZoom(), 15), { duration: 0.45 });
+      focusMap(c.lat, c.lng, Math.max(map.getZoom(), 15), true);
       renderAll();
     });
     markers.set(c.id, marker);
@@ -170,7 +192,7 @@ function renderList() {
     btn.addEventListener('click', () => {
       selectedId = btn.dataset.id;
       const target = cameras.find((c) => c.id === selectedId);
-      if (target) map.flyTo([target.lat, target.lng], Math.max(map.getZoom(), 15), { duration: 0.45 });
+      if (target) focusMap(target.lat, target.lng, Math.max(map.getZoom(), 15), true);
       renderAll();
     });
   });
@@ -286,7 +308,7 @@ async function boot() {
     activeFilter = 'all';
     searchQuery = '';
     document.getElementById('search-input').value = '';
-    map.flyTo([25.0356, 121.5681], 15, { duration: 0.45 });
+    focusMap(25.0356, 121.5681, 15, true);
     renderAll();
   });
 
